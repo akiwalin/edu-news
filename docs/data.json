@@ -3744,9 +3744,10 @@
    "topic": "學習方法",
    "summary": "本文探討如何透過英國「國家閱讀年」的策略，將閱讀轉化為孩子生活中的社交媒介，藉此提升閱讀興趣。透過改變閱讀的定義，能讓孩子更主動地參與閱讀活動。",
    "takeaway": "將閱讀融入社交互動，讓孩子在分享與交流中感受閱讀的樂趣。",
-   "mentions": 2,
+   "mentions": 3,
    "also_from": [
-    "翻轉教育"
+    "翻轉教育",
+    "天下雜誌教育基金會"
    ]
   },
   {
@@ -5267,9 +5268,10 @@
    "topic": "心理健康",
    "summary": "AI生成的短劇因節奏緊湊且充滿吸引力，容易讓孩子產生高度成癮性。這類內容可能對青少年的注意力集中能力與情緒穩定度造成負面影響。",
    "takeaway": "家長應留意孩子觀看短影音的時間，並引導建立健康的數位使用習慣。",
-   "mentions": 2,
+   "mentions": 3,
    "also_from": [
-    "翻轉教育"
+    "翻轉教育",
+    "天下雜誌教育基金會"
    ]
   },
   {
@@ -17197,12 +17199,13 @@
    "topic": "學習方法",
    "summary": "教育部推動金融教育進入校園，透過跨領域的創新教學方式，協助學生將金融素養落實於日常生活。",
    "takeaway": "家長與老師可鼓勵孩子參與學校的金融素養課程，培養正確的理財觀念。",
-   "mentions": 5,
+   "mentions": 6,
    "also_from": [
     "LIFE 生活網",
     "UDN",
     "CNMA新聞聯合網",
-    "經濟日報"
+    "經濟日報",
+    "蕃新聞"
    ]
   },
   {
@@ -17593,8 +17596,10 @@
    "topic": "政策",
    "summary": "板橋浮洲幼兒園將於12月11日開放招生，共釋出392個名額供家長申請。",
    "takeaway": "若有幼兒入學需求，請留意該園區的招生資訊與報名時程。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "蕃新聞"
+   ]
   },
   {
    "date": "2026-11-30",
@@ -17791,8 +17796,10 @@
    "topic": "學習方法",
    "summary": "亞洲大學致力於培育具備AI應用能力的幼教老師。目標在於讓教師學會運用AI作為引導教學的輔助工具，而非直接取代孩子的學習過程。",
    "takeaway": "家長與老師應將AI視為輔助教學的引導工具，而非代勞的替代品。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "亞洲大學"
+   ]
   },
   {
    "date": "2026-12-01",
@@ -17871,6 +17878,187 @@
    "topic": "其他",
    "summary": "台中市首座結合社會住宅的公托與親子館正式啟用，提供在地家庭更完善的育兒資源。",
    "takeaway": "家長可多加利用此類社宅附設的公共托育與親子空間，減輕育兒負擔。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-02",
+   "title": "自由開講》孩子愈來愈少，幼教政策更應公平——提高導師津貼，讓幼教人才回流 - 自由評論網",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WaHZQYlJ3ckFkbmlwXzNrNTl2dVpUU0tFV080ekIwSjQweFJIbFNwa2JYUWdKc1ZtMzdDX2d4cXRSNVMzMDN4MUUxSUFldFowQ1lnNHY0R2NiRHV5cDNOU01B0gFnQVVfeXFMUHBKRWktbGtOTlFoa0lQVE1keVozT0ZNUmkxM0xqaXlMcU5NYTlFLTg1VjdUN01ETEpJLXZNUldjZUlKd0tKUzNiZlRNdGJWM1l4RHk4S1Q0WGN0Xzk2SndBQWZWczk2aw?oc=5",
+   "source": "自由評論網",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "topic": "政策",
+   "summary": "面對少子化趨勢，應透過提升幼教導師津貼來改善待遇。此舉旨在吸引專業人才回流，以確保幼兒教育品質與政策公平性。",
+   "takeaway": "家長可持續關注幼教政策對師資穩定度的影響，以確保孩子獲得優質照顧。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-02",
+   "title": "13 年關懷兒少 瑪潮協會 12/5 平鎮新勢公園辦親子園遊會 盈餘助清寒學生早餐及清寒家庭 - PeoPo 公民新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5XRTBiajdDVzhfZ051QXJWOVMxZFp6bWd1bVdnQzZqQWhWQWxMQTc5a2xKUDVYNjlReGFWa1ZlTVZRYzREX0hiWg?oc=5",
+   "source": "PeoPo 公民新聞",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "瑪潮協會將於 12 月 5 日在平鎮新勢公園舉辦親子園遊會，活動盈餘將用於資助清寒學生的早餐及弱勢家庭。",
+   "takeaway": "家長可透過參與公益園遊會，帶領孩子在互動中學習關懷社會。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-02",
+   "title": "員林高中研議教育大聯盟 數位陪跑向下串聯國中小 - 樂聯網",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3RFFLUEFFaWExRkNvZHVFWG9GbDFza3Jabk1YRGNCeXNNdzQzYm1pT3J1a2Nyei1VRUx2LThPZlp5a3BULVZTUjFRTQ?oc=5",
+   "source": "樂聯網",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "員林高中計畫推動教育大聯盟，透過數位資源共享與輔導機制，將教學支援向下延伸至國中小學。",
+   "takeaway": "家長可留意在地高中提供的數位學習資源，協助孩子銜接跨階段的學習需求。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-02",
+   "title": "北京中小學校實現健康副校長全覆蓋 - 人民网教育",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44NXY2NFhFano3YzAxZlZTNFJyREJRX1AzUHNtaERCbk5lRkpDNkZIeTgwLTl2RjVBc1N0LVFtNk1PYVZMYlBZR0ZIdklzdFlVV0dyTHlxTWlReEhuZEk5RFhmWWViWEMwMGZNNjY4QQ?oc=5",
+   "source": "人民网教育",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "北京地區的中小學校已全面落實健康副校長制度。",
+   "takeaway": "家長可留意學校如何透過健康副校長資源，提升校園健康管理與衛生教育。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-02",
+   "title": "115年度高級中等學校專業群科教師赴公民營機構研習 促進技職教育與產業接軌 - 教育部全球資訊網",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SYkYtUlRMUHJwQTA5V09UcF9HTDBLSnlodXotM21OWXVzbTlqS0M3UHh3TExUallLb3pZejF2S1R5V1FoU2ZEWktEWmFrSVg0WjRaOTRKZFd1VzZDa19PZDVHcl93b09tV0dCTG1SeGJfUUFTNGlwT3BPVmU2cFE?oc=5",
+   "source": "教育部全球資訊網",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "教育部推動高級中等學校專業群科教師赴公民營機構研習，旨在強化技職教育與產業實務的連結。",
+   "takeaway": "家長可關注技職教育與產業接軌的趨勢，協助孩子規劃職涯發展。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-02",
+   "title": "陪伴青春期孩子勇敢度過校園生活大小事｜《校園生存挑戰》 - 翻轉教育",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MeUFOYzFfU3BHTllvSFJ1NXR5SEx2cjlCWnJlTHVDNEF2U2lHbVlOczhDd19fSGU5QThnb0JrOVMzMVZiY3VmRUpDYy1aelE3WXljREdTbVRUM00?oc=5",
+   "source": "翻轉教育",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "本文探討如何陪伴青春期孩子面對校園生活中的各項挑戰。透過適當的引導，協助青少年順利度過校園階段的壓力與人際課題。",
+   "takeaway": "家長應多傾聽並支持青春期孩子，協助他們建立應對校園挑戰的韌性。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-02",
+   "title": "跨國全球調查，為什麼近六成人說，中學老師影響人生最深？ - 天下雜誌教育基金會",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90aFNHZHpvZWs0TW5nUHBlOTltVnZwZVZ6c0hETkpCRzJiTzlMeDNiUVFJZTJDT0p3dS00RC0yM1N0dkxyNUtDM0NxYXd5LW1iXzdwMnJn?oc=5",
+   "source": "天下雜誌教育基金會",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "一項跨國調查顯示，多數人認為中學階段的教師對其人生發展具有最深遠的影響力。",
+   "takeaway": "家長應重視中學階段師生關係，鼓勵孩子與老師建立正向互動。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-02",
+   "title": "高雄雙語幼兒園，常春藤在主題課程中看見孩子的每一種可能 - 經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WUXZ3bWVqelJuSjkyVmlDSHFKZnowTVZEZ1FHUDhhREZrMHhSanE3NkhGM1F4a0Y2M2dQR3FZSVRYUWhqWHItYTRlN1RBR2NjN3g1X0xjTTZYdUtZT2k0S25n0gFiQVVfeXFMTlZRdndtZWp6Um5KOTJWaUNIcUpmejBNVkRnUUdQOGFERmsweFJqcTc2SEYzUXhrRjYzZ1BHcVlJVFhRaGpYci1hNGU3VEFHY2M3eDVfTGNNNlh1S1lPaTRLbmc?oc=5",
+   "source": "經濟日報",
+   "ages": [
+    "3-6"
+   ],
+   "topic": "學習方法",
+   "summary": "高雄常春藤幼兒園透過雙語教學環境，在主題式課程中引導孩子探索多元潛能。",
+   "takeaway": "家長可觀察幼兒園是否提供多元主題課程，以發掘孩子的學習興趣與潛力。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-02",
+   "title": "台南幼兒園乳品補助擴大至私幼 預計3.6萬童受惠 - 公視新聞",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFc0xBeF9uYzcxQ0hvUEtJUGsyMUpJTGVRc3h4Z2NTRU5ad0lpNlpGaWhVWjZtZzdidHN6NmNSeVBuNk43NWpvMGtobHdKaTA?oc=5",
+   "source": "公視新聞",
+   "ages": [
+    "3-6"
+   ],
+   "topic": "政策",
+   "summary": "台南市宣布擴大幼兒園乳品補助範圍至私立幼兒園，預計能讓三萬六千名幼童受惠。",
+   "takeaway": "家長可向就讀的私立幼兒園洽詢相關乳品補助的申請與實施細節。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-02",
+   "title": "北市教育局辦4場SEL親職講座 256名家長學習陪伴孩子情緒 - 蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VRlRVOUE4SnVMbS04QldpZmhOTUpXUFk1SDU3OHlHZkJIeGRzTE1ocDBVdTVIM1JPR1hZRHF4LUZQSnVWTEdmT0o4WklhblBVYmc?oc=5",
+   "source": "蕃新聞",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "台北市教育局舉辦四場社會情緒學習（SEL）親職講座，協助家長學習如何陪伴孩子處理情緒。",
+   "takeaway": "家長可多關注社會情緒學習相關資源，提升陪伴孩子情緒發展的能力。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-02",
+   "title": "南投縣政府文化局於12/12辦理「從語言發展到親子共讀：嬰幼兒閱讀推廣的實務策略」嬰幼兒閱讀推廣專業知能培訓歡迎有興趣民眾踴躍報名參加 - 墨新聞-MORE News",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1sRFZGclJNVWVJQ3k2c1RwdTBUbE5qOW9WSUVSeW1EbnlDNkJIa3NSc0wtMVd0RDVhaW1hRUllY2tmdw?oc=5",
+   "source": "墨新聞-MORE News",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "topic": "教養",
+   "summary": "南投縣文化局將於12月12日舉辦嬰幼兒閱讀推廣培訓課程，旨在提升民眾對於語言發展與親子共讀的實務知能。",
+   "takeaway": "家長可透過參與專業培訓，學習如何運用閱讀策略促進幼兒語言發展。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-02",
+   "title": "讀懂情緒、接住童心！北市四場SEL親職講座，攜手家長讓同理走進日常 - 臺北市政府全球資訊網",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOTJCNVdJM3JiOG82VEV6VVF2QmQ3eEEtT1FEazIxX2Z0a0Y3V0kwNC04bTdyc3kzX25sYmR2SjRUS1lVaTMwZDdUeWMwZVAzVmc5anM1WFpNdW5VeWtnSzZ1ZGNXWVdDVWlWeEdOYnphWmlpTFpJX0p0TTBhWEdfX0dxQlk?oc=5",
+   "source": "臺北市政府全球資訊網",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "臺北市政府舉辦四場社會情緒學習（SEL）親職講座，旨在協助家長學習如何理解孩子情緒並建立同理心。透過專業引導，讓家長能將情緒教育落實於日常生活中。",
+   "takeaway": "家長可報名參加講座，學習如何接住孩子情緒並建立良好的親子溝通模式。",
    "mentions": 1,
    "also_from": []
   }
@@ -19215,6 +19403,21 @@
    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNNHhQMFBmc1B2ZHlPTWJfajFRVmllYVRRTFZQbGpNUkRCLW5WOWVxbEtJTDRSOG9XejZuaWtGRzNIWk1RTHBQLW5YZGwtNnp6VEtBUU9EeVFHQ2VoUkN0OUxMNFQ2R0RacE92bW5DOTVFT3d4eHExdU5nRUo5aDNVb1RBNXdMTGV2OEowQUlGVEQ4LW9fbHFaazNoLTFvX2V0MWJOcXdteXRUQ2o1bEVfMmR3UWtBam9fM0ZHeUEzcE13TDFabG1DOWxpbU5LRlgxVGlNTko3V25qSDMzaXVOUTNOWmpkVzJ2RnV2MkVOLTVCUmVWUDFjR0lIaE9JLXJXSDJOd0FoV1FvWmdYN1UwQ1hXbVV2cTJJamQweExvcVl1cDV3UFlsRVFhQXROQjdhWEU4TS1JS2M3RHhQblpfbGxweDM0ZXN4Si1EX1N6cDdhNzFWd1RtWlVGR1FtQWk2MVZIVg?oc=5",
    "title": "《天堂M》九週年改版12月2日啟動 台韓首次同步更新、新服預約領好禮",
    "date": "2026-12-01"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoSnpuUnBDYmJxeVpPbVl0bjA1cUo2TGpjM2lWNEJYQmdNYUE2Tzc1b2U0REh0TTE5RmlmS2ZBRjk4Q01MeG5pWHV6ZmNTai1mb1FOLVdsZERJX0k?oc=5",
+   "title": "【得獎公布】2026 雙11狂購節 抽獎活動得獎名單",
+   "date": "2026-12-02"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LQ3BFR3dLa1NFRE4yR28yellYUDRaOVBMX1MzQV9pTWl6YktKNkNQWmJxSS1jd1kxN3B3WjJ1dHBTNmdwcUJOdnlfczIwQklUdXc?oc=5",
+   "title": "《開羅宣言》63周年！國民黨：奠定戰後秩序、確立台灣歸還中華民國",
+   "date": "2026-12-02"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VR3hoaF9yRENQNDQxbV9nRDM1WEhFd3pQU1VzVEJVNktCdG9WRnJhaXVBQW1nLVRNRjg3bTN4RlBYUkRBbXYzb0lHeGNxcUpFV2c?oc=5",
+   "title": "沒人會當掉你，讀起來卻一點也不輕鬆？台大「創新系」開箱：12 學分專題課教我的事",
+   "date": "2026-12-02"
   }
  ]
 }
