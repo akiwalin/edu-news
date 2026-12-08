@@ -19653,8 +19653,10 @@
    "topic": "學習方法",
    "summary": "英國教育當局首次將培養閱讀樂趣納入正式課綱，以應對學童隨年齡增長而降低閱讀意願的現象。此舉旨在透過政策引導，重新激發孩子對書籍的興趣。",
    "takeaway": "家長與老師應將閱讀視為興趣培養，而非僅是學業任務，以維持孩子的閱讀動機。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "翻轉教育"
+   ]
   },
   {
    "date": "2026-12-07",
@@ -19810,8 +19812,10 @@
    "topic": "學習方法",
    "summary": "朝陽科大幼保系舉辦畢業展，透過六組專題展示跨領域的幼兒教育創新成果。",
    "takeaway": "家長與老師可參考相關創新教案，探索多元教學模式以提升幼兒學習成效。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "威傳媒"
+   ]
   },
   {
    "date": "2026-12-08",
@@ -19920,8 +19924,10 @@
    "topic": "學習方法",
    "summary": "馬來西亞華文獨立中學的教師前往台灣師範大學參加研習，旨在提升聯課活動的教學品質並學習社會情緒學習（SEL）的相關知識。",
    "takeaway": "教師可參考SEL教學策略，協助青少年培養情緒管理與人際互動能力。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "蕃新聞"
+   ]
   },
   {
    "date": "2026-12-08",
@@ -20089,9 +20095,10 @@
    "topic": "其他",
    "summary": "衛福部計畫投入157億元預算，旨在改善國內兒童近視與蛀牙比例偏高的健康問題。",
    "takeaway": "家長應重視學齡前至國小階段的視力與口腔保健，並留意政府後續推動的相關補助政策。",
-   "mentions": 2,
+   "mentions": 3,
    "also_from": [
-    "經濟日報"
+    "經濟日報",
+    "UDN"
    ]
   },
   {
@@ -20178,6 +20185,232 @@
    "topic": "政策",
    "summary": "政府宣布明年將調升公立與非營利幼兒園教保員薪資兩成，此舉引發私立幼兒園對於薪資待遇不平等的疑慮與不滿。",
    "takeaway": "家長可留意此政策對幼兒園師資穩定度及收費結構可能帶來的後續影響。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "朝陽科大幼保系畢業展 六大跨域專題創意登場 - PeoPo 公民新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hZmxuY1RKQ3ktTW1TQ09SQ0FET2NVNWd4WnVVeklQRGh6aC1MVDJqa1FvWkFyQUZOUHdyS3dOVWNrRzNsSXp1ZA?oc=5",
+   "source": "PeoPo 公民新聞",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "topic": "其他",
+   "summary": "朝陽科技大學幼兒保育系舉辦畢業成果展，展出六項結合跨領域專業的創新幼教專題。",
+   "takeaway": "家長與老師可參考相關創新教案，了解幼教領域的最新發展趨勢。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "「家庭童玩趣」吉安登場，親子闖關重溫跨世代童玩 - 花蓮縣政府全球資訊網",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RYi1UMjhIZjNweElNb29XRnJLVmR1UXV1cEd4SXRrZHlDRm9HS0V0M3lSNDE4UmgzS3JLMzJvVE5IakpXWWFBTXZDcXlrclhSSzBfRG5adHpZM0dBWjBQYWpDUkZVQmM?oc=5",
+   "source": "花蓮縣政府全球資訊網",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "花蓮縣政府舉辦「家庭童玩趣」活動，邀請親子透過闖關遊戲體驗跨世代的童玩樂趣。",
+   "takeaway": "家長可藉由參與親子活動，與孩子共同體驗傳統童玩，增進家庭情感交流。",
+   "mentions": 2,
+   "also_from": [
+    "中華新聞雲／中華日報"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "title": "重視兒少情緒困擾 總統要求建立完整支持 - 鏡週刊Mirror Media",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HMUpxaTVfOXlLVC1MRHhOYmlZQzdVU3pEVTl0Tzh4cEFrWEUtWk1aRW1xYW5VRll4c2JmVU9IaklkMDB1SFdsVTUwVy02OHZYejJUWDNWRnN6WWtv?oc=5",
+   "source": "鏡週刊Mirror Media",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "總統強調應重視兒童與青少年的情緒困擾問題，並要求相關單位建立更完善的支持系統。",
+   "takeaway": "家長與老師應多關注孩子的心理狀態，並留意政府後續推出的相關支持資源。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "高雄大學USR Hub攜藍田國小推動永續教育 與高市青年局交流赴德見學成果 - www.wennan.org.tw",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2TGVHR2xUN3lWUVdDQlUzS3VkaGdVRHMwQUZ6Mk1DVFhaRHZnWlRhLS1iSGViWldhLUJEMTQ5U0pQTlhrUDJjUXdUaW5HNldFTHdpZk9tWkdmV05rZWdZa0NSOG9FV0RydGFJTnh6QldpQQ?oc=5",
+   "source": "www.wennan.org.tw",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "其他",
+   "summary": "高雄大學與藍田國小合作推動永續教育，並分享赴德國見學的交流成果。",
+   "takeaway": "家長可關注學校推動的永續教育課程，鼓勵孩子參與相關國際交流活動。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "不讓孩子滑手機，然後呢？從紐西蘭「無手機童年」風潮，看社會如何重新認識無聊 - 換日線 Crossing",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rOWVCbFhIYWlTOVpCRUpMajF1N0dzZk5IX1Q3YmFvMzhGRVB6Zm5jQlZkeWw2VzVkRVBpbE5iVUFlUEY2MmRKdmp6Z3UtcmVPRUE?oc=5",
+   "source": "換日線 Crossing",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "本文探討紐西蘭推動「無手機童年」的社會趨勢，並反思如何引導孩子面對無聊。家長與社會應重新思考數位產品對兒童成長的影響。",
+   "takeaway": "家長應引導孩子學習與無聊共處，而非僅依賴手機打發時間。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "新鞋.新希望 偏鄉教育關懷計劃 扶輪攜手 點亮部落未來 - 自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aenAwRDM1cG93ZTBqTkZ1bDRMdkJrU21wYjdYVzVRQl91RWV5SkdRQjFEUTViLUhSRUwyYktzZ2hJeTZJZklDcWZlWUVoU3gz?oc=5",
+   "source": "自由時報",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "扶輪社發起偏鄉教育關懷計畫，透過捐贈新鞋等物資支持部落學童的學習與生活。",
+   "takeaway": "關注偏鄉教育資源議題，並支持相關公益計畫以協助弱勢學童。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "健康台灣聚焦兒少照護 總統：中央串連地方成為兒少堅實後盾 - Rti 中央廣播電臺",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sN3RyM0xVaTAxdjBrdXM4Y1IteDNoRWFKcGpFdWRZZjhkOGJwb2VKVjVfaG0wR2s5aF9iZWoxUFlsRWk1YnNiQVRpdmpycHhBdUFrVHNhRk8?oc=5",
+   "source": "Rti 中央廣播電臺",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "政府致力於推動健康台灣計畫，並強調將透過中央與地方的合作，強化對兒童及青少年的照護支持系統。",
+   "takeaway": "家長可持續關注政府後續推出的兒少健康與福利政策，以獲取更多照護資源。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "滿州長樂國小首創一山專題教學成果發表 - 台灣民眾電子報",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE15c0tlRnpMclFzalg2bWZfYm9EOWRxNXE2UXNzR1RBQnF4YXpnQmN3RlA3TFlJRHlQeTFaNDF1ZlNtS0VidmU5Yg?oc=5",
+   "source": "台灣民眾電子報",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "學習方法",
+   "summary": "滿州鄉長樂國小透過在地化的「一山」專題教學，引導學生深入探索家鄉環境。學生藉由實地研究與成果發表，展現對土地的認識與學習成效。",
+   "takeaway": "鼓勵學校結合在地特色設計課程，能有效提升學生的學習動機與認同感。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "獲教育部教學卓越銀質獎 楊文科公開表揚寶山國中 - LIFE 生活網",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNRk9yS1Rwb2E3MjFhTDRsc1JXNVdDZ0xPa3pGNnIyeXA5LUtxOFFPRHhxYU1LNi1JSm8zcUxmQ1I0S190NlFLQWJBYmVmby1BeFYyd3dCUzMzTDBJOVcweEFVb0hRR1ZqZmNqU1RNMlN2dVFkbWtraGdQQ0lHTUVlTGJNWnplbTRSSktkalZ4RFZ3d1hDRWswNGFTbHpkVUdDS3pLWHdzUFY4ZS1hTjlpaVZyVzdnM0dtRVM5RXRwUVd4VGloalJMRDNfNUdVbjQ1bEtQSjVUNkhfOWVQZ1VrQm0wN3hLNW5YbEtxcGdpTEtobThhZDQ4T0dwM0hIZHJCWkhXaDMzUkh5c2MyZjcxbzlwVXRsZk5rQkR2VTd1bVllcjFhcmVPZE5vaXdsYnpOUmlnRW1Jc3diTHU1RXhDSHRvRzFlRkwyb3VXUURiZlk?oc=5",
+   "source": "LIFE 生活網",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "新竹縣寶山國中獲得教育部教學卓越銀質獎，縣長楊文科特別公開表揚該校的教學成就。",
+   "takeaway": "關注在地學校的教學創新成果，可作為家長選擇學校或了解教育趨勢的參考。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "國中生輕生死亡數增近3成…免費3次心理諮商 明年起年齡下修至12歲 - UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKUjk4bkhpMmxqak5JckQ1VHZaYkVDenJpNGNDMWdtR2ZWMm1uQ1BGVnN5bGhkcG1lb3ZsRXVqTG9uZjVLcnBNbDBJbHVFaXlW0gFWQVVfeXFMUHZPSHhwbmFBQ2lNRFdPVm1lZENPNkdWR2dYQmRtUklPRENiUExndW9Qbzg1VWdIVnFpWFlwOGVQM21RbHc5aUhjOHNDak5aVHExd05EdGc?oc=5",
+   "source": "UDN",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "鑑於國中生輕生人數顯著增加，政府宣布將免費心理諮商服務的適用年齡下修至12歲。此政策旨在提供青少年更即時的心理支持與資源。",
+   "takeaway": "家長與老師應留意孩子情緒變化，並善用政府提供的免費心理諮商資源。",
+   "mentions": 2,
+   "also_from": [
+    "經濟日報"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "title": "設體育司？卓榮泰：列為中長期方向討論 - 報新聞 Mega News",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOMkpvV0tjOUxrZ21WVU9La2dFd0NSMG5RT3BLbTVsWUJLRXRVc2otQXhDUHFDYjNrdnVYS21OaDVJRkd0VkhSSTJXMlNuOWhPMWVsTGs1STdNbkdNYTVOdGlMZm5tQzJnT1ZTbTNYN0t6TzhuMXpxMng1MXNlWmVDbGpKcC16WW40ek5hQnFZOFRia3lCTWFvTU84WUplRWxDcHN4U0E3VldnV3pRNWhFekpMMzNkRTBzZWUtOEVGMnhlWm50VHpPanN5NUtwZUR2Ynp3T1ItYWpYbjVEN2hzb2d0bmFqbG9nVzNhaFI2d0p4S2ZYRXA0Qk5SMXBRb2trNUd0c2FUM0FyZW1yU081dUh0ME5iVkJZcUF2cThiZkJyVkZaWDY4SV9nd1ZqU0M1Wjk5bnhoWQ?oc=5",
+   "source": "報新聞 Mega News",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "行政院長卓榮泰表示，將研議設立體育部或體育司，目前已將此規劃列為中長期政策方向進行討論。",
+   "takeaway": "家長與老師可持續關注體育政策變動，留意未來學校體育資源與發展方向。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "《台通》李毅誠談親子聊天力：別把孩子當5歲哄，教會說「不喜歡」才不累 - 親子天下",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjU0hXcU5mOHdjb214RC1KQWlmenJ6VUN3QXBOY0FmRFJTTzlLZTNtTGF6OUdSbDdKUEM2TzJsUzVxc1BzWG50LUdXMHhPTzFlSjhUcmRCRQ?oc=5",
+   "source": "親子天下",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "李毅誠分享親子溝通經驗，建議家長應尊重孩子的獨立思考，避免將其視為幼兒對待。透過鼓勵孩子表達真實感受與拒絕，能建立更平等的親子互動關係，讓溝通更輕鬆。",
+   "takeaway": "尊重孩子的獨立人格，鼓勵他們勇敢表達真實想法與拒絕。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "【投書】安置不是終點：受傷的孩子，有誰真正傾聽他的需求？ ｜ 鄭弘昇 ／ 多元發聲．讀者投書 - 獨立評論",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NWEI2U05TY3FGRnA0bWw2bExxR1BzN0ZNRFByQlFRSVlGTjdzLWZvbWtiQmdwdXhlVWkxc0tualZBMm1RRno3eEhLaVVvN1N0Smw1VXRFaWJJTmpRTkxIRU9xUTJlQQ?oc=5",
+   "source": "獨立評論",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "本文探討安置兒少在體制內的處境，強調除了提供基本生活照顧外，更應重視並傾聽孩子內心的真實需求。",
+   "takeaway": "照顧者應多關注安置兒少的心理狀態，並給予更細緻的傾聽與支持。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "法扶連4年走進新北特教學校 法律諮詢守護特教家庭權益 - 自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtSlY3UFdwc3Jac1J2NnMtM1BNSmpNVUQzVXppVlpzNUtGY2NWeFdPWll4a0RRZllwM1FkczVnbURqTUwxOFo0WThGMnNiLWVpaHl6VEI4dmlwRXUtaGZPdDJmSXTSAWpBVV95cUxPSjhNLXNoVVlUTldKenVta1htOFVvSUNsVXRMZ1pDR3ZHOUVpUGs4dlAxRjFCMVVrYVZndWJVY1BvckZtbmtiS2twbDZFc1ZzMUFRRVZnNjR2azJRTTNZZVc3RkJuLXVVY0VR?oc=5",
+   "source": "自由時報",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "法律扶助基金會連續四年進入新北市特教學校，提供法律諮詢服務以保障特教家庭的相關權益。",
+   "takeaway": "家長若遇法律困境，可善用法律扶助資源維護權益。",
    "mentions": 1,
    "also_from": []
   }
@@ -21687,6 +21920,11 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wS2tQVnJjYlpiNC01TzM5RW1JamgyaXJ3clA4QTg5ODNFZ3BYbEh4SF80WlJqSGhCZWxRWlJWRUVtbS12S3pCeDJ5SEpqQQ?oc=5",
    "title": "當AI無所不能，大學更要教會學生什麼？亞洲大學12/23匯聚教育界重量級專家，探討高教人才培育新局",
    "date": "2026-12-08"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92THRaMnpOazZ4Z2FDYVljdE1JVGtNSmxqcXliYk9Fakd5d1I4VllLMUFXbGdiNjctMEk1dlE4X281eC1MM1BqVVVwTWF2bWkybnc?oc=5",
+   "title": "我的「AI 一人公司」實戰心法：用 Claude 建立 6 個部門，人在國外也能讓團隊運轉？",
+   "date": "2026-12-09"
   }
  ]
 }
