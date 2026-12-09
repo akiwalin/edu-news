@@ -13821,9 +13821,10 @@
    "topic": "政策",
    "summary": "臺中市政府近年積極推動校園建設，八年內已完成近五十座禮堂的興建工程。透過完善校園硬體設施，致力於為學生打造更優質的學習與活動環境。",
    "takeaway": "家長可留意學校硬體設施更新，並鼓勵孩子多利用校內空間參與多元活動。",
-   "mentions": 2,
+   "mentions": 3,
    "also_from": [
-    "風傳媒"
+    "風傳媒",
+    "中時新聞網"
    ]
   },
   {
@@ -19635,10 +19636,11 @@
    "topic": "政策",
    "summary": "教育部國教署透過舉辦增能研習，提升校園防毒守門員的專業知能，藉此強化校園內的拒毒教育成效。",
    "takeaway": "家長與老師可關注校園反毒資源，協助孩子建立正確的拒毒觀念。",
-   "mentions": 3,
+   "mentions": 4,
    "also_from": [
     "Yahoo新聞",
-    "CNMA新聞聯合網"
+    "CNMA新聞聯合網",
+    "蕃新聞"
    ]
   },
   {
@@ -19843,11 +19845,12 @@
    "topic": "其他",
    "summary": "嘉義市蘭潭國小附設幼兒園以「蝶夢蘭潭」為主題，推動生態永續教育，並榮獲教學卓越金質獎肯定。",
    "takeaway": "可參考獲獎單位的生態教學模式，引導幼兒深入認識在地自然環境。",
-   "mentions": 4,
+   "mentions": 5,
    "also_from": [
     "蕃新聞",
     "台灣華報",
-    "PChome Online 新聞"
+    "PChome Online 新聞",
+    "Yahoo新聞"
    ]
   },
   {
@@ -20411,6 +20414,168 @@
    "topic": "其他",
    "summary": "法律扶助基金會連續四年進入新北市特教學校，提供法律諮詢服務以保障特教家庭的相關權益。",
    "takeaway": "家長若遇法律困境，可善用法律扶助資源維護權益。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "家扶雲林發展學園辦理早療親職講座， 陪家長把療育變日常! - PeoPo 公民新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1CeUpmUzBUU2ozVC1zZ3d5YVJ5V0FzQ24zcjRMSFpHVjZocmtESWI0WF9NcVYteVdWN3JFWEtFZVhSVl9FbEVzYw?oc=5",
+   "source": "PeoPo 公民新聞",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "topic": "教養",
+   "summary": "家扶雲林發展學園舉辦親職講座，旨在協助家長將早期療育融入日常生活之中。",
+   "takeaway": "家長可透過參與專業講座，學習如何將療育技巧自然地應用於日常親子互動。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "航太教育向下扎根！岡山嘉興國小打造航太體驗週 學童化身小機師樂學習 - 南部最大聲",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lcVB1REJXZG9jSkRPdnZfRFNEMV9MeGprcTV5MF8tS0w4MTJYQTRvRFA4Y3Itc0wtMjZRcEhsUDFGX1U3WE1aZzZFQ1pRWHBqSGdkeE8xb0Uzdw?oc=5",
+   "source": "南部最大聲",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "學習方法",
+   "summary": "岡山嘉興國小透過舉辦航太體驗週，讓國小學童能親身接觸航空知識並體驗飛行樂趣。此活動旨在將航太教育向下扎根，提升學生對科學領域的學習興趣。",
+   "takeaway": "學校可透過主題式體驗活動，激發孩子對科學與航空領域的探索熱情。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "市府新聞稿-私立育達高中-臺北市育達高中舉辦115學年度國中技藝教育課程結訓典禮展現技職實力 - 臺北市政府全球資訊網",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbEFXX2syQkpkVXl5N1YySHlnYWtvNmwtVTBnZENnbVVBeGZxUU9JRGtHQ3IwSzVWQmt3N2kxcVVrT0VEbGgwOXBKWkZtanlJZDhXTXdPSDBIWTNsWDVWTzVjQUo4OUdEZWM1a1J1YTJqNDg4cUpZRWdOdURyU0pnX0N1RWFPdXpHcTBFNzdfcnBxaThvWkgyVjhYSmZNaDQ0?oc=5",
+   "source": "臺北市政府全球資訊網",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "臺北市育達高中舉辦國中技藝教育課程結訓典禮，展現國中學生的技職學習成果與實力。",
+   "takeaway": "家長可鼓勵國中孩子探索技藝教育，發掘自身興趣與實作專長。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "跨越國界的歷史對話與心靈共鳴 龍津高中辦理2026出訪波蘭姊妹校國際教育成果展 - 蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ERlo1SWRKajA4ZTZNVEFHNlNkWlNhd1NJVkhvcHp1bG01U0RGWkdHQzVtWlRVbHUxbTY2WkZRUm4tNHp6OEpzRkttSC1tbjNkdnc?oc=5",
+   "source": "蕃新聞",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "龍津高中舉辦國際教育成果展，展示學生與波蘭姊妹校交流的歷史對話與學習心得。此活動呈現了跨國文化交流對學生視野的拓展與影響。",
+   "takeaway": "鼓勵學生參與國際交流活動，培養跨文化溝通能力與全球視野。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "2027年免費心理諮商擬下修至12歲！諮商門檻降低了，孩子怕被貼標籤的心防如何打破？ - 嬰兒與母親",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LUTUxckRwME9Zc0ctUlF2T3JWTmhSa2NhSkxwTEZDWHlxenJUZEFNbzRJMGw5aWFhcXRabThTZm9WdHRYUDVrVm4xcDNqeTdCSk5DdGJ0a18zYlBP?oc=5",
+   "source": "嬰兒與母親",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "政府計畫於2027年將免費心理諮商的適用年齡下修至12歲。此舉旨在降低青少年尋求心理支持的門檻，但也引發了如何協助孩子克服心理標籤疑慮的討論。",
+   "takeaway": "家長應多關注青少年的心理需求，並以開放態度鼓勵孩子尋求專業協助。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "2026年國際國中科學奧林匹亞競賽傳捷報 我國獲6金佳績 - 教育部全球資訊網",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mb0t1MWdwYkx2RVRXTUhLcjBuYU13a0c2Mi1KcjhzdExGQjUxQzhUbEtoNWFQRmkwTEtYc0VYQlktaGR2azFrR1I5U3otSkZCMHg1LTBPd3FSeFM5ck4xUEhCRTdlZ2Z0ZzZiREFTeFNuZldHV04tZFJxU3haZ1E?oc=5",
+   "source": "教育部全球資訊網",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "我國學生在2026年國際國中科學奧林匹亞競賽中表現優異，共計奪得6面金牌。此項競賽展現了國內青少年在科學領域的卓越實力與學習成果。",
+   "takeaway": "鼓勵對科學有興趣的青少年參與競賽，透過挑戰提升學術實力。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "免費講座【理財有道，育兒有方｜給父母的理財與教養課】 - 親子天下Premium",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zNXFrZ1lQUW4xMUR1RGRkX2UzNUwzaVgwMHE2TDFMRUpIZExMbVRiS1NTalpsVzdjYWk5cWdoZDdIa0p5MEhnOTNVWTZScU9mRktMVQ?oc=5",
+   "source": "親子天下Premium",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "親子天下舉辦免費講座，旨在協助家長學習理財觀念並應用於育兒教養中。",
+   "takeaway": "家長可透過講座學習如何將理財教育融入日常生活，培養孩子的金錢觀。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "【議題融入教案】專題導讀微課程：《數位性剝削如何撲向兒少？》專題閱讀指南 - 少年報導者The Reporter for Kids",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGlKQjZrTXZGMGVWQW94UHdzMW9tbkYzVHFpdGJfM0JVWm8yVHVfMjdhcFJONllfZHkyMHZZOFJqczQwdzhSeHNwOU1XM0ZzOFA4T0huSGZMMW91a2NseC1VdUdlZ3M0QTNyc185TTN5ZlpqbWNLaW1lRVV2aDJMMUpkUUlJMEh4OG9RUVIxanhfOENuSVJsaWxkeDhXSVR5TjdnTg?oc=5",
+   "source": "少年報導者The Reporter for Kids",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "本課程針對數位性剝削議題，提供專題閱讀指南協助青少年理解相關風險。透過導讀方式，引導學生辨識網路環境中的潛在威脅。",
+   "takeaway": "家長與老師可運用此教材，引導孩子建立網路安全意識與防護觀念。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "推動教保專業發展社群 苗栗縣打造「幼」共好、「幼」專業新典範 - 蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11d25JNkZCbTJQbDhVWGoxYjhXenRlWnhTWFN1dHhPVmZQck1TWERUakp5bXNBZWhucUtFR01CNnRScjBaVlBzeXBqckJma3RxelE?oc=5",
+   "source": "蕃新聞",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "topic": "政策",
+   "summary": "苗栗縣政府透過推動教保專業發展社群，致力於提升幼兒教育的專業品質與共好環境。",
+   "takeaway": "家長可關注當地幼兒園是否參與專業社群，以評估教學品質與環境。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "兒童理財｜逾1.5萬學童抽盲盒、課金花光零用錢 4招建立健康金錢觀 - Oh!爸媽",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbzNxZklWRGw4YXVPNUV2WlJQZFNOM2hwQ29kSTNQMkd5cGdLcmQwcjVvYTNYMVhPNWRaY015Q29hVUNNa1hTMVJ1aVQwMTg4bUhPNXFTdnlaZnQyOWRTZ0s1YmRHVGtyS3BQSWp3N3cwUXFKZ2xwU040djdTSUp5NWw3ZjVTWmgzUG5sZjM5Z0p6S2hza2pNbU5LTFM3UEV5QzROZ00zNENPSEYyWlVwWVdfc2F2UDM5bzR0NVBZQ1NpUm02b3lDTXBFWFBhSXpxRzV3VGVZQ3NCbzZqc09FUmV5NTlNS3JWRlhpRk1GVWgzZC1PbDFrSlR3M0pmbXRnZXd3bzVzSW40UTg?oc=5",
+   "source": "Oh!爸媽",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "許多學童因沉迷盲盒與遊戲課金，導致零用錢快速耗盡。家長應協助孩子建立正確的金錢觀念，避免過度消費。",
+   "takeaway": "透過引導孩子規劃預算與區分需求，協助建立健康的消費習慣。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-09",
+   "title": "天啊！原來說對不起這麼重要！★學會勇於道歉，承擔責任！ - 天才領袖",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kb3psanVnVFdMNHhlR3VmU3NQVWtNNHRwb1AteEFobGVna0JsbkNMdnBxRWx6VjcxVm80YXdlM2RoSFYzNlNwaWVMNUt6STlsZ1M1RnMzYw?oc=5",
+   "source": "天才領袖",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "學習正確的道歉方式，是孩子培養責任感與人際互動的重要過程。家長應引導孩子勇於面對錯誤並承擔責任。",
+   "takeaway": "家長應以身作則，教導孩子道歉不僅是說出口，更要學會承擔後果。",
    "mentions": 1,
    "also_from": []
   }
@@ -21924,6 +22089,26 @@
   {
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92THRaMnpOazZ4Z2FDYVljdE1JVGtNSmxqcXliYk9Fakd5d1I4VllLMUFXbGdiNjctMEk1dlE4X281eC1MM1BqVVVwTWF2bWkybnc?oc=5",
    "title": "我的「AI 一人公司」實戰心法：用 Claude 建立 6 個部門，人在國外也能讓團隊運轉？",
+   "date": "2026-12-09"
+  },
+  {
+   "url": "https://www.twreporter.org/a/bookreview-just-and-unjust-wars-2",
+   "title": "葉浩／政治共同體的自決責任──戰爭威脅下重讀華瑟的《正義與不正義的戰爭》（下）",
+   "date": "2026-12-09"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5SVVnUW4zUGlLVzNUNlp2VlJER2x1YXdJd2tlemJyQzNqZEpqT3FEMGs2em95b2lmUDlaQWJSWGF5ZlhZXzVhWDBUNWlTWllreURNYmNHT3cwNm1RU1BoSEdXTmJzZw?oc=5",
+   "title": "【投書】從歐洲世代對立看台灣：高齡教育才能通往世代共榮與健康未來｜謝旻憲／多元發聲．讀者投書",
+   "date": "2026-12-09"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYQUlWYXc3TnBreDU2TG5xNkZDM0NKR0pzQkQ3anIzdk5CbDlTdE5DR09qMW4xN3N4WXVlUVlKWWtRbmY4ZGRlRTVMUEU2RWM?oc=5",
+   "title": "小鹹魚（MU MEI）／讀者投書",
+   "date": "2026-12-09"
+  },
+  {
+   "url": "https://www.twreporter.org/a/bookreview-just-and-unjust-wars-1",
+   "title": "葉浩／戰爭從來不是道德真空──戰爭威脅下重讀華瑟的《正義與不正義的戰爭》（上）",
    "date": "2026-12-09"
   }
  ]
