@@ -20228,9 +20228,10 @@
    "topic": "教養",
    "summary": "花蓮縣政府舉辦「家庭童玩趣」活動，邀請親子透過闖關遊戲體驗跨世代的童玩樂趣。",
    "takeaway": "家長可藉由參與親子活動，與孩子共同體驗傳統童玩，增進家庭情感交流。",
-   "mentions": 2,
+   "mentions": 3,
    "also_from": [
-    "中華新聞雲／中華日報"
+    "中華新聞雲／中華日報",
+    "LINE TODAY"
    ]
   },
   {
@@ -20744,9 +20745,10 @@
    "topic": "政策",
    "summary": "政府宣布將投入157億元預算，推動為期五年的兒童健康照護計畫。",
    "takeaway": "家長可持續關注政府後續推出的兒童醫療與健康照護相關補助措施。",
-   "mentions": 2,
+   "mentions": 3,
    "also_from": [
-    "中時新聞網"
+    "中時新聞網",
+    "富聯網"
    ]
   },
   {
@@ -20805,8 +20807,10 @@
    "topic": "其他",
    "summary": "台北市仁愛國小傳出學生身體不適的情況，教育局已將三家供餐廠商的午餐留樣送驗。",
    "takeaway": "學校午餐安全備受關注，家長與老師應留意孩子的飲食狀況與身體反應。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "UDN"
+   ]
   },
   {
    "date": "2026-12-10",
@@ -20935,6 +20939,210 @@
    "topic": "學習方法",
    "summary": "孩子透過擔任小記者並親自攜帶相機，實地記錄嘉義劇場幕後的運作與故事。這樣的實作經驗讓他們深入了解表演藝術背後的製作過程。",
    "takeaway": "家長與老師可鼓勵孩子參與實地採訪活動，從做中學來拓展多元視野。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "把握兒童發展黃金期 臺南早療補助逾113萬人次建構支持網絡 | 勁報 - LINE TODAY",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR2lwTi16dnBhLUpGMS1WemE1YS13SGI5MnlpeXQ4THZYN3R6NE4tNGhfazBhd21nQ0JwUWtPeVF4YXpuQ1VudzJUazh3NTktOGVsRWJ0a1RiV3FscjdOcnlUYTZOcjQyYkQyTWpjLUs1dkV0Z3dtZWRzbGtEdG9IdWZBUQ?oc=5",
+   "source": "LINE TODAY",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "topic": "政策",
+   "summary": "臺南市積極推動早期療育服務，透過補助機制協助發展遲緩兒童，並建立完善的支持網絡以把握黃金治療期。",
+   "takeaway": "家長若發現孩子發展落後，應善用政府早療資源，把握黃金期進行評估與治療。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "教師輕生案兩週內出報告 國教署：7份校安通報已收整 - 報新聞 Mega News",
+   "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQUzB3aUNNTWhrV1VQSUFiTUpwWjNjYmdpSDFUUUJMalVCU3QyLUZoQ1VnY2ZEYnc1UlFsWHl4ekFnYkpoU1dlUUotTGhiQUhGWEpZTzlFcXhET3RJNklIb2F1M0h4a1FKc0lnejVkdEdhcXdGLVhxM25JaHRYN3dSck1PdmxZQ0YtNi03eUlGcGFtTEw5VjFuUDZjRERGVThLYU5qY2NoZW01cWhTM2VMOUlvQjE1RzVYSDJpTHFYeVFORHNONnJ4cmVDZEp4S3pjaXVEY2VBTHRWQV9RaUFJT2hHSEotTVRZOHJESEhuM3VzbzZOWUJ5SW1TaVdfNXIwSkJGWVRlTEY0SDFEX1NoZ3NFbzFoMk1zYjhJbFhuZnBtX0NoVjRMVWJ2eWlaRGx6Ul84UENZaVNzbThwTklvZDRqR2tRRmdzNmJ5b2JzSWdOVV9OeHN3N1E2UFRSWENnWllDTWxwZ2M?oc=5",
+   "source": "報新聞 Mega News",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "針對教師輕生案件，國教署已彙整相關校安通報，並承諾將於兩週內完成調查報告。",
+   "takeaway": "持續關注校園安全調查進度，以維護校園環境與師生權益。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "教養專家：4個簡單秘訣，讓孩子不再「講不聽、學不會」 - 天下雜誌",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hejh0QTAzQ09FbC1NRmJBcVpQbWRuUDBYMFdiMHB4d2dzdkR4aEFJV1A5Y3dYUDk5SEp1MVRLS3h0R2JRY2lfVmtxcTM0SE5LOG0wUm96OC0?oc=5",
+   "source": "天下雜誌",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "本文提供四項實用的教養建議，旨在協助家長改善孩子溝通無效與學習困難的問題。",
+   "takeaway": "家長可參考專家建議的溝通技巧，提升引導孩子的成效。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "北市仁愛國小爆多人腸胃不適 教局：3供餐廠商午餐留樣送驗 - 自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FYU9ENzZYYzhKTHRqajlTQ216dFdlU3JYbkVtZmdZUXRFclRhSWJCT0hsX3dhUmc5ZXpYQzVRLXdkQVB6Z3B3YWZzYjNZdUFEdnVmTFFMTFZtNkNkMHJEaV9FZkXSAWpBVV95cUxNaTVlWm1McTBYTFpZUDhyR0tPeGRwVWE1Q0t3UlZWZDVBOUdqdjNRSzVWYW05dVBFMDZyNkxOZExjbHJKY1NBc1NZakFEOVBmWnpqa0sxbDF5UFhNbFRhVUxiRlFkMFE4dVh3?oc=5",
+   "source": "自由時報",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "其他",
+   "summary": "台北市仁愛國小發生多名學生出現腸胃不適症狀，教育局已介入處理。目前校方已將三家供餐廠商的午餐留樣送交檢驗，以釐清原因。",
+   "takeaway": "家長應留意孩子身體狀況，並關注學校後續的食安調查結果。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "讓好奇心成學習起點 新北發表幼教探究式園本課程專書 - Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNYk9zbC1NbUZzRU83MkRrUURRYjkyMnhRU2pDUjNJb2NzbmlUcGpGZ2lEVkt1QUg1MHN4RWZiTzBSYUtFNVNCLVlsaGFJRVROSl9sWXdTUjdONVhSUGUxTHc3SXlabkxMX3FOUzJEN1JzUzEyYkRnU0VtOVV0dmV2cmhnWGRzLW9ySFd3SWc1d1FCZW1WMDhJcVQwdzdWNHpCaUhhaGsxY3hYNWxJbXVzUE1uVlFxRFVVSWxOMEUzU3dNUUd3VmpSWkJpUGwwNm1nR1NfcjJ3ejMwXzFwU3Vpc1VhN2llTDc5Y1drVXlWdVd1R3pROGlXc0RSVXJpd1FmazZJcEFWYmp6V0w0eFQwMUtZUWxhRlRpQVEtMnFDUkFZdjVQbXhmaDdWMUhmTDlXNHpPdHMwdHhoamNYdGl4YU8zOGVXb2Q1V3luWmZkeXhTUG8xVVhpRDRvLVhuZVBOaWdLeWY3NDVuT29OYU01U2p2Vmk?oc=5",
+   "source": "Yahoo新聞",
+   "ages": [
+    "3-6"
+   ],
+   "topic": "學習方法",
+   "summary": "新北市政府發表了幼兒園探究式課程專書，旨在透過引導幼兒的好奇心來啟發學習。這項資源提供教育工作者實踐探究式教學的參考指引。",
+   "takeaway": "教師與家長可參考探究式教學法，透過提問引導孩子主動探索知識。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "不捨2歲姪女沒人顧，姑姑靠包水餃養大她！孩子改叫媽媽，她暖教導： 有成就回饋社會 - 嬰兒與母親",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RQzZkaHlyczVMR2JsNG5zajYyOVVFR1puZWtaN0ZrSkwwUjRnMmNlMVhLWmVWVmtsNDZxVDA3RFVJQVFQTml1eU5tSzZ3dG9ETTZTb3UwN2ppNGdx?oc=5",
+   "source": "嬰兒與母親",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "一位姑姑因不捨姪女無人照顧，毅然扛起養育責任並將其視如己出。她以身作則教導孩子，期許孩子未來能有成就並回饋社會。",
+   "takeaway": "教養的核心在於愛與榜樣，引導孩子建立正確價值觀並培養回饋社會的胸懷。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "番雅拉國小舉行畢業典禮, 加馬威：教育是大家共同責任, 攜手為孩子創造更好學習環境 - Overseas Chinese Daily News",
+   "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOMk9QUFBRQ3pmV0k5MUlrZG45dDZOdjlmZGp5TVZ0M0pybU95X3g5Q2tzWW11eGhYYXdBMnlSa3RYVWdpN1NRU0o1T2l2d1d6RDFKblJpVnZrMklDZWtadGwyTnhYR2NzaUJmZTdPa2JqNzg0eHVwdjRuWTFfaVB4YkxBSy1GWkFYRVRDUTNWWlRwd1R1cHBOU1NEQkFHb3AzZlNKd0VBS0lBTnIyUHhTdkVMaGJMNS1pcWZpdkFLUWY3ZFA1dUtkdjN0ZDdBeU5VZzBXazJrckdxV2FNMlo4SFlaOFpXdGhwM0ZaSG5Ucm96MmdQZGpUQ2VpRXR4X3Q4SGVuLWgxVUJmN016NHdaMUFWWkExV0JUTkMtNFVFZXQ5MjlJTnBPRHBYV2RzWTB6MEYxZW9KMTNnbFdZRm5BTU5pS19iLUE4czhfRHV3RzExUmhOT3U2UjNWUWFmOVVmSXRHR0xjY0pqLWwxM3E1N2t1SmdFbjdYdjZRSzV2UWZJTGs0cTJTNVQ5YmlKTlItUnN4NUFuV1Y3eTVWdHYtV1hhUFNjVW9aU1A3RzlSTW94WjVVUXpYai1zN2JqUTNWQWlSMV9Ia0RWcUVEd0p2dlFNaEVNV2wyN19QZ2pQWWhfWXBpSWtZTlpLU0FIUlpqTUxyTUM3NlZ3MGgzNlFVdHBUZnQ0Rk55aWh5NzBZa2FIZGFlTnlpbFhOeVY?oc=5",
+   "source": "Overseas Chinese Daily News",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "其他",
+   "summary": "番雅拉國小舉辦畢業典禮，強調教育需仰賴社會大眾共同投入，以營造更優質的學習環境。",
+   "takeaway": "家長與社區應積極參與學校事務，共同為孩子的成長環境盡一份心力。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "跨越體制的教育共鳴 沈宥廷與四健會的相會同行 - 農傳媒",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wODBGdkc3blNJRlNESE9SakQzbDJMMHNYMlVfWEhpSFpsRWVhR0tPQXRzdmNGS1FQelRmZGNGamZsTnk4LUdJRzRDakhNdG5PbXc1RnFB?oc=5",
+   "source": "農傳媒",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "本文探討沈宥廷與四健會合作，透過體制外的教育模式引導青少年發展。這項計畫旨在為孩子提供多元的學習路徑與社會參與機會。",
+   "takeaway": "家長可關注體制外教育資源，鼓勵孩子參與社團活動以拓展視野。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "兒童健康照護兩大新制 專責醫師擴至6歲 免費心理諮商下修至12歲 - UDN",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02cFBGVmZnQWNrRE13SmsxQTRQcEJueVA5cnoteHNhY0NCT0dhRlM2WTk1d0I2d0ZBczIxbzBCWDJjVFhibXdPOGdIUVZFMk9JRWNGQnlIMGpjeVVCejFCTFozajViLVFFTERjSFdyWDFHN25seHR6cUlndw?oc=5",
+   "source": "UDN",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "政府推動兒童健康照護新制，將專責醫師制度擴大至6歲幼兒，並將免費心理諮商服務的適用年齡下修至12歲。",
+   "takeaway": "家長可多加留意政府提供的兒童健康與心理諮商資源，適時為孩子尋求專業協助。",
+   "mentions": 2,
+   "also_from": [
+    "經濟日報"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "「老師，我的孩子是資優生嗎？」學前到國小資優生6個特質 - 親子天下",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83YThTd0M4aHRPNUxuWVZwc3Y5Y2w3S1BLWmlnWHhBQ2lHZFAwdnNxb2V2T1d5Rm1sME05ODRLaHJKeWNMTXZfcVdBZFJNUVNWTVJRWW96MA?oc=5",
+   "source": "親子天下",
+   "ages": [
+    "3-6",
+    "6-12"
+   ],
+   "topic": "教養",
+   "summary": "本文探討學齡前至國小階段兒童的資優特質，協助家長與老師辨識孩子是否具備資優潛能。透過觀察六大關鍵指標，能更精準地了解孩子的發展需求。",
+   "takeaway": "觀察孩子是否展現出超齡的學習特質，並給予適當的引導與支持。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "【請問總監】內向的人OK、聽嘸台語OK、失敗了也OK──汪兆謙的「無障礙」劇團經營學 - 少年報導者The Reporter for Kids",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc2xZN0JTLUVMT0x6Si1aWXNCbEFhc25kaFVEaXB4QUphaDBCMzVCUURuYW9xdGhJRTIyQWhsbUhmc3JlcXJQX3JQekZVUklVNnNobldaNW1TR29aUE9SVWd0YlduY1RROU04OWgtTU9jYy0xZ3I1ZXZqeG0zNU9TTGFOa2hzZG1mUUwxdg?oc=5",
+   "source": "少年報導者The Reporter for Kids",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "本文介紹劇團總監汪兆謙如何透過經營理念，打造一個包容不同特質與背景參與者的無障礙藝術環境。",
+   "takeaway": "鼓勵孩子接納多元特質，並在失敗中學習成長。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "讀家觀點／重塑校園倫理讓教育回歸專業| 民意論壇| 評論 - UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MNEJmSFFrVEpsMElTMGtxV2x5NlFqeGo4VWpndUM3Z2hUNjZJeW5iYWZ1TUxWWDdDZ1U3eHU2YlBDWWU2VXRLWDFjd0FzZTct?oc=5",
+   "source": "UDN",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "本文探討如何透過重塑校園倫理，讓教育環境回歸專業本質。",
+   "takeaway": "家長與老師應關注校園倫理與教育專業化的發展，以維護良好的學習環境。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "華裔廚師慘死紐約地鐵！鍾欣怡籲：教孩子成為「不好惹」的人 - 自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LZEhMd1NELWo3THhFRVV4RzBKME9LWEp3NHRzOG9pOHF6UFdYbGpWa3NfSFRvcDJNSkNMVS1WTnNtQWRXUDRfSGMwY3FlMHQ1VUstV3dhaFBpSWNvZXRYR1RYY0LSAWpBVV95cUxOUDlSd3ZabGdYaW5CZHg2WUZCelQwdlNvbUpmNHJMOEE2Qkd4R0hpeUpTdFpCeWNYQjdOTFR4R3FxaFVDNk52c0RTemIzQlZheFBsV3pzaWh5MlFaZjhrY3Rab1lkN3pwNzl3?oc=5",
+   "source": "自由時報",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "針對紐約地鐵發生的暴力事件，藝人鍾欣怡呼籲家長應教導孩子具備自我保護意識，培養「不好惹」的氣場以應對潛在危險。",
+   "takeaway": "家長應教導孩子在公共場合保持警覺，並學習適當的自我防衛與應變態度。",
    "mentions": 1,
    "also_from": []
   }
@@ -22504,6 +22712,16 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pQmhjNHBTYkRyT3RfSnhfWFVHMkdnbm0yRmpoaDk4VC1fQW4xM3RHRTVzREkzTWR2TUpMZlJQdGczSW00b19DYm5SODh2TFc3VzNubXlLdzlISUh6UU80MmJYSVJQZVk1QjAwbm5RNS1Md3U0RlF4VUhaWVQ?oc=5",
    "title": "從幸福廚房到幸福教育 太平洋廚電捐助臺中市立啟聰學校 實踐企業共善精神 | ESG | 商情",
    "date": "2026-12-10"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TVU5yNDFUbElSLWlYWEZrSU5NdDc5Z1lERWRqN1RPbkxYeDRXaWotNEFvRThURzM0Y3JRbnBaSzFYX3BYdUxkQl81U2toeVdqbzg0Y1VlOA?oc=5",
+   "title": "我看到家長在 LinkedIn 上替成年子女建立人脈 我從未替我的 5 名子女做過這件事 - Business Insider Taiwan",
+   "date": "2026-12-11"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EdVV6TmUzdWdBYzBDV1pOQWJEREV1azlTNzY4Tk5QbV9Uck9IbDNBNXlxOHdSc054SUFDZGdOYkZocXkzRjBjS3BVSzVBUQ?oc=5",
+   "title": "高齡友善不能只靠善意！「全家」從長輩需求出發，重新設計便利商店服務",
+   "date": "2026-12-11"
   }
  ]
 }
