@@ -20837,8 +20837,10 @@
    "topic": "政策",
    "summary": "轉型正義補課第12堂課程已正式上線，主要探討美麗島事件、林義雄案以及陳文成案等歷史議題。",
    "takeaway": "教師與家長可利用此歷史課程，引導青少年認識台灣過去的轉型正義議題。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "客新聞 HakkaNews"
+   ]
   },
   {
    "date": "2026-12-10",
@@ -20880,8 +20882,10 @@
    "topic": "其他",
    "summary": "秀水陝西國小舉辦食光隧道嘉年華，透過活動將食農教育與永續發展融入學生的生活之中。",
    "takeaway": "家長和老師可透過生活化的嘉年華活動，引導孩子關注食農教育與永續發展議題。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "Yahoo新聞"
+   ]
   },
   {
    "date": "2026-12-10",
@@ -21143,6 +21147,202 @@
    "topic": "教養",
    "summary": "針對紐約地鐵發生的暴力事件，藝人鍾欣怡呼籲家長應教導孩子具備自我保護意識，培養「不好惹」的氣場以應對潛在危險。",
    "takeaway": "家長應教導孩子在公共場合保持警覺，並學習適當的自我防衛與應變態度。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化",
+   "url": "https://www.twreporter.org/a/2026-back-to-the-ritual-site-with-songs-of-pastaay-1",
+   "source": "報導者",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "本文介紹賽夏族矮靈祭（paSta'ay）紀錄片《矮人祭之歌》的數位修復過程，強調修復不僅是技術保存，更需尊重原住民族的文化禁忌與詮釋權。透過與族人溝通，修復版針對祭歌吟唱進行了消音處理，以符合賽夏族對祭儀的敬畏與慣習。此案例展現了文化資產在數位時代下，如何平衡影像修復技術與文化倫理的傳承。",
+   "takeaway": "帶領孩子認識文化資產時，應引導其尊重不同族群的文化禁忌與歷史詮釋，培養多元文化素養。",
+   "mentions": 2,
+   "also_from": [
+    "報導者The Reporter"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "減輕育兒負擔、照顧學習需求 桃園三大教育政策陪伴孩子逐步成長 - 桃園電子報",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KR0RkeFlsRG1wbTZNNWMtdnJ5bm5kX2EzZkhkLXNDZGRtQXlrc24wZDk0bHFlekUxTlh1WjhhZWsyU1A3VFdlcVZzeUo?oc=5",
+   "source": "桃園電子報",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "桃園市政府推動三大教育政策，旨在減輕家長的育兒壓力並滿足學生的學習需求。這些措施將陪伴孩子在各個成長階段獲得更好的支持。",
+   "takeaway": "家長可持續關注桃園市教育局公告，了解相關補助與資源以減輕負擔。",
+   "mentions": 2,
+   "also_from": [
+    "PChome Online 新聞"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "LCIF撥款助兒童早療 美國總會長親臨聖功醫院見證揭牌 - 今傳媒 JNEWS",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBdmdkUlhuMnFlelBpSjh2VGdYWFAzWW9Db1h0dmpJQTc5b1ZxUVJjbk5uYy1oTjZaZl9lRjBqU25oNUlYdmxjWHJ1Q2t5Mld5cDZBd2N5eHJRZ9IBWkFVX3lxTFBBdmdkUlhuMnFlelBpSjh2VGdYWFAzWW9Db1h0dmpJQTc5b1ZxUVJjbk5uYy1oTjZaZl9lRjBqU25oNUlYdmxjWHJ1Q2t5Mld5cDZBd2N5eHJRZw?oc=5",
+   "source": "今傳媒 JNEWS",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "topic": "其他",
+   "summary": "國際獅子會基金會撥款支持聖功醫院的兒童早期療育服務，並由美國總會長親自出席揭牌儀式。",
+   "takeaway": "家長可多留意社區醫療資源，善用早療服務協助孩子發展。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "台北營養午餐又出問題？仁愛國小傳多名學童不適、吃完午餐吐30次！ 北市教育局回應曝光 - 風傳媒",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52eko1R0JXX1lDTW5mVXV2c1NIazJHVUVfVnV2T2lvVDAtLTgzUV81RmFOV29fNUpxOUJsVi02bzU0N3RXVU1DdUVIOXppRHJP?oc=5",
+   "source": "風傳媒",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "其他",
+   "summary": "台北市仁愛國小發生多名學童在食用營養午餐後出現身體不適與嘔吐的狀況。目前台北市教育局已針對此食安事件進行回應與處理。",
+   "takeaway": "家長應持續關注校園食安議題，並留意孩子在校用餐後的身體狀況。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "居仁國中80週年校慶 舉辦AI教育與傳承活動 - 蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RUjRXMV8wYktYZm9EOFJGWE92dGx1U2tzLUhuQXpyaUppYi0wOUUyOFdxSW9fMUU0amotM3d0VWxnQnZUcEZHMTBnYUZ3X09ZREE?oc=5",
+   "source": "蕃新聞",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "居仁國中為慶祝創校80週年，特別規劃了結合AI教育與校史傳承的相關活動。",
+   "takeaway": "家長可關注學校如何將新興科技融入教學，並鼓勵孩子參與校慶活動以增進對校史的認同。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "耗時一年打造！「台灣媒體素養計畫 2.0」推出青少年媒體識讀與防詐實戰教材 - 台灣事實查核中心",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQMDR1cDFEaFoydEE4eVZtSnJiYjBPczdmQ3JnbHNHN2xpdXZaMzFIQ0ZmdC1aRWxtcGw4QjBuamVtZUxIZHRGWjZMeTdreHVENVFPSG0yNDBqVGRBSnhHUGp2a1Q2bmx0OGNGWW9UN1RKc0VQckVMdW83TmZMajFSZWtuZi1PbDZQTWRITW16UW1henVQUEQyNk5hNUpiZmtVOEZvLTNTdTI3NS1ZX0hYXzh1dXFtdU1uYUZLbWlDaDNyTUE1eFpaclRTS0NKYXo4UHFMY3hRRnlhNkFVUXdQNTM2NzdqRFpIN01udTd2ZFROLVM1d2hrVF9FN083dFZBblF6VGswbnQzTF8ya2xaZ3BFVVVEWTF4eUtnVXVldFdIU2tTQk82ZjhjV1BVblpQeHFvMDFBUlA5WTdNd21Kc0V3?oc=5",
+   "source": "台灣事實查核中心",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "台灣事實查核中心推出全新的媒體素養計畫 2.0，針對青少年設計了媒體識讀與防詐騙的實戰教材。",
+   "takeaway": "家長與老師可運用此教材，引導青少年提升辨識假訊息與防詐的能力。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "莒光獅子會捐贈社服金 攜手高雄「張老師」深耕青少年心理健康 - 蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44NnRXT1Vfa1hrNkRLeUF6ckNWdkdEOFRLTXpqWmxlMFFVeWgxazhhS0lIcWI0cWtiSFp2YURLN1ZfYUZ4RkVlNlg4YmxIZUlMRFE?oc=5",
+   "source": "蕃新聞",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "莒光獅子會透過捐贈社服金，與高雄「張老師」基金會合作，共同推動青少年的心理健康輔導工作。",
+   "takeaway": "家長可多留意青少年心理狀態，並善用專業輔導資源尋求協助。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Muse AI台灣開放！免費交辦AI代理，老師3個情境與5項安全設定一次看 - 翻轉教育",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZV283UHNadC1HdXRyYnRFbjVPWkNGRkZQQmo2ZXdBa0tPczQtb2w2UG5TaUlpMjJlc3NLQ1RLUldRMHlBR1A2N09VcHpfeEd2U05fbldYcGNISjA?oc=5",
+   "source": "翻轉教育",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "Muse AI 服務已在台灣開放，提供教師運用 AI 代理協助教學任務。文章整理了三個教學應用情境，並提醒教師需注意五項安全設定。",
+   "takeaway": "教師可嘗試運用 AI 代理輔助教學，但務必優先落實各項安全與隱私設定。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "群創把淨零帶進校園，陪孩子從遊戲中學減碳 - CSR@天下",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUUFkeUFyM25uMVh3U3ZmVXlzNnM3V1FJTUI3MmFpVlc1ZFJNTVNHLXpzdU9xaXpNelpobW5LTmk5bmR3a19CR2R2c2lyb0hZeWlSWThR?oc=5",
+   "source": "CSR@天下",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "群創光電透過遊戲化教學，將淨零碳排的環保概念帶入校園。讓學生能以輕鬆有趣的方式，學習減碳與環境永續的相關知識。",
+   "takeaway": "家長與老師可鼓勵孩子參與環保遊戲，將永續觀念落實於日常生活中。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "鴻海偏鄉AI扎根計畫奪金獎 助學生接軌AI時代改變未來選擇 - 自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBTHNfY1dsbjVIUkhmbXJvd3VaeEg4SzRTdFlHYTZ3aDI2YkhSZWhLNGthYlNtZXh5Q2hBRTAxcFUzOE1zQk0tU19uVjdaeFp6aG9fekNEQ0E?oc=5",
+   "source": "自由時報",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "鴻海推動偏鄉AI扎根計畫，透過教育資源挹注協助學生提升科技素養。此計畫旨在縮短城鄉數位落差，讓學子能順利接軌AI時代並拓展未來職涯選擇。",
+   "takeaway": "家長與老師可多留意企業推動的數位教育資源，協助孩子提升科技競爭力。",
+   "mentions": 2,
+   "also_from": [
+    "自由財經"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "金美附幼走讀金山老街探究學習認識家鄉文化| 地方 - 中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Reks2R1dmazM2OTlGV0oxdUk1N3ZDSUg2NFBKdDJ3SVhpbjZzS2pHNllIYlZOM0Ewa0NsVEVRSG1yOGVfX3J1NEpUY0RnTGhFLUF1LWR4Rmo5YXp5Z2xB?oc=5",
+   "source": "中央社 CNA",
+   "ages": [
+    "3-6"
+   ],
+   "topic": "學習方法",
+   "summary": "金美附幼透過走讀金山老街的活動，帶領幼兒進行探究式學習，藉此認識在地文化。",
+   "takeaway": "家長與老師可透過實地走訪社區，引導孩子在生活中探索並連結在地文化。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "英國明年正式將社群帳號門檻提高至 16 歲！一次看懂全球八國兒少數位保護懶人包，法規上路前家長先做這三件事 - Mombaby 媽媽寶寶懷孕生活網",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTLVlyLXZkSnJwUnY1RE5EN3hFRmFuZ0FSOFpWSHk0NlFZR1FXSTB5WVl5YktmMDdLeURKaUJDNnRkU0dVZnZCS1R1Tno0VFZLaDhfTS1R?oc=5",
+   "source": "Mombaby 媽媽寶寶懷孕生活網",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "英國計畫將申辦社群帳號的年齡門檻提高至十六歲。本文整理了全球八國針對兒少數位保護的相關法規。家長可在新法上路前，先參考並採取三項因應步驟。",
+   "takeaway": "家長可參考各國數位保護趨勢，在法規上路前陪伴並引導孩子健康使用網路。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "番雅拉國小舉行畢業典禮加馬威：教育是大家共同責任攜手為孩子創造更好學習環境 - Newswav",
+   "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxPVU04a3RWWXNkdDk5dG9QejJVSU5EV2RFYjZTTUxVMTNsNHhfSy15Wnl2UEFuam1RcE03c1BMTERqN2NnbkIzTzJrZlpkTW9Zai1mQnNNQVBEYVhOcmxlUHBoSXVsSXBtVXUxS2V6QkllZ0NKelAxUk9zeFVMT0l5VGlhalhBTkJZV2UzdS1GTDJhdUt5Zmo3M0pBdEdoZmowWTdWbHRmTnlaMWplTEJmclUtMWtkeGhVMmJEd1k1N0FjYy04OHRVSmZ3bG9IVjJwY3NVbmFZbTBaZ0dUMU5MejBQdDViZE5ibmg2SGJjdzR0c2Z2TVpZRGlhalMta0tzbnhJRVBpUXlfRlNJYXkyRDJWX0ZfNFNULXJtV1drOWg5RzI1bUs0MWxjS3NJZWNqVGtaLVY4cXJIZXVmM25LUW52MWFIalZzQl9ZdjV4ZTYzVnVVUm55RWgtcFpLMndmOEtFdUwycDJRYk80dGpHSkdJOFU3NHRaQ0F3U2doQ1NUZWZ3R2RReVFQeFhlNEZ2dFl6czZsdTJYTkp1LWM5SW1fUkNXcWk1SXdUd3duZEh0RVRIWDN3LWJqUmNySVJOdGFLU182WGJEdmcybXFxTXZ3UVF2ZHZ4emJIOFFtTmxVWXdOMWQ3d29fQmY1R3RXdWRiQ19GQmVwZXJRclJiZFNGejc?oc=5",
+   "source": "Newswav",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "其他",
+   "summary": "番雅拉國小舉辦畢業典禮，加馬威強調教育需仰賴眾人共同努力，以營造更優質的學習環境。",
+   "takeaway": "家長與社區應積極參與學校事務，共同支持孩子的學習與成長。",
    "mentions": 1,
    "also_from": []
   }
@@ -22721,6 +22921,16 @@
   {
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EdVV6TmUzdWdBYzBDV1pOQWJEREV1azlTNzY4Tk5QbV9Uck9IbDNBNXlxOHdSc054SUFDZGdOYkZocXkzRjBjS3BVSzVBUQ?oc=5",
    "title": "高齡友善不能只靠善意！「全家」從長輩需求出發，重新設計便利商店服務",
+   "date": "2026-12-11"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zR05KakJpR1VaRTdodjZrWUVDZGlma05CWnRCcDVHY1ZtdDR3ZXNuV0hOSEowYnZfalVlU29raHVWSTBZM05yUVFsdUo0anZhVnc?oc=5",
+   "title": "職場上，「繞遠路」不一定是壞事？──盤點我從3 位日籍主管身上學到的事｜葉臻／台灣視點，東京餘裕｜換日線",
+   "date": "2026-12-11"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTdMWVpnWnZGNEpPVVpuTWJWLTR2cENRb1QzZEw2ZHhfMUVTVVJWaWVRVUxGZ1BORlJBd29KcndPQlZvRWMwb1pxWW9fbGFFaE9DbGZucGdVQWNKemZRanlKeFNfbkRyejhmWmJRMmhtM2w5cFpyaW90SkEyV0R0bm5NUVc2Zl9SSWFXLW5iek9iZ2lfak16c2hCN1A5VVl6bFpXNzVDN3NwZHkxQU9sYmtQZTdSaDgtU1E?oc=5",
+   "title": "【投書】「我們不想只是僥倖活下來」：東京馬喰町站事件後，夾縫中的在日中國女性行動者們",
    "date": "2026-12-11"
   }
  ]
