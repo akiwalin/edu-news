@@ -21181,9 +21181,10 @@
    "topic": "政策",
    "summary": "桃園市政府推動三大教育政策，旨在減輕家長的育兒壓力並滿足學生的學習需求。這些措施將陪伴孩子在各個成長階段獲得更好的支持。",
    "takeaway": "家長可持續關注桃園市教育局公告，了解相關補助與資源以減輕負擔。",
-   "mentions": 2,
+   "mentions": 3,
    "also_from": [
-    "PChome Online 新聞"
+    "PChome Online 新聞",
+    "蕃新聞"
    ]
   },
   {
@@ -21315,8 +21316,10 @@
    "topic": "學習方法",
    "summary": "金美附幼透過走讀金山老街的活動，帶領幼兒進行探究式學習，藉此認識在地文化。",
    "takeaway": "家長與老師可透過實地走訪社區，引導孩子在生活中探索並連結在地文化。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "放言Fount Media"
+   ]
   },
   {
    "date": "2026-12-11",
@@ -21343,6 +21346,204 @@
    "topic": "其他",
    "summary": "番雅拉國小舉辦畢業典禮，加馬威強調教育需仰賴眾人共同努力，以營造更優質的學習環境。",
    "takeaway": "家長與社區應積極參與學校事務，共同支持孩子的學習與成長。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-12",
+   "title": "從調查泥淖到前端防制：把老師留給孩子，為學生打造幸福學習情境 - 翻轉教育",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IS0dHLUlSX2IxT2ZYc2ZZMWlfX05ncDdMZVF2T3gzWVFmMkpLN2NZNUY4NFRhdmRWeHZISktqMEp6TGpQVnAyYWFXV0xTYnJjRDc1dWdfdnVWNms?oc=5",
+   "source": "翻轉教育",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "本文探討如何透過減少行政負擔與調查工作，讓教師能將心力回歸於教學現場。目標是為學生創造更優質且幸福的學習環境。",
+   "takeaway": "關注教育行政減量議題，支持教師回歸教學本質以提升學生學習品質。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-12",
+   "title": "國教署深化全面性教育 精進教師專業知能守護學生身心健康 - 教育部全球資訊網",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ISWR1Q0hkTk1yWVZlVndsemxQNUs2YkxuZHY3Wl9HWTRzTGVFMEtuRXRhM1RKQllzNFVVT2JJZGp0aTVHT0dfclp6amlhOHBJaHVYc0ROUTBMNUItaXFJS21jNGFDZW5aTnhmLXVlblc4ajNzNW9Ob2xBV1d5OEk?oc=5",
+   "source": "教育部全球資訊網",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "教育部國教署致力於推動全面性教育，並透過提升教師的專業知能，以確保學生能獲得正確的性教育知識，進而守護其身心健康。",
+   "takeaway": "家長與老師可關注學校推動的性教育課程，並適時與孩子進行相關議題的溝通。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-12",
+   "title": "孩子總是講不聽、學不會？教養專家揭「4大關鍵」：不是小孩笨，其實是父母用錯方法 - 天下雜誌",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UMEh1LWdDVFk5aGdqbmtLRnBXOTdRUjloWEs1RzN0SkxveWdmUl9rNDRGRll6clR2M21sS1M2NkhsenlPSzFsYlRycEljUQ?oc=5",
+   "source": "天下雜誌",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "當孩子出現溝通困難或學習成效不彰時，問題可能不在於孩子本身，而是家長採用的教養方式需要調整。專家指出掌握四個關鍵要素，能有效改善親子互動並提升孩子的學習表現。",
+   "takeaway": "面對孩子講不聽時，應先檢視並調整自己的溝通與引導方式。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-12",
+   "title": "居仁國中歡慶80週年 95歲校友領八代師生進場、千人搖滾傳承校友情 - 今傳媒 JNEWS",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwc0pZbzhaQmtiNlFremkxQjhpUVJScmV4dHFBcE85ODlrZi1Rel9oejdDbVJrOERtamItaFpRbW9kWUlmcENiZnJBWDNRVkp5UXFLeDRtUEdtZ9IBWkFVX3lxTFBwc0pZbzhaQmtiNlFremkxQjhpUVJScmV4dHFBcE85ODlrZi1Rel9oejdDbVJrOERtamItaFpRbW9kWUlmcENiZnJBWDNRVkp5UXFLeDRtUEdtZw?oc=5",
+   "source": "今傳媒 JNEWS",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "居仁國中舉辦80週年校慶活動，邀請跨世代校友與師生共同參與慶祝。透過千人活動展現學校歷史傳承與凝聚力。",
+   "takeaway": "可藉由校慶活動引導孩子認識學校歷史，培養對校園的認同感與歸屬感。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-12",
+   "title": "灃食「營養5餐」入彰化34校 陪伴288名學童建立飲食素養 - 蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uYnlNenpyeEV4Zkkwcmd6eTdlYWtWbkd0MFNCN1QwWWNaYmRLYlI0TUtzWEhVTTR1d1FZZHFuLS1WSk4wVFJhUDJrMU1PVzhBOVE?oc=5",
+   "source": "蕃新聞",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "其他",
+   "summary": "灃食教育基金會將「營養5餐」計畫推廣至彰化縣34所學校。此計畫旨在協助288名學童建立正確的飲食素養與觀念。",
+   "takeaway": "家長可關注學校的飲食教育資源，並在家中落實均衡營養觀念。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-12",
+   "title": "自殺已成青少年第二大死因！政府將強化兒少心理健康支持，從出生到成長建立完整照護網絡 - Mombaby 媽媽寶寶懷孕生活網",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EVUt0ZWtveDlvRmdqLURWdy10Z0w0VGVBOUxxNGpDT3Qtbkd0RTdDdUdaRk1ZNTZDRVhwVXI0UU9rRVVidUNLTTBNMnFEd0dYdEVXZlVn?oc=5",
+   "source": "Mombaby 媽媽寶寶懷孕生活網",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "鑑於青少年自殺率攀升，政府計畫建立從出生至成長階段的全面性心理健康照護體系。此舉旨在透過完善的支援網絡，強化對兒少心理健康的關注與保護。",
+   "takeaway": "家長與老師應多留意孩子的心理狀態，並善用政府提供的心理健康資源。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-12",
+   "title": "結合AI與科學探究 國教署辦理食農教育科學家培育成果線上觀摩 - 教育部全球資訊網",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mWE5lVXpReVNBZFhfSmxzVWZPRW80bXZsSXZjc2ZtTm55OTVPeDlRek9YLXgwUGNpZGpYc1pUbU5sc2d2OENGZmZ3RWtybzlGanh2SFRKWkJYd1dpWFVxaWF6eWZ4UTBxZnFKdzk0MXZpN2kyS1NtaFBVSDlVSlU?oc=5",
+   "source": "教育部全球資訊網",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "國教署透過線上觀摩會，展示結合人工智慧與科學探究的食農教育培育成果。此計畫旨在提升學生運用科技解決農業與科學問題的能力。",
+   "takeaway": "家長與老師可鼓勵孩子嘗試將科技工具應用於生活觀察與科學實驗中。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-12",
+   "title": "數學寫錯只是粗心大意？孩子多半不是粗心，是「粗新」！ - 翻轉教育",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zclZVTTRMeVE0a0JOdGRlLXRCNlpzSS1OUWlET3AtQXpGQ0o0aUdzckl2SWJiTk05TVdSY0tiOFFpTTRmcW5CRTRxZW9wNVY5Z1lBOURldmpyR2s?oc=5",
+   "source": "翻轉教育",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "孩子在數學運算上的錯誤，往往並非單純的粗心，而是反映出思維過程中的盲點。家長與老師應重新檢視孩子的思考邏輯，而非僅將問題歸咎於不夠細心。",
+   "takeaway": "面對孩子的錯誤，應引導其釐清思考過程，找出真正的邏輯漏洞。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-12",
+   "title": "台大電機畢業竟跑去捕魚 胡采蘋算出「教育成本上看500萬」 喊話父母別再逼孩子 - 自由娛樂",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VdmRtNDRmQ08zTHh4OFU5MFJhM1FOZTVmTnRhSnltQWhFMjVDSGUtTnBjY0EwSmJ3MXpoVVJuTU1tWF9qMDFDWEU4a3pCdjBCeDNQYUFSOF95a1pa0gFiQVVfeXFMUE5oTUwtMGU0V2Y2UlBHQjd4ekFMUFFOYVhKM19pc0FBVzlLZFVKanQ4a3lYMXB3YThoQUZQdTJsTVFTbFN4WHRlaFI1LXpRN01zckhVbmpjVnBYQkloZ18tNUE?oc=5",
+   "source": "自由娛樂",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "針對台大電機系畢業生選擇從事捕魚工作的現象，評論者指出高昂的教育投資成本，並呼籲家長應重新思考對子女職涯的期待與壓力。",
+   "takeaway": "家長應尊重孩子的興趣與選擇，避免過度將教育投資視為職涯的唯一路徑。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-12",
+   "title": "走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定",
+   "url": "https://www.twreporter.org/a/2026-back-to-the-ritual-site-with-songs-of-pastaay-2",
+   "source": "報導者",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "本文紀錄賽夏族paSta'ay十年大祭的準備與儀式過程，展現族人對傳統文化的傳承與重視。透過祭歌練唱、肩旗與臀鈴等儀式，族人不僅維繫了與矮靈的約定，也凝聚了家族與部落的情感。即便祭典過程嚴肅且充滿禁忌，族人仍透過世代參與，在反省與謙卑中傳承民族精神。",
+   "takeaway": "透過參與或閱讀文化祭典，引導孩子認識多元族群的歷史記憶與文化傳承價值。",
+   "mentions": 2,
+   "also_from": [
+    "報導者The Reporter"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "新北發表探究式園本課程專書 集結4年 共學5園案例 - 中華新聞雲／中華日報",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92MEZqTkVjTzBXa3l0a1I5YnJ2SUNzcFBIV1J1ZkdrTDg1eUN6eFRFY1hsWXlVblB0QnE3NTVHLWhuWUNpRS11WS1zX0E1MnkzTHc?oc=5",
+   "source": "中華新聞雲／中華日報",
+   "ages": [
+    "3-6"
+   ],
+   "topic": "學習方法",
+   "summary": "新北市教育局彙整了四年來的教學成果，出版專書分享五所幼兒園推動探究式課程的實務經驗。這份資源旨在提供幼教現場更多元的教學參考案例。",
+   "takeaway": "幼教老師可參考書中案例，引導幼兒透過探究式學習主動探索知識。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-12",
+   "title": "國泰世華深耕偏鄉金融教育 前進嘉義雙溪國小助學童扎根理財防詐知識 - UDN",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aR2dWNnE5ZHROdjRqNDlDYWxsbVdLRl9ubkNxWlpiTHI4d0EtRGtJVkV3ZTI2SWFrVUNNVHVWOV9YOWJaYmtVZHRzV09XSEJGUzAwdkp30gFWQVVfeXFMT1pHZ1Y2cTlkdE52NGo0OUNhbGxtV0tGX25uQ3FaWmJMcjh3QS1Ea0lWRXdlMjZJYWtVQ01UdVY5X1g5Ylpia1VkdHNXT1dIQkZTMDB2Snc?oc=5",
+   "source": "UDN",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "學習方法",
+   "summary": "國泰世華銀行前往嘉義雙溪國小，透過金融教育課程協助偏鄉學童建立理財觀念與防詐意識。",
+   "takeaway": "家長可引導孩子從小建立正確的金錢觀，並教導基本的防詐騙知識。",
+   "mentions": 2,
+   "also_from": [
+    "udnSTYLE"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "95 歲校友帶八代學弟妹進場！居仁國中80 歲生日，用 AI 和搖滾一起慶祝- 生活新聞 - PChome Online 新聞",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMVBCeXYxNGtJTl9nb3dsVXdPVGFLWXBVZ2dCZ01JZl9pcXpFR3c2bFpiZkZSVjdKaHBLNE0zNmNscVRNMDhoWS1QRU44ODZQN3BLS1BkMXRpZmdSekNkZnNFRWlOcjFoOVIzWUcwN0hxT0l6bUVsOGhkUEJBa2JuM1RtbUQ5OXRa?oc=5",
+   "source": "PChome Online 新聞",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "居仁國中舉辦 80 週年校慶，邀請跨世代校友共同參與慶祝活動。學校結合 AI 科技與搖滾元素，展現創新的校園慶典氛圍。",
+   "takeaway": "可關注學校如何透過跨世代交流與新興科技應用，提升學生的校園認同感。",
    "mentions": 1,
    "also_from": []
   }
@@ -22932,6 +23133,16 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTdMWVpnWnZGNEpPVVpuTWJWLTR2cENRb1QzZEw2ZHhfMUVTVVJWaWVRVUxGZ1BORlJBd29KcndPQlZvRWMwb1pxWW9fbGFFaE9DbGZucGdVQWNKemZRanlKeFNfbkRyejhmWmJRMmhtM2w5cFpyaW90SkEyV0R0bm5NUVc2Zl9SSWFXLW5iek9iZ2lfak16c2hCN1A5VVl6bFpXNzVDN3NwZHkxQU9sYmtQZTdSaDgtU1E?oc=5",
    "title": "【投書】「我們不想只是僥倖活下來」：東京馬喰町站事件後，夾縫中的在日中國女性行動者們",
    "date": "2026-12-11"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MNGJMTWV2Qlp0VkNFei1TUHVzR3R3bnFiVWxMVDlDTlJfN3BGQ1NzUFlPRkVjdXVpN3poUlNOVG11d21aNXJtX0xKYnNfVVFNbV91LUw0UQ?oc=5",
+   "title": "我在 22 歲成為母親 原本被期待放棄夢想的我很慶幸沒有這麼做 - Business Insider Taiwan",
+   "date": "2026-12-12"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56N1dvdTR2Rnh4VE5oeFdzOFRhTkV6aGRMM3RUYTI2bjVOSGtFZ1NvVnZpQ2tZd2M2LXNQZlBrYmtIMzVoWHVTMHFLQWxHeFpseGc?oc=5",
+   "title": "下班收到工作訊息，到底該不該回？我從美法澳台經驗，看職場「離線權」該怎麼畫界線｜傅逸群／讀者投書｜換日線",
+   "date": "2026-12-12"
   }
  ]
 }
