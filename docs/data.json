@@ -21664,8 +21664,10 @@
    "topic": "政策",
    "summary": "教育部國教署與眼科醫學會合作，共同推動偏鄉地區學童的視力保健服務。",
    "takeaway": "家長應重視學童視力檢查，並留意偏鄉醫療資源的相關衛教資訊。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "蕃新聞"
+   ]
   },
   {
    "date": "2026-12-12",
@@ -21710,8 +21712,10 @@
    "topic": "其他",
    "summary": "台中市家庭教育中心舉辦志工表揚與授證活動，並感謝服務超過三十年的資深志工光榮退休。",
    "takeaway": "家長可關注家庭教育中心資源，獲取相關親職諮詢與支援服務。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "LINE TODAY"
+   ]
   },
   {
    "date": "2026-12-12",
@@ -21988,8 +21992,10 @@
    "topic": "政策",
    "summary": "臺東縣政府透過跨領域交流，致力於強化當地的兒童照顧服務網絡，以提升整體專業服務量能。",
    "takeaway": "家長可留意在地兒童照顧資源的整合與服務品質提升。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "中央社 CNA"
+   ]
   },
   {
    "date": "2026-12-13",
@@ -22002,8 +22008,10 @@
    "topic": "政策",
    "summary": "台北市國小數位診斷系統傳出將停止運作。教育局對此回應，學生仍可利用其他線上資源進行自主學習。",
    "takeaway": "家長可關注教育局公告，並引導孩子運用其他替代的線上學習平台。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "LINE TODAY"
+   ]
   },
   {
    "date": "2026-12-13",
@@ -22289,6 +22297,206 @@
    "topic": "政策",
    "summary": "桃園市舉辦身心障礙學生適性輔導博覽會，旨在協助學生探索適合的升學與學習管道。活動透過資源整合，幫助孩子規劃未來的教育發展方向。",
    "takeaway": "家長可多留意適性輔導資訊，協助身障孩子選擇最合適的升學路徑。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "【投書】再見Punch！從實驗室到動物園，那些小猴子們教會人類的愛與勇氣",
+   "url": "https://www.twreporter.org/a/opinion-goodbye-punch",
+   "source": "報導者",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "本文透過日本獼猴Punch依賴玩偶的案例，探討心理學中的「過渡性客體」與「安全堡壘」概念。文章回顧了哈洛的恆河猴實驗，強調幼兒發展中情感連結與肢體接觸的重要性，遠勝於單純的生理需求。Punch的成長歷程展示了早期依附關係如何影響個體的社交能力與心理韌性。",
+   "takeaway": "理解依附關係對孩子的重要性，適時提供安全感與情感支持，能幫助孩子建立自信並發展良好的人際關係。",
+   "mentions": 2,
+   "also_from": [
+    "報導者The Reporter"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "title": "教保人員課後須備課、處理行政 籲增加「間接教保時間」 - 公視新聞",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BTEd6blZ1ajdqOVMwaVVoQXctcE9yaXN3dVdKUjdjNU5fMWlLbEduSHVLNlowWE9nU1RWYnhaU1JhRmZGSUptWVg1cDJNV0E?oc=5",
+   "source": "公視新聞",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "topic": "政策",
+   "summary": "教保人員反映目前課後需負擔大量備課與行政工作，導致工作負荷過重。相關團體呼籲政府應增加間接教保時間，以提升教學品質。",
+   "takeaway": "家長可關注幼兒園師生比與教學品質，支持教保人員擁有充足的備課資源。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "青少年輕生人數攀升！去年60名未成年者死亡，衛福部明年砸4.3億心理諮商補助下修至12歲 - Mombaby 媽媽寶寶懷孕生活網",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOM1p1b3JwT1B2ZTZONWZ6ZFlYRm8xNnZFY3h0ZmRaeHRzLWlsLUIyczg4b3R2QXVuY0lYU051N0s4ZG03NVdRRHlMaFdoUU1lX0E2QXN3?oc=5",
+   "source": "Mombaby 媽媽寶寶懷孕生活網",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "針對青少年自殺率上升的趨勢，衛福部計畫投入4.3億元預算，將心理諮商補助的適用年齡門檻降低至12歲。此舉旨在提供更早期的心理支持，以協助面臨情緒困擾的青少年。",
+   "takeaway": "家長與老師應多留意青少年的情緒變化，並善用政府提供的心理諮商資源。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "兒童「7+2預防保健」＋「6次發展篩檢」 - PChome Online 新聞",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYlpnVWlxS0hsWWllTzZSbDJIdkw2d0RLYUNZMFlrRDVKdHBleWFmd2NEb3lwM2dIN29pd2lYQU9fQ1RLbHVsOEROdWU3ZXBPckRiajl0NWVTNUFpcGNQZ2ZUdV93WGJ4TFlnQXRLRllVMjNuUVdZLXVnc0RFU0RHWERmZzM?oc=5",
+   "source": "PChome Online 新聞",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "topic": "其他",
+   "summary": "政府提供兒童預防保健服務與發展篩檢，協助家長掌握孩子的健康與成長狀況。",
+   "takeaway": "家長應善用政府提供的健檢資源，定期帶孩子進行發展篩檢。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "明里國小第一學期親職教育活動暨班親會 - 更生新聞網",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9YQ3E0WTI3LW5UenFtOElyb25lbzI2bTBxSEwxTGtWLUVudUVwR0FmNm5rdEtCUk1zcEhKV1R2NVhJcmJMWHQ3TjVn?oc=5",
+   "source": "更生新聞網",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "教養",
+   "summary": "明里國小舉辦第一學期親職教育活動與班親會。",
+   "takeaway": "家長可透過參與班親會，與教師建立良好溝通管道並了解孩子在校學習狀況。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "打造沉浸式英語學習環境 中信國際小學讓英語成為探索世界的工具 - 蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2TEN5Z1dMdmpIaXR5UWxiNUxnM1JmdGNYUl9FMXV4SXR3dUFVeU5UX2JlU0MyM0dkUGFKNW4ySERSM0xTUTIyUEYxUTMwOEdrelE?oc=5",
+   "source": "蕃新聞",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "學習方法",
+   "summary": "中信國際小學透過營造沉浸式英語環境，將語言轉化為學生探索世界的實用工具。",
+   "takeaway": "家長可評估學校如何將語言學習融入生活情境，提升孩子的學習動機。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "【五餅二魚專欄】心理健康值得越來越看重嗎？ - 基督教今日報",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzN5M1pxekhBNUdVODZxeXBQTVdSenVjd0tOY19wVXVRZTM5NWRqTkxnRGpRSTlNaU5yaUJNVzVYYk4xbFYxNl80VEoyejlfRDZRS19kUzRqQnFTWkU2Sk81UUJ2djRiWTFESGJMdUVza3NpZFNGcUM2dVJzYzBTM3piZGI1Z2tnck9neHlmMFUtM2hBR0doM05rNmhHbnpyNG9QY2REdTFsOG5na1hpdHJYUDFTN2RyNk45VXpDaFFUdw?oc=5",
+   "source": "基督教今日報",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "本文探討在現代社會中，心理健康議題的重要性是否應受到更多關注。",
+   "takeaway": "家長與老師應持續關注孩子的心理狀態，並重視心理健康教育。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "從動手做探索未來！國教署攜手地方打造多元職探場域 - 教育部全球資訊網",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2T19QNS1zbnlSYmxWcmlYVVphNGx0cmlqVk1YWWZjVDNVMVZQX2xfbFFRZmpYRFhLZFFrbmFPcnhwUGdmRllrR3QtS0lMQ3E5Y0hjRmtyWEVTSlEzdU5zbW9BcHdfTUo1LWxkTHBNenBuMm5tNzBONWNuTzcxWDg?oc=5",
+   "source": "教育部全球資訊網",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "教育部國教署與地方政府合作，共同規劃並建置多元化的職業試探體驗場域。此舉旨在透過實作活動，協助學生及早探索未來職涯方向。",
+   "takeaway": "家長與老師可多留意學校或社區提供的職探活動，鼓勵孩子透過動手做發掘興趣。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "從YT 到短影音世代（上）：孩子的好奇心總被下一支影片打斷 - 親子天下",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iMU9BRm9LbkowMGJQbzFITDFwMmNPRVRfODNnUnhwYi1aN0w4OUxhLVkxWERyNk14a3JUbW4zNG94eWVNWVFFYmlONHRaM0d0V1VQdzY0OA?oc=5",
+   "source": "親子天下",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "短影音內容容易分散孩子的注意力，導致他們難以維持對單一事物的專注與好奇心。",
+   "takeaway": "家長應留意短影音對孩子專注力的影響，並適度引導其數位使用習慣。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "新北教育出版「8成就∞」專書 22篇故事紀錄八年教育蛻變 - UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WZGpsU2VtZXhCejNXUzI2aXVwMUszQVR3ZktGT0ZxMEJSNERlekgwTlQ5VU9tZW1rRW4zSlE2eHUzMGIxQ0tUU2FjMDVhTkNC0gFWQVVfeXFMTTlCTUlqSFZlcG9SaTZGY2NTaG9ZOWU2S0FiWGY2c29hRGRjbmlueFNMTFo3d21DM3ZXQkNpSXBsT3Fzc1FXWU9BVzQycnlHd1htb1JSZFE?oc=5",
+   "source": "UDN",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "新北市教育局出版專書，透過22篇真實故事回顧過去八年的教育改革歷程與成果。",
+   "takeaway": "家長與教師可透過此書了解在地教育政策的發展脈絡與轉型方向。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "成就孩子音樂夢 教育部樂器銀行今年媒合520件 - 自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jNWFoamUwLVo1UmtYTVVYdE9vWEFULWFQLTBHcGRKN0tGbEVUVHFlUXE3ZjF6NmpUNURmczd5c3o0VjJWSHF4bEVIcllwb0xPby1uanBzN25jRVVzRzNSZHlQelY?oc=5",
+   "source": "自由時報",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "教育部推動樂器銀行計畫，透過資源媒合協助學生取得樂器。今年已成功完成520件樂器媒合，支持孩子們的音樂學習夢想。",
+   "takeaway": "家長與老師可關注教育部樂器銀行資源，為孩子爭取學習音樂的機會。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "公幼教保員調薪掀論戰 全幼產：別吹熄別人的光 - UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FZUpUcnVOcjlEWVJtY2NjMjc0UWo2SWJHbTMzVkh0ZHd3ME5abDFGQzNIUVA5ODFjbVpKVnVpT1NvWUZpQ0Y2VDhpSUU5Rldq0gFWQVVfeXFMTW1GZEEyU29PT0hEWVNnVzdaZHJwYUU3dTJENUMtQ2kydHhGN0lHVFczWWFVdUs1NmxRanBINFNmRWNtd3FjbE12b010aDFRTldkSzJIZ1E?oc=5",
+   "source": "UDN",
+   "ages": [
+    "3-6"
+   ],
+   "topic": "政策",
+   "summary": "公立幼兒園教保員的薪資調整議題引發各界討論與爭議。全幼產呼籲應重視教保員的權益，避免影響教育現場的穩定性。",
+   "takeaway": "家長可持續關注幼教政策變動，並理解教保員薪資結構對教學品質的潛在影響。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "從校園攀樹到推廣至70所學校 同安國小打造親近自然的教室! - 觀傳媒",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Wb1ZvNjQ1akU1WHd5a1Q2R2YzMkh2N3gwZXh5MFlPM09hanBLakRHdndxRVJ1MW9IMVk3Q01iekJ5Yy02dnZxb1d4cHowWTJYcExTREhRbw?oc=5",
+   "source": "觀傳媒",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "同安國小透過推動攀樹活動，將自然環境轉化為多元的學習場域。此計畫已擴展至多所學校，鼓勵學生走出教室親近自然。",
+   "takeaway": "鼓勵孩子參與戶外探索活動，透過親近自然培養觀察力與身體協調性。",
    "mentions": 1,
    "also_from": []
   }
@@ -23947,6 +24155,16 @@
   {
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zbndPS243SmhyOXVfeUhXbVZQOUMzeFpxU0stVVlNOHFxWktlbWw3dTJBWFBmZEhCRGZ3M0hwQXhfS1kzTllUZHAyVUxMb29TWmFueWdjSlBQQnFR0gFiQVVfeXFMTUFiVmZTcjZBdnRKUl9PaFA2Ti13UVdxSmpRSjRXd0tLZDR1cFY1WTVZLVB4bDd2Zy1tVHVmdUdUOE1WZWtGRlhSRDRLRWc2RXhtOGJDQVJrTWxDbUpwZmRLWmc?oc=5",
    "title": "台大電機學霸棄高薪住山林引熱議！葉丙成揭昔日貢獻：他早就還了",
+   "date": "2026-12-14"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSR2wwcDV2d1dGNjd3X1hMRkotNHJ2ZDBnRHFiV1lQMjBIV3N1VlpQcW5yS1JrM1hBeWtJeWtBelpSVVZxakRSOFFEVDFueG9sZ2c?oc=5",
+   "title": "除了打工、追劇，寒假還能做什麼？《換日線》給大學生的 6 個假期生活提案",
+   "date": "2026-12-14"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55X1ZMYVlNbkNkdktlUEc0MGVxS2JuZjV6RklsNXBLWVZwN1JvWnJ1bHZycEhmRDlpMWxzNk5WOE5nd2NFTGptS1BHVlJjVlBtMC1VU0RIS1RBSzlSR2hmWVJacHJrQQ?oc=5",
+   "title": "《新竹生活》12 月號出刊 高虹安市長邀市民展開跨時代文化對話",
    "date": "2026-12-14"
   }
  ]
