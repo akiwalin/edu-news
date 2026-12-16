@@ -21870,8 +21870,10 @@
    "topic": "政策",
    "summary": "宜蘭縣政府公告116學年度特殊需求幼兒的優先入園鑑定安置申請時程，家長需於明年1月11日至22日間完成報名。",
    "takeaway": "家中有特殊需求幼兒的家長，請務必留意報名期限並備妥相關文件。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "理財周刊"
+   ]
   },
   {
    "date": "2026-12-15",
@@ -22304,9 +22306,10 @@
    "topic": "政策",
    "summary": "高雄市教育局透過推動閱讀平台與學力提升策略，有效提升學生的學習成效。此外，會考寫作測驗在升學比序中的權重已調整至第五順位。",
    "takeaway": "家長與老師應留意升學比序規則變動，並鼓勵孩子善用閱讀平台提升寫作能力。",
-   "mentions": 2,
+   "mentions": 3,
    "also_from": [
-    "工商時報"
+    "工商時報",
+    "翻爆"
    ]
   },
   {
@@ -22353,6 +22356,213 @@
    "topic": "教養",
    "summary": "本文透過學校營養師的視角，探討學生在校午餐時出現剩食現象的背後原因。文章旨在分析孩子飲食習慣與校園午餐環境之間的關聯。",
    "takeaway": "家長與老師可多關注孩子的飲食習慣，並理解校園午餐環境對孩子用餐意願的影響。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-16",
+   "title": "寶寶向前衝！廣秀森林幼兒園親子活動溫馨登場 - 蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Xb3drb3pGa3pMMDlYc1BkU0czZEpqWmNOd2YtOXpxdzU0S2pHa3dWczg3MHNwRXNnYkpaV01kcHlXVmlwYUxXNFd2R3p4dllkSXc?oc=5",
+   "source": "蕃新聞",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "topic": "其他",
+   "summary": "廣秀森林幼兒園舉辦了溫馨的親子活動，促進家長與幼兒間的互動交流。",
+   "takeaway": "家長可多參與幼兒園舉辦的親子活動，增進親子情感並了解孩子的校園生活。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-16",
+   "title": "台灣也流行考前偷吃「聰明藥」拚成績？教育部發函防堵校園濫用，《鐵拳教育》劇情竟在現實上演！ - Mombaby 媽媽寶寶懷孕生活網",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WTm5xZjBjbFlHMGVIb2Mxc2o0OWZ6VnQ3cnhVN2pWM2RoZDRlSFhpTUVSdXUwTHF0NWlzVzJqcGRPOFNZUHdHbGg1MHd0LWlyOHAxNktn?oc=5",
+   "source": "Mombaby 媽媽寶寶懷孕生活網",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "針對校園內出現學生為提升成績而濫用「聰明藥」的現象，教育部已發函要求各校加強防範。此舉旨在遏止藥物濫用風氣，維護青少年的身心健康與學習環境。",
+   "takeaway": "家長與老師應多留意青少年的用藥狀況，並關注其課業壓力與心理健康。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-16",
+   "title": "【免費教材】聖誕老公公原來不穿紅衣服？3個超可愛聖誕冷知識！ - 天才領袖",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MVU43Y0IzU1BIY0h6MzQ0bFBrQ2xsa2JobkRiRGdFb0NITlFfY1RpNU1GMHFpV3JCdXBCUGt5Q2dNYm9mS1hnV01PQ1RQdXYxaU02Z2hKX1Q5STg?oc=5",
+   "source": "天才領袖",
+   "ages": [
+    "3-6",
+    "6-12"
+   ],
+   "topic": "其他",
+   "summary": "這篇文章分享了關於聖誕節的趣味冷知識，幫助孩子以輕鬆的方式認識節日文化。透過這些可愛的資訊，能增加親子間的互動話題。",
+   "takeaway": "可利用節日冷知識與孩子互動，增進對文化習俗的興趣。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-16",
+   "title": "要讓教育行政成為學校後盾 前億載國小校長林志政接任教育局長 - 台灣好新聞",
+   "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQREhkdHRINFBBd0RYenpaSVBuVVRSYWtwUkJQVmk1MlZxejFtYnl1N1BJUVhzcjVMSmpzLWdFN0h6a0duMjR1R3YxZ3FRZzBGdVQ3clNlRVlHQlBqR2JTb2dfN3VCbDl4SUxhemx5UF9zeDYyeFJBTWdoMVFOU0VBQXIyYlRlekV1YkpZZ09WRkFzb2RKaldOZnQtLS00a1p0amRKemFyMW5TRk93Y2dWcWJiZ3I2QTBiR3ppZWFfc29rbG40OUZfbVg0aHZpVUZjQkdTS2dGSDBGcThTU01qWWpCM0xobXpGWVljcFdKR3piZVdrOVJkVTdXSEU0VXlNUGRPSVJ2cUJYMW5TZWlLZGdNb0hLZ20xcTdxaWtveVFfWEZobXBUZVZrS0hPMU85ZzRJdHppcWhNWW8yWHU4dzNBamdGb0J0SU5WdThTT1k5dFFSSkUtb2pHcEdPWmh2ZHkwcXBCY0VnU0g1YjktbVZqTFA1UWp1MXpWMy1FZVVPdzNFeTc2b2s3dG9TY3BEZW8tWlpTd1dDZXRvTmU1Zmx3?oc=5",
+   "source": "台灣好新聞",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "前億載國小校長林志政接任教育局長，期許教育行政單位能成為學校發展的堅實後盾。",
+   "takeaway": "家長與老師可持續關注新任局長對學校行政減負與資源挹注的相關政策。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-16",
+   "title": "「臺灣囡仔，讚！」第18季12月20日開播 走訪16所特色學校 - 報新聞 Mega News",
+   "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQN2g2bVVBUE1xazM3di1KMjRpdjZxaWtZU3d5S1NYRmdJWjVmUU1WTmMzLUdwU3V4d0xFM1dlYkdtdEVOTUR5QVpVM2wzVzJCUnZKR0JHcXRsSHFPSmwxc1FzV3ljcWtONTlZblM1ckNLbUpYb3paZVlGd2NLVXJkWExXMWNGNFNUMFFrWVJ2NUZjb0JnQ3RkdXUxXzdEUzJ0M25ESGRtTTE0T0NPYWtlb1Z6SEJMX3l3aVBWcHhXNUw0S2JJYVdmS3laanpfUzQzNUJtRFNteWVfYTY5dmE4SE1BRjRSNXlEak9CZm9qTTlaamV5UDV4bXhoVVZsVkN1VUI0N0hHdExFa2kxWVdtMHpuVDhJelFQZnhYT19sOTV4TWZqYXFVYURhMjRQZWhXNkdYM2JZekY0YnNXMll4OEtwb0hQeE1fbTllZ01JbVllQzRYYzdwN1pqdGh6em9OSGdkMGR3?oc=5",
+   "source": "報新聞 Mega News",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "教育節目「臺灣囡仔，讚！」第18季將於12月20日開播，內容將帶領觀眾深入走訪全台16所各具特色的學校。",
+   "takeaway": "家長可透過節目了解不同學校的辦學特色，作為孩子未來升學或選擇學校的參考。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-16",
+   "title": "關鍵21天 危機庇護所青少年斷網重新學習生活 - 世界新聞網",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFakRFUUtWb3dGME9tMEp1Qm4wdEQtY3dGcW9PakZWTkZidlJDRlJaUmFJazM5MXZOT0ZkUUZhMXA4TFVtQXFoU2NBRkVranh4OXBmSXlUYnRPVUZ0OGVXNTEzUnAwTUHSAWdBVV95cUxQRWpERVFLVm93RjBPbTBKdUJuMHRELWN3RnFvT2pGVk5GYnZSQ0ZSWlJhSWszOTF2Tk9GZFFGYTFwOExVbUFxaFNjQUZFa2p4eDlwZkl5VGJ0T1VGdDhlVzUxM1JwME1B?oc=5",
+   "source": "世界新聞網",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "透過為期21天的斷網計畫，協助青少年在庇護所中重新適應與學習日常生活。",
+   "takeaway": "家長可留意青少年網路成癮問題，並適時尋求專業輔導資源協助。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-16",
+   "title": "「2026臺灣囡仔，讚！」 探尋臺灣在地生活及文化 看見耀眼的臺灣囡仔 - 教育部全球資訊網",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXBFWG15Qnl4d2llWXBvN2N0ekdoWDlmdEE4N3JMcHlXUkxpU1dSX0hKdDBVc3ZFT0t6Njg1OGdRbEZsLURlT01JcFVWdjhzamxleE9KSXJoT1B6VHY5MExPdTVQYjFRWGVPUzVkMGxZYjlUVGY0czJiQnBra0tsS3RTMDNsd0ZQbXYtY1VZQ25oSzAtcWdpTWRIRQ?oc=5",
+   "source": "教育部全球資訊網",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "教育部推動「2026臺灣囡仔，讚！」計畫，旨在鼓勵孩子深入探索在地生活與文化，展現臺灣青少年的多元風貌。",
+   "takeaway": "家長可多鼓勵孩子參與在地文化活動，培養對家鄉的認同感與觀察力。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-16",
+   "title": "離鄉後，如何找到歸屬感？旅居德國的外交家庭，用 3 個聖誕儀式拼出「家」的形狀 - 換日線 Crossing",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FZjlmTm8yTFBIRjRta19RT2lhSnRWQTljZ0pxUmJWUDhhTHJ6S1NxNmpKLVJNMWdlbklWdzQ0MEF5d2hTdjQ4YzI1bVN6cGM4Ymc?oc=5",
+   "source": "換日線 Crossing",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "旅居海外的家庭透過建立專屬的節慶儀式，幫助孩子在異地生活中建立安全感與歸屬感。這些儀式不僅凝聚了家人情感，也成為孩子適應新環境的重要心理支柱。",
+   "takeaway": "家長可透過建立家庭專屬儀式，幫助孩子在變動環境中建立心理安全感。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-16",
+   "title": "高雄「幼愛閱共讀站」啟用 可帶書本到戶外閱讀|藝文臺灣 - 僑新聞",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5MVFPeGxFdWswNVJaYW5naWdMRW4zOEI4NU12X3RTT3ZRZGp5SjRTWlUxZVVjWlFwS2NTZHJsY1F1QzBIYWNxNFJpaw?oc=5",
+   "source": "僑新聞",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "topic": "學習方法",
+   "summary": "高雄市新設「幼愛閱共讀站」，提供親子共讀的友善空間。該設施鼓勵家長帶領幼兒走出戶外，享受閱讀的樂趣。",
+   "takeaway": "家長可多利用公共閱讀空間，培養幼兒的閱讀習慣與興趣。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-16",
+   "title": "兒童專家：父母從小陪孩子「做一件事」，長大後能力更優秀 - 天下雜誌",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlZXl3ODNBTFhfU243czZaVDgwQWU0S1JFMmtmekZFM0tyUy1VdWlIZW1YWl9iTDk1MURkR2JSVlpsbFJ2OVlCY092UVFZUQ?oc=5",
+   "source": "天下雜誌",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "專家建議父母應從小陪伴孩子進行特定活動，以培養其未來更卓越的能力。",
+   "takeaway": "家長應重視親子共處時光，透過日常互動奠定孩子未來發展的基礎。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-16",
+   "title": "曾因16蹲爆紅 台南市教育局長由億載國小前校長林志政出任 - UDN",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hTnhvWGNLOFNLcXloRndnUFpUVGJCVVo5djUxUUpWVnVKTGpqUjQ5ZEtuTVhKZWx1d1NXRjlRSEl0U1FfZ0lGVjFLUVB4LVQ2bkxF0gFYQVVfeXFMTlNQVTRSSi1QM3RENUpLbm91TEpqczFXUE93Y2FKVWZaenpzQ0VYWlZBVTJvTzVFUmFkV1V6alY1VGVGWE5peXd4Y29iejFhaFBCQW5JVzlPYg?oc=5",
+   "source": "UDN",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "台南市教育局長一職由曾任億載國小校長的林志政接任。",
+   "takeaway": "家長與教育工作者可持續關注新任局長對台南教育政策的規劃與調整。",
+   "mentions": 3,
+   "also_from": [
+    "聯合影音",
+    "udn"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "第18季《臺灣囡仔，讚！》 16校開發特色課程| 青年日報 - LINE TODAY",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9STWpDX0ZRdVJEZXoyNkd4Tmxqc3lFTE8wZnVIQk5mWU5kRTVRanAtY3dKS3g5cGpSdEl3RDhEckZiVzBCYm13MkNUTXRxVEtwTHNmZk1n?oc=5",
+   "source": "LINE TODAY",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "第18季《臺灣囡仔，讚！》節目報導了16所學校推動特色課程的成果。這些學校透過多元教學設計，展現了在地教育的創新與活力。",
+   "takeaway": "家長可關注在地學校的特色課程，了解學校如何結合在地資源引導孩子學習。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-16",
+   "title": "AI時代孩子該如何學會思考? 弋果美語寒假聚焦邏輯思辨力 | 產學研訓 | 商情 - 經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96N1prM2w0Wk16VjY2ZTk4cHhLNFRWVUpmZDYyR2Z1N1g3Z05HMzB3TU05N3NOZ1pNZXJxYy1QMGNDQk5EbzVNWnJmbWpCMTVqeS14cUNaSHM5QQ?oc=5",
+   "source": "經濟日報",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "弋果美語在寒假課程中，特別強調培養孩子的邏輯思辨能力。此舉旨在協助學生在人工智慧時代，建立獨立思考與分析問題的核心素養。",
+   "takeaway": "家長可鼓勵孩子在學習中多問為什麼，培養面對AI時代的批判性思考能力。",
    "mentions": 1,
    "also_from": []
   }
@@ -24001,6 +24211,16 @@
   {
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TRVpYRTBlX00xRlV2WUNsRWlkdjhrYXdDUjE3VnJsQU1iRktQbDh1XzdldDZ1bFRBT0tCY2Vib3ZPbjhmWnRwWlBFSmZsbzB5bDlDOTA2OE1sVjl3R0RRcTRvVjhVWnFvVS1FeTVOR0tWMEpmZE52WlFuSQ?oc=5",
    "title": "砍樹爭議頻傳：在市民安全與老樹保存間，風險評估與公民溝通的未竟之處",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://www.twreporter.org/a/podcast-2026-12-16",
+   "title": "想「斷食」是求救訊號？從病患與家屬「善終」渴望，聽見生命末期的醫療兩難與自主權拔河",
+   "date": "2026-12-16"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43ai1OakFJYnpnOWQ1NlZyQWM0NFJvcV9UdDNzYWI1Q2pERGZnMDFyekVmMVl4SnNnc0FXTDl2V0tYanMzWXBfVEpaaU9jcTVf?oc=5",
+   "title": "五泰房屋深耕新北30年 連4年捐百萬助學獲頒感謝狀",
    "date": "2026-12-16"
   }
  ]
