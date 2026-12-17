@@ -4103,10 +4103,11 @@
    "topic": "心理健康",
    "summary": "AI生成的短劇因節奏緊湊且充滿吸引力，容易讓孩子產生高度成癮性。這類內容可能對青少年的注意力集中能力與情緒穩定度造成負面影響。",
    "takeaway": "家長應留意孩子觀看短影音的時間，並引導建立健康的數位使用習慣。",
-   "mentions": 3,
+   "mentions": 4,
    "also_from": [
     "翻轉教育",
-    "天下雜誌教育基金會"
+    "天下雜誌教育基金會",
+    "嬰兒與母親"
    ]
   },
   {
@@ -21877,8 +21878,10 @@
    "topic": "其他",
    "summary": "星宇同濟會與媒體合作前往南勢國小進行公益活動，旨在透過資源挹注推動品德教育的扎根工作。",
    "takeaway": "家長與老師可關注校園公益資源，並鼓勵孩子在生活中實踐品德教育。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "天天上新聞"
+   ]
   },
   {
    "date": "2026-12-16",
@@ -22439,8 +22442,10 @@
    "topic": "政策",
    "summary": "桃連區舉辦高中免試入學試模擬測驗，協助國中應屆畢業生提前熟悉志願選填的相關流程。",
    "takeaway": "家長可鼓勵孩子透過模擬測驗，提早適應升學程序並釐清志願選擇方向。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "蕃新聞"
+   ]
   },
   {
    "date": "2026-12-17",
@@ -22470,8 +22475,10 @@
    "topic": "心理健康",
    "summary": "本文探討校園管教與兒童醫療診斷之間的關係，釐清診斷的目的在於找出行為背後的原因，而非作為放棄規範的藉口。文章旨在破除大眾對於兒童精神科診斷的迷思，強調醫療與教育應相輔相成。",
    "takeaway": "診斷是為了提供適當支持，家長與老師應將其視為理解孩子的工具，而非管教的終點。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "報導者"
+   ]
   },
   {
    "date": "2026-12-17",
@@ -22600,6 +22607,203 @@
    "topic": "政策",
    "summary": "金門金沙國小正式啟動幼兒園與廚房的新建工程，投入兩億兩千萬元打造優質的學習環境。此計畫旨在提升當地幼兒的教育設施與餐飲品質，建立更完善的校園基地。",
    "takeaway": "家長可持續關注當地教育設施更新，以了解孩子未來入學後的校園環境改善情形。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-17",
+   "title": "金沙國小2.2億打造幼兒教育新基地 幼兒園、廚房動土預計118年完工 - UDN",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKMkdSMjhWTUR4czdna0hqeWdBTDlmU0FaaU5xLW11UUVaNXFOQzZIMXFSQXNoYXJWcUM5REF1N0o0Y1pONVJVWG93UFFCblFvNnhxd0dn0gFWQVVfeXFMUEoyR1IyOFZNRHhzN2drSGp5Z0FMOWZTQVppTnEtbXVRRVo1cU5DNkgxcVJBc2hhclZxQzlEQXU3SjRjWk41UlVYb3dQUUJuUW82eHF3R2c?oc=5",
+   "source": "UDN",
+   "ages": [
+    "3-6"
+   ],
+   "topic": "政策",
+   "summary": "金沙國小投入2.2億元經費，啟動幼兒園與廚房新建工程，預計於118年完工啟用，將為當地幼兒提供更完善的學習環境。",
+   "takeaway": "家長可持續關注該校工程進度，了解未來幼兒園設施規劃與入學資訊。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-17",
+   "title": "彰基第二屆「非比賽」成果展 孩子用畫筆說出心底話 - 台灣教會公報新聞網",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OMnFlcTQ4TU9FaHFTS0ZLWmkwR09kWTZwWDJZWjlrRXVQZFhFdFJHRVB6THB1QlBkd0lKa0JWblc0VEFKMkdIb0FaQQ?oc=5",
+   "source": "台灣教會公報新聞網",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "彰基舉辦非競賽性質的成果展，鼓勵孩子透過繪畫創作表達內心感受。",
+   "takeaway": "鼓勵孩子透過藝術創作抒發情緒，並重視其內在表達而非成果優劣。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-17",
+   "title": "北市西門國小玩桌遊 獲能源教育標竿學校 - 國語日報社",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SVTgzWkkxbmt6WGRaaDVSY3Q2RG9GTFRyOUJ3YS1ndlQ2UW9XRGRVSUxLdFZ5N1ozUFhoMHBmRmdFaktJQ3V4U1psbllFUl8tZlgtMGotaXd6aFBFV3U4d3ZjdTMySTA2YW5meUhWVU0tUQ?oc=5",
+   "source": "國語日報社",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "學習方法",
+   "summary": "臺北市西門國小透過桌遊教學推動能源教育，獲得能源教育標竿學校的肯定。",
+   "takeaway": "可參考學校運用遊戲化教學，提升孩子對能源議題的學習興趣。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-17",
+   "title": "回顧 2026 ，展望 2027：兒童需要怎樣的支援？ - Ming Pao Weekly",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOMmM5SWlWUHcxMUtNWHFpbzdmQVNFZXVyRGdSWjZGR1RkM0U4Y19nUmR4dU5XQklTQUFJa24tMnFxc2NpeDloS3R4cFZybW96THF3ZWI5Y0FSZUpjc2JiZUtFazAwX2hUOUdCVzZBX193dUxxV1BTMndYRTV0NGpkR21hZWJkdF8tVS1nc293VHJ3dlBlYjhtNWtUcmR3YlRuQktxenFQdDdLVTFjdkg4MVY4Y1JSWnhraHF5X1pUZGpZc0d6Um1VeWRSd0tGSTdLQjlZT1hnamxjUjZraTBSZWk1Q2JJTzAtM1pOZTJLaXpxckxIRnBaaVRBblJqQnlDLXdmMEYtOHhPWHR6SVFMQURYZFM1QkFYY3E2eWdoc2F0dVRYWDVzTEdzTENCWllK?oc=5",
+   "source": "Ming Pao Weekly",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "本文透過回顧過去一年的發展，探討未來兒童在成長過程中所需的關鍵支援與資源。",
+   "takeaway": "家長與教育工作者應持續關注兒童在不同成長階段的實際需求，適時調整引導方式。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-17",
+   "title": "語出精彩展風采，百名選手逐夢舞臺 第24屆全國聽障國語文競賽 - 教育部全球資訊網",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3UVc2YnZIQ1NfUjd6VnU1cV82U1FoVnJqRXJpY1NJTUpjemFrS3ZlWnY4U0V0VExzdkNPUWcxTXhKdXBYV1hzQ0JYSUFpMzhyY0lJZ3lpd0djWlUzZGxhcDB4YTFLWTk3WTVQdVdndDRzMk1jdjNwYkdmUzEzMjQ?oc=5",
+   "source": "教育部全球資訊網",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "第24屆全國聽障國語文競賽匯集百名選手，展現聽障學子的語文實力與自信風采。",
+   "takeaway": "鼓勵聽障孩子參與語文競賽，提升自信並展現學習成果。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-17",
+   "title": "【議題融入教案】棒球人生課： 超越勝負，找到自己的生涯守備位置 - 少年報導者The Reporter for Kids",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQmhzZFNMTXRmeHdmVW9JcmZDZXFNRTRSeHlzOG9qeU5YWFFNN2pWSVQyYkRlY2pnMHliUXBERFVXOFNtRkpFQlMzeXNxcHZXVUVDSEZrMHlGeC0xX3RkS2pVU3dBaTFCaHhpcXhCTWtDaGFEWFk0eXJWelhoc0xvZTU0YVdjTk0xX3NVMVJ3?oc=5",
+   "source": "少年報導者The Reporter for Kids",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "本教案透過棒球運動作為隱喻，引導學生思考個人特質與生涯規劃。鼓勵孩子在團隊中探索自我定位，並學習以更寬廣的視角看待勝負。",
+   "takeaway": "引導孩子將運動精神轉化為生涯探索，學習在團隊中發揮個人價值。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-17",
+   "title": "115學年度桃連區高級中等學校免試入學 模擬測驗於12月17、18日舉辦 - 台灣好新聞",
+   "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQNy1JbkRfUVpMcXo4cm5mUURPbGdNQ1c4QXR2dHhxXzdNaXFfSkRQZmtLb1QzcW9Cc3BYalhpT0VFVjk3V0toSFlPX3p5anVwenFkRE1SaWtmOWZ1cFdaVjNhYkpmWWt1cWl5NF8yeUZYbzUwSXVsc0pMenRGWEV4RDNINXNPd2FyY2Y0TTFNSVkxVEFOdFN5NlhfMVBHZ19LQjY0S2J5TUVnOW1fVEpLeEV6aTlpY2gxVkQzVEhXZTNsVUVycjB3S3ZhRnhUWHY5Y3JRSDlmNzJ1bWk3M2dKeFc5QWt0czFSQXRiaUkxOGdjQnFuNEZBNFM4NEt6N2pGR25nSkxaRENLVy1JaVhDMEc1Z1VFZE9ra2RUSFhTZi1uVF83b29BZDBBeEJQWEdHc0RkVnZHYzlQSnFBTE9xX0R5THdZV2JiZmk5RnV0blIySXNROTdmdm9Pel9DeDF6S0NIUUZucWIwX1p5dnd2dTdjOFQzOFZIUEliclZHSE1WVWdldy00QTZaeExlWTRpcHBlQW53?oc=5",
+   "source": "台灣好新聞",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "115學年度桃連區高級中等學校免試入學模擬測驗，將於12月17日至18日舉行。",
+   "takeaway": "請留意該區國中畢業生參與模擬測驗的時程，以利掌握升學資訊。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-17",
+   "title": "高中學習扶助要點修正 教育部調降開班門檻、課餘鐘點調至660元 - UDN",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HYnhweGNRczYtMjNlMkRkZVdWSDZlaTRFRVVNNTA0ZlFXdmFqbmdDQkdoTEZFZDBheko2c1p2Y3BWb3NTQUZIaVFmT1hiSldyU2R3LXFR0gFWQVVfeXFMTVFJaFRZQ182SkZMS1hMQ3BtQXJJdnVwUGhySElGQkpTUFE4c2lXNktrY2NqVExZeGpiY0lWQkdlanZtdWZSV05EcjZSS1BtbjE4QkdRWkE?oc=5",
+   "source": "UDN",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "教育部修正高中學習扶助要點，透過降低開班門檻並提高課餘鐘點費，鼓勵學校協助學習落後的學生。",
+   "takeaway": "家長可留意學校是否開設相關扶助課程，協助孩子補強學習落後之處。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-17",
+   "title": "影／基隆校園走廊學童嬉戲撞玻璃手臂傷重議員指如陷阱籲全市體檢| 時事 - 聯合影音",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZTGNBYXBSQ0VBRDAxV1dzY3B0UHItOHpkSTdrbldzRElDbVZGeHpUTnpwS1Z0SmJVOUVNNnNvQzNaN1RPVjZzYnNn?oc=5",
+   "source": "聯合影音",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "基隆市發生學童在校園走廊嬉戲時撞破玻璃導致重傷的意外，議員質疑校園環境存在安全隱憂。相關單位應針對全市校園進行公共設施安全體檢，以防止類似危險再次發生。",
+   "takeaway": "家長與老師應提醒孩子在校園走廊奔跑的風險，並留意校內玻璃設施的安全性。",
+   "mentions": 2,
+   "also_from": [
+    "UDN"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "基隆市115學年度家長會長授證典禮 謝國樑感謝家長攜手支持教育 - 自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GTmgzTWwzR2xXU2lvUEg3Zi1tS2cxdmVsU1BLZFpSNU5VN01uZXZ6ZTM0YnlxOUMzczBmQ0lXa3I5UWphZFU5UmxVcDZYYkN5RkNFLVhtamtBc1dTanhMOGRGNjnSAWpBVV95cUxQLVVOOHRHa05sSlBad0FScW55YXdQS052eXo4VVpjMXJMeEI1Nm9XQVYyci1wMk91RU1IR05BdWNmLVFwU1MwWFNTTnRGMkxiM3dENFZrM001VDJyeUktbElROTNjUjdJZldn?oc=5",
+   "source": "自由時報",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "基隆市舉辦115學年度家長會長授證典禮，市長謝國樑公開感謝家長們對教育事務的投入與支持。",
+   "takeaway": "家長可透過參與學校家長會，積極與校方溝通並共同推動教育事務。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-17",
+   "title": "嘉義市表揚54名優良暨資深幼教人員 教育優先打造友善育兒城市 - 新頭條",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LLWZyZlhmc0txWGNjNVdYWVliOWZoYnRsMEh6cldjdXV1VXJYQUhQN21pTDZybVl5UGozMXptQWJQX3pzanFHa01QQzgtWk92S0N0eQ?oc=5",
+   "source": "新頭條",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "topic": "政策",
+   "summary": "嘉義市舉辦表揚活動，肯定54位幼教人員在教學與服務上的貢獻。此舉展現市府對幼兒教育的重視，致力於營造更友善的育兒環境。",
+   "takeaway": "家長可多關注在地幼教資源，並給予辛勤付出的教保人員支持與肯定。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-17",
+   "title": "亞大職治系「職得你愛」走進霧峰社區 將感覺統合融入幼兒衛教 - 蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05ZkJFU0MwdTdPZHpzY0xhS1JnSlMteE1QdDZWRzhUWlE0ZVJTaUcyV3V1ekRHdGZrOG9adHJBQ3E0UUJIQU5PblJtQWxNOWZKZ1E?oc=5",
+   "source": "蕃新聞",
+   "ages": [
+    "3-6",
+    "6-12"
+   ],
+   "topic": "學習方法",
+   "summary": "亞洲大學職能治療系透過社區服務，將感覺統合概念應用於幼兒衛教活動。此舉旨在透過互動方式，提升社區孩童對感覺統合的認識與發展。",
+   "takeaway": "家長可留意社區相關衛教資源，透過感覺統合活動促進孩子身心發展。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-17",
+   "title": "前鎮高中整合七校籌組教育大聯盟 跨學段共學推動數位陪跑 - 樂聯網",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wTXZjTkxnZVk5a290dC1tYWRXSUVMZlBEYnpzRFNYQ20wTDVtTHFBUjVEUGdENnVDMWpSMmlPU1NnTjhhWE1xazEwbw?oc=5",
+   "source": "樂聯網",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "前鎮高中與多所學校組成教育聯盟，透過跨校合作推動數位學習資源共享。此計畫旨在藉由跨學段的交流，提升學生的數位學習成效。",
+   "takeaway": "家長可留意學校是否參與跨校資源整合，以獲取更多元的數位學習機會。",
    "mentions": 1,
    "also_from": []
   }
@@ -24248,6 +24452,16 @@
   {
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50ejFWb1ctanN2T0I0NXFFWjlURkVkOVFvVXlHQmhvbkc4Wk1SRDg4RWNmcVh6Wkd5YS1iV2tvQXIxRlBJMjgtUDc2XzMtZ1g0dmZVT3pzX0dISEU?oc=5",
    "title": "柯志恩嗆鄭麗文「丟臉」 彭華幹翻舊帳轟：不服妳來扛2028",
+   "date": "2026-12-17"
+  },
+  {
+   "url": "https://www.twreporter.org/a/hello-world-2026-12-16",
+   "title": "困在同一節地鐵車廂裡的紐約悲劇：中國移民梁傑財之死與包夾美國亞裔社群的複雜正義",
+   "date": "2026-12-17"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR01NelU1ZEdvLVlmcm5JS1ZReWxYYlVTTG1WSnlqcDVlRXRYdWZ2VjUtZUZmLXVkbERodUQxc2JCaWlZU1BOdG1wSUhUQWxSVDdTVW5NZE9qTTZvdzcwaDR0d3I0MXdFemxtMFhPYmpaazlmaC1SaWFpZzNnZ3lqRTc2enBCeXcySElxRE11a2FUVV9ZQXNxTld1UGRySFJldFpBdHlWTmt1bHRrLTdONlVsb2FhMHpGUlkwcnRFTk9zWklzUGFpNE8zbGZ6dnEy?oc=5",
+   "title": "聲音點點名 音樂推薦",
    "date": "2026-12-17"
   }
  ]
