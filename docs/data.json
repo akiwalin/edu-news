@@ -1,344 +1,6 @@
 {
  "articles": [
   {
-   "date": "2026-10-18",
-   "title": "疑首次段考沒考好心情差！台中12歲國一生墜樓亡 父母外出妹在家 - TVBS新聞網",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ROW4xQnp6cEVELVZPcmVtTWNiVkU2WGFCM19Rb1hpRjBPbkhuRUdJZmVqQ1dnSGZLOTMtYUM3YThYd19wYVpHbm5tWlJXRWs?oc=5",
-   "source": "TVBS新聞網",
-   "ages": [
-    "12-16"
-   ],
-   "topic": "心理健康",
-   "summary": "台中一名12歲國中生疑似因段考成績不如預期，心情低落而發生墜樓憾事。家長與師長應多加留意孩子在考試後的心理狀態與情緒反應。",
-   "takeaway": "請多關注孩子面對考試成績的壓力，並適時提供情緒支持與傾聽。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-10-18",
-   "title": "社區育兒好便利 教保資源中心共創親子幸福好時光 - 教育部全球資訊網",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLVhFTF9BM1BDUVB4LUIwaVlCTzZLeEV4MHRZVHVaMzNYcnlzTDQxZmNKak9RRDdoSTBsYnl3M0h2eVdWRndLaldfN1JpNHQwdDlxRWN6UFRnb296a21HOWZGNFRLcUp2RWRuRjl5UmMybU0zUXpFZUFsc0JQRmF3R3FRcm5GeGxaNEt4X3cxSFl6NnZiQ3lYc2N4QQ?oc=5",
-   "source": "教育部全球資訊網",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "topic": "其他",
-   "summary": "教育部推動社區教保資源中心，提供便利的育兒支持與親子活動空間。",
-   "takeaway": "家長可多加利用社區教保資源中心，獲取育兒協助並參與親子活動。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-10-18",
-   "title": "「比背單字更有成就感！」創客教育讓東部孩子在鋸木聲中玩出AI競爭力｜ 趙佳韻 ／ 教育新亮點 - 獨立評論@天下",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBZHRod3hsald1WjY1OWFXUU1hOXZENVVfWjFwNVBMVll5T3FQczVFeF96QkE2TkhCTHBxTW83WUZZY1pST2pmYTdlbUg5ZXFNdmMtemhvTk5pZVpqeGlpTjY4WkJCYzg?oc=5",
-   "source": "獨立評論@天下",
-   "ages": [
-    "6-12",
-    "12-16"
-   ],
-   "topic": "學習方法",
-   "summary": "透過創客教育與實作課程，東部地區的孩子能將AI技術應用於木工等專案中。這種動手做的學習方式，不僅提升了學生的學習成就感，更培養出具備未來競爭力的科技素養。",
-   "takeaway": "鼓勵孩子參與創客實作，將科技知識融入生活應用，能有效提升學習動機與解決問題的能力。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-10-18",
-   "title": "蔣萬安連任後會參加幼兒園長會議 陳培瑜轟孩子童年不可以等 - 自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lZTZJRE53SkNqSUdHVEVYOWlwWnlyWDRWdkg4ZGZoY2dwZ29CRzVkSWFOb21Xd1g1UklSdWtKR0UxelJfREUtT09XdkxQTmM0OFBFeUYzRzFmNjZUSHpkbmVqUFJqbndFd0HSAW9BVV95cUxQUVNCeWVkTHkwSDczX2hXZUl0LWZ5TDdaQVBkMkhMN2JNb2plSWpFMTcybTlDM2JTTHAyaE56MmthaXg1dktaQlJIY2JZRWxtQVliVzJrSUVYbENNM3drd1VvZGlsdm42a1NzaWRrRTg?oc=5",
-   "source": "自由時報",
-   "ages": [
-    "3-6"
-   ],
-   "topic": "政策",
-   "summary": "針對蔣萬安市長將出席幼兒園長會議，立委陳培瑜強調幼兒教育刻不容緩，呼籲政府應重視兒童權益與教育品質。",
-   "takeaway": "家長可持續關注地方政府的幼兒教育政策動向，以保障孩子的受教權益。",
-   "mentions": 2,
-   "also_from": [
-    "LINE TODAY"
-   ]
-  },
-  {
-   "date": "2026-10-18",
-   "title": "教育部107間社區教保資源中心 親子共讀、育兒支持再升級 - 自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pM1JlSi1DZVpKeEV1bHFVMlZFWEU5X0xJLWVMU09IMjZ1MEY1U3BlTGh0Zi1MNWZlVFlrSE9uY0JjcDQwNmo1QUt2S2lxTVp0Wmt0TG9jajk1RmNWUXVDRmN2VE7SAWpBVV95cUxPNTFDUlpJcmhTTnQyYnpMS1BzLVdTRUJqRVBIVDItUkFkQWxnbldScXRIVU9uNVJrd1o1WVA1R2h1clF0WUtjMDBLaVN0VFpVVEJWSkh4bXc0SGNKem10VjFhR1l0aTcyMnRB?oc=5",
-   "source": "自由時報",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "topic": "政策",
-   "summary": "教育部推動全台107間社區教保資源中心，旨在強化親子共讀與育兒支持服務。這些中心提供資源協助家長提升育兒品質，並促進幼兒的學習與發展。",
-   "takeaway": "家長可多加利用社區教保資源中心，獲取專業的育兒支持與親子共讀資源。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-10-18",
-   "title": "寶寶哭鬧有解了！這首神曲10年播放4.7億次 | NOWNEWS今日新聞 - LINE TODAY",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41TDl0ektyNWJTaFdEMEp0V09mT3UyRTU3dHdqeW5SQWZVN0ZlaEoyTnhhb1FSUC16Z2RiMjFRRjFaUzFBQWJoZFZuRzkzUzVUZGxJUlZn?oc=5",
-   "source": "LINE TODAY",
-   "ages": [
-    "0-3"
-   ],
-   "topic": "教養",
-   "summary": "這首被譽為神曲的音樂在十年內累積了驚人的播放次數，成為許多家長安撫哭鬧寶寶的實用工具。",
-   "takeaway": "家長可嘗試運用特定音樂作為安撫工具，協助緩解嬰幼兒的哭鬧情緒。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-10-18",
-   "title": "國小班導休產假竟遭檢舉！家長怒轟「能保證新老師不懷孕？」 全網炸鍋：一定要生小孩去讀書嗎 - 鏡報",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ReXo0dzdOY0UtS2FWbHM0T01wVk1zN1UxdkRMeUItYVIxZWRFM0Nsd2VtNE1IUmh5LXAyVU5YMGhidGFNVjJJOEFSV1FKRHo5REE?oc=5",
-   "source": "鏡報",
-   "ages": [
-    "6-12"
-   ],
-   "topic": "其他",
-   "summary": "國小班導師因休產假遭到家長檢舉，引發社會對於教師生育權與學生受教權之間平衡的廣泛討論。",
-   "takeaway": "家長應理性看待教師的個人權益，並關注學校如何安排代理師資以確保教學品質。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-10-18",
-   "title": "免費真的沒代價？聯合盃作文考題貼近生活也考思辨 - UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xa0hNQTgzZmdxeVpUTkM2cTFNVG9xc3NhQ2tSX3RPV2dDMzEwc0lzSUlFbW1zN21hc1UtcUN0elBkMEQ1MGJfSWpOVEdoWTNU0gFWQVVfeXFMUFVTSF9VSXB3dTVjbXhCdm5mRENHV2wyVWt4bm9RRk5jUmJXR0VLVmV3czkxT1lWdEdvLVR2RW00a3d1c2oxR2wtcDJ3RjBBbHZIWWZvSVE?oc=5",
-   "source": "UDN",
-   "ages": [
-    "6-12",
-    "12-16"
-   ],
-   "topic": "學習方法",
-   "summary": "聯合盃作文比賽透過貼近生活的題目，引導學生進行深度思考與思辨練習。這類競賽有助於提升學生的寫作能力與邏輯表達。",
-   "takeaway": "鼓勵孩子多關注生活議題，並練習針對事件進行多角度的思辨與論述。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-10-18",
-   "title": "115年科技人文跨域創新素養競賽成績揭曉 防換臉、護隱私、救氣候！北市學生善用AI倫理 打造有溫度的智慧城市 - 臺北市政府全球資訊網",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZlF3aUtHaDc0d2RwanhMb21tOTVGS2sxWVpnTS1DZEF2RUpVUkpmc1pva3FrS05HcVVVOVh5SFh6NEVVQjVxald3dlR6QzNGSEtVS3lXWWVfWW0yVkdHcVFDck9GdTdISjZPelhpSVQ0cXJJVUgxWEx6M3VWSExsaGZCZzJmbzBadEJrMWFvajV6WHRsbVptU3F0T2xsMGM0?oc=5",
-   "source": "臺北市政府全球資訊網",
-   "ages": [
-    "6-12",
-    "12-16"
-   ],
-   "topic": "學習方法",
-   "summary": "臺北市舉辦科技人文跨域創新素養競賽，學生透過AI技術探討防範換臉、隱私保護及氣候變遷等議題。競賽鼓勵學生結合科技與人文關懷，展現解決社會問題的創新能力。",
-   "takeaway": "鼓勵孩子運用科技解決生活問題時，應同時培養倫理思辨與人文關懷。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-10-18",
-   "title": "五類小組合作常見學生語錄，老師可以這樣給支持！ - 翻轉教育",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11WE5RaGZlRkpkaGdoYlFjSGR2cGZnN05JSFM1THVYSnd5b3JQTllFa1hNRlpyckhhMl9sOEdRZmVXdGxrY1NJcW1SZzVudG1KcUlVT2ZDWkRCS0E?oc=5",
-   "source": "翻轉教育",
-   "ages": [
-    "6-12",
-    "12-16"
-   ],
-   "topic": "學習方法",
-   "summary": "本文整理了學生在進行小組合作學習時，常出現的五種典型反應與心聲。老師可透過這些語錄，深入了解學生在團體互動中面臨的挑戰，並提供適當的引導與支持。",
-   "takeaway": "老師應觀察小組互動中的學生語錄，適時介入並給予針對性的引導。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-10-18",
-   "title": "教育是家長的認知選擇條條大路通羅馬| 雜誌 - UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wOWVhR1ZuVDF6cUZkR3AteHk3bGsydmxmUnl3ZC1qWEpWOWk3RHhUMThZcmRNS3ZpM1R2OENnZTQ5TzFRTm9XYS1FQWRLcGFY?oc=5",
-   "source": "UDN",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12-16"
-   ],
-   "topic": "教養",
-   "summary": "教育方式並非只有單一標準，家長應建立正確的認知，理解多元的發展路徑皆能通往目標。",
-   "takeaway": "家長應放下單一升學焦慮，尊重並支持孩子依循適合的道路成長。",
-   "mentions": 2,
-   "also_from": [
-    "udn"
-   ]
-  },
-  {
-   "date": "2026-10-18",
-   "title": "安聯攜手傻瓜劇團辦公益兒童劇義演魏嘉彥伴隨享溫馨 - 台灣新聞雲",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CSFRwSFhtZFpZSVllV3Q0TjZwSDE2RldpMUQzWXI0WGh1ajFTbEstXzczN252c2xNU2RsWWFpTXQ3QmZ0Qm9R?oc=5",
-   "source": "台灣新聞雲",
-   "ages": [
-    "3-6",
-    "6-12"
-   ],
-   "topic": "其他",
-   "summary": "安聯人壽與傻瓜劇團合作舉辦公益兒童劇義演，並邀請地方首長共同參與。",
-   "takeaway": "家長可留意地方公益藝文活動，帶領孩子透過戲劇演出體驗藝術與關懷。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-10-18",
-   "title": "桃園某國中、小學生打踹霸凌影片下架前被截錄 教育局：已啟動校安 - UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Sb09PUnh0UWh5VHhYN3JWYWcxVjk1c0JOQTVya1lhUTBoSmN5RTJTS3BKdlZxLXIyQ3g0UV9sRnh4VzE4WlR0N3B3WE52RkZi0gFWQVVfeXFMTUM4cTNpbVh0VHl1Z3BLbTh1YXhSTjBMc1BWcXdsQS1nOE9pcEZaNEhBY2QtWmpWVV85Q1VxM1NsVHNuTFUzMVphWHM4WjMzZEpBS0tMdGc?oc=5",
-   "source": "UDN",
-   "ages": [
-    "6-12",
-    "12-16"
-   ],
-   "topic": "心理健康",
-   "summary": "桃園市發生國中小學生遭霸凌的影片在網路上流傳，目前相關影像已下架。教育局獲報後已立即啟動校安機制進行調查與處理。",
-   "takeaway": "家長應多留意孩子網路社交狀況，並教導孩子遭遇霸凌時尋求協助。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-10-18",
-   "title": "台北市科技人文跨域創新素養競賽揭曉 17隊決選聚焦AI倫理 - 報新聞",
-   "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxONndQakNaQnFlS053Q0FHYVRoN200dVdNZERZdzJFTVNxdEplVDIwZWhsZlNOZEp6bmdLNjFORmdQZzJ2cFNCVmp3UFZsQzliX2tockpVYlh6X20yVU5SUU0yUVBfcnZmbVJ3dE9aNXBwOUw4TDUtNWZZaE5GVTJlNklXVlVnUnFpSTFzZzZwUHV0RFVzNV81eGdrV0tCWHJJbjlnN3A2WHF4YzBmNXB2ald3dTFfSGlhal9rN1MxbFBzRTdfclBQa0VWT3ctbXdZU1hUZFZxYjBONVFfSEJ6YjBhZU5KQ3dmbWV0RkhSNmJrUnNXem0xelJqc0FMOWh0SWtIZDF0WFlORzZiNWZBZFp2dDBzMk84MWZCUldjU1lxSkYycXRfb253UkFINHZCalJibDZpUVZHcTdQTlVvU25xNkJIdTVlU0JUczJlNW5vMkk1TnIxOEtWUkdFX2dkVGlMN05uQWpHdw?oc=5",
-   "source": "報新聞",
-   "ages": [
-    "6-12",
-    "12-16"
-   ],
-   "topic": "學習方法",
-   "summary": "台北市舉辦科技人文跨域創新素養競賽，最終由17支隊伍進入決選。參賽學生針對AI倫理議題進行深入探討與創新提案。",
-   "takeaway": "鼓勵孩子關注科技發展並思考其背後的倫理與社會影響。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-10-18",
-   "title": "告狀、否認、吵不停！SEL告別班級衝突的「辦案地獄」 - 翻轉教育",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EUmdpX3Z6NXVaNHVIdGNLd3dSR09Xb0FEVW1fVW9TT0hXUjFqTUVKUkdsMGRuaVBDTUc4VENXRml5eGs3SGhtWENvSU55SmdXTzk4YS1ZeTJkRDA?oc=5",
-   "source": "翻轉教育",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12-16"
-   ],
-   "topic": "教養",
-   "summary": "本文探討如何運用社會情緒學習（SEL）策略，有效處理校園中常見的學生衝突與告狀行為。透過引導學生發展情緒管理與溝通能力，協助老師擺脫處理瑣碎爭執的困境。",
-   "takeaway": "老師與家長可透過SEL引導孩子練習自我覺察，從衝突中學習解決問題的能力。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-10-18",
-   "title": "安聯人壽攜手傻瓜劇團公益演出 魏嘉彥陪伴早療家庭共享溫馨親子時光 - Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOZXFtLXhURmU3X2JjWXVpRXBHd2VoRkNoaTBZcWxiQmlVZWc3MF9WTkhZVGVscE9ST2xoVV9TSlBlRXIzMHFTc1p4RUR0RGc1cjZqTk1rY2lGU29uNmFYOTk0WE9IdVp4Y3kzVVRHUVNiZjFhN25UQ1FrSldCX3l0YmNVZ3hVZGxmQXdjU1A5VmpsOHU3c29VWndUeXVpQlMxNTJxYVJJdG9SckM5YmowZlRZeEdscW9lUWZEQ2lRWDhhY3dLUHd0MGQ2STE1NUpOY3lfQ3Frck5SdHlTZVNMUkZTM25ScVhUYWo5ZzZERWhERVhKTklDWVctRmNvVXZYMFN3N05hTWNFZkdQT05wUjg3OURQSmxtZTJxdU5iZ2RXY1VpS2Fmc0NFVDBfTTNqUGNkOE0wbkw4LXU2TVp6eUlWbzZFdUp2MUNpTVRjbzk3TGs4alN0anl6UWJYQmxKd2FmLWxjUWdxNlFEVWlDQ1UtM0FvbjdWTkU2X0oyeEhGOS1kSmRsdXIzb3ZwaHV1QWVVNVkyenlJM0pYVUVxOExDX3B5ZU9xWHdBY1ppeFdVVkVudVBKQ1ZYME1XSWxkU2FKTnhOY0I?oc=5",
-   "source": "Yahoo新聞",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "topic": "其他",
-   "summary": "安聯人壽與傻瓜劇團合作舉辦公益演出，邀請早療家庭共同參與，提供親子溫馨的互動時光。",
-   "takeaway": "家長可多留意公益藝文活動，透過參與演出療癒親子身心。",
-   "mentions": 2,
-   "also_from": [
-    "台灣新聞雲報"
-   ]
-  },
-  {
-   "date": "2026-10-18",
-   "title": "新技職新機會：科系、師資、生態系三大結構性問題與解方 - 上報",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xNHRlc0hVcDdnblJTUHJVbEl0bUthYjJDZ3lEdERkQ2hJSzBkWF81S3JSV3lseDB5ckNiUU9Ud3hMUkN3ZmFncWNvRjB3UVRUNzVpbjlDTHJVZ3AtT1dDSWNzSTBfcENodFQ2ZTZKVVNnQ2RlR0ZPZGc0ZUZiWHc?oc=5",
-   "source": "上報",
-   "ages": [
-    "12-16"
-   ],
-   "topic": "政策",
-   "summary": "本文探討台灣技職教育在科系規劃、師資培育及產業生態連結上所面臨的結構性挑戰，並提出相應的改革建議。",
-   "takeaway": "家長與老師應關注技職教育政策走向，協助孩子評估未來升學與產業發展的連結。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-10-18",
-   "title": "野生動物雙語探索：AR 科技×生命同理心×社會倡議行動 - 翻轉教育",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5icnlKOG1zejlGd2p5d2ZvcHMyN1ZzeTZ1UHFTVWE0a29yc1VaRWFzZnZ6d0M5WEVFbjFUckF1Y1lJVlJHZEtDZ2Q1ZnVJSDhnbjdHRi0ySjFKeVRVYVhobGhadw?oc=5",
-   "source": "翻轉教育",
-   "ages": [
-    "6-12",
-    "12-16"
-   ],
-   "topic": "學習方法",
-   "summary": "本主題結合AR擴增實境科技與野生動物議題，引導學生透過數位互動培養對生命的同理心。課程設計強調將學習轉化為實際的社會倡議行動，提升學生的公民參與意識。",
-   "takeaway": "運用科技輔助教學，引導孩子將課堂知識轉化為關懷環境的實際行動。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-10-18",
-   "title": "不用等連任！ 蘇傳臣揭園長會議雙北制度不同讚蔣萬安早安排與幼教界對話 - 匯流新聞網",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KamFsVE1QaFJMc0FHWHlyR1lwQ19HTUhnbkR0MENpZlNBRGg5Q0JpOGREWUxHeXJxdi1adE16QWgwUXFkSTVicDBB?oc=5",
-   "source": "匯流新聞網",
-   "ages": [
-    "3-6"
-   ],
-   "topic": "政策",
-   "summary": "台北市透過園長會議建立與幼教界的對話機制，展現對幼兒教育政策溝通的重視。",
-   "takeaway": "家長可持續關注地方政府的幼教政策溝通與執行情形。",
-   "mentions": 2,
-   "also_from": [
-    "Yahoo新聞"
-   ]
-  },
-  {
-   "date": "2026-10-18",
-   "title": "偏鄉教育靠代理教師撐起 台師大與博幼合作助素人走向專業 - 知新聞",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sRF8takIzT2pjbzdWbFBzc1hEUEE5dS04RFJHV3VLMkFwQ3BxQVNKeEpHdGdRS0lxbUlzd05MX0xMZ0xnMXJjb1YxT1ZsTkZmejFNS2xCY21KVEZBdGJwb1Q1cVFGb0JQcmRUY1Y3SQ?oc=5",
-   "source": "知新聞",
-   "ages": [
-    "6-12",
-    "12-16"
-   ],
-   "topic": "政策",
-   "summary": "台師大與博幼基金會攜手合作，旨在提升偏鄉代理教師的專業教學能力。此計畫協助非師培背景的教學人員，透過專業培訓轉型為更具教學素養的教育工作者。",
-   "takeaway": "關注偏鄉師資培訓資源，了解代理教師專業成長對孩子學習品質的影響。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-10-18",
-   "title": "親子共好翻轉學習 AI融入教育提升運用力 - 新華報導",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJdFlZNVZxSUNlMFlVRDVhRVlhdmFXbmNBMENUeG1lNVFyM1BDajlrLUtJd3Q1YUtYMFBVTjFBNlBNeUFSOGVyRjI0aHprbW9jaWl2XzZHYmJGOGoxV1EySUE5X1QxbXdI?oc=5",
-   "source": "新華報導",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12-16"
-   ],
-   "topic": "學習方法",
-   "summary": "文章探討如何透過親子共同參與，將人工智慧技術融入教育環境中。藉由AI工具的輔助，旨在提升孩子的數位運用能力與學習成效。",
-   "takeaway": "家長可引導孩子正確使用AI工具，將其轉化為輔助學習的利器。",
-   "mentions": 2,
-   "also_from": [
-    "環球日報社"
-   ]
-  },
-  {
-   "date": "2026-10-18",
-   "title": "全台107間社區教保中心 提供親子共讀育兒諮詢 - 大紀元",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHMzZUZkZfU0h1S0lnZmk4MHFSdVdvNi1SQXRERnNOUVItZS1sZGIwOFBSQjBsd1M5SmZ2N1lLVHAyQ0VUUFo4bUJMa1VaRWFGcG5zWklJYmhoaXZ1Yk42eTln0gFnQVVfeXFMUExaeDZHZjg2Q3V4MkdZTmw1SWNUd214RmpVZzUzTEdrb0o5Vmt5dzlSTnFfeE5HV0o2TTl0ckZRM1ZjQmlxcjBkeS0xUEh1VF9BWnY2M2JZOXNGT3BvU2l6LWV3alJpNA?oc=5",
-   "source": "大紀元",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "topic": "政策",
-   "summary": "全台目前設有107間社區教保中心，旨在為家長提供親子共讀資源及育兒諮詢服務。",
-   "takeaway": "家長可多加利用社區教保中心，獲取專業育兒建議與親子共讀資源。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
    "date": "2026-10-19",
    "title": "蔣萬安4年未出席園長會議惹議 今早與幼教團體面對面交換意見 | 自由電子報 - LINE TODAY",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lcTgzQTdhRkJPSnlUakZEcjliZmMzS3lXY1pTb2lXYnRNcDk1OXhaOWI5b1hzTjBNVDRBdEQ1OTVVTkNUTmpKRGFwYTNMcDhtbi11ZVZB?oc=5",
@@ -21776,8 +21438,10 @@
    "topic": "心理健康",
    "summary": "童年時期累積的正向經驗，對於孩子未來的心理健康發展至關重要。透過建立良好的人際互動與穩定的家庭支持，能有效增強孩子的心理韌性。",
    "takeaway": "家長應重視日常互動，透過給予支持與關愛，為孩子累積心理韌性。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "台視新聞網"
+   ]
   },
   {
    "date": "2026-12-16",
@@ -22219,8 +21883,10 @@
    "topic": "政策",
    "summary": "台中市后里區一間私立幼兒園被指控對幼童進行不當管教。台中市教育局經調查後證實違規屬實，已依法對該園進行裁罰。",
    "takeaway": "家長應多留意孩子在校狀況，若發現異常應及時向教育局反映。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "udn"
+   ]
   },
   {
    "date": "2026-12-17",
@@ -22286,8 +21952,10 @@
    "topic": "政策",
    "summary": "教育部針對專任輔導教師研議調整職務加給，並規範停聘後復職教師的薪資補發原則。此政策旨在完善校園輔導人力資源與薪資制度。",
    "takeaway": "家長與老師可持續關注校園輔導資源的穩定性，以確保學生獲得完善的心理支持。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "翻轉教育"
+   ]
   },
   {
    "date": "2026-12-17",
@@ -22651,8 +22319,10 @@
    "topic": "學習方法",
    "summary": "臺北市西門國小透過桌遊教學推動能源教育，獲得能源教育標竿學校的肯定。",
    "takeaway": "可參考學校運用遊戲化教學，提升孩子對能源議題的學習興趣。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "國語日報"
+   ]
   },
   {
    "date": "2026-12-17",
@@ -22712,8 +22382,10 @@
    "topic": "政策",
    "summary": "115學年度桃連區高級中等學校免試入學模擬測驗，將於12月17日至18日舉行。",
    "takeaway": "請留意該區國中畢業生參與模擬測驗的時程，以利掌握升學資訊。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "Yahoo新聞"
+   ]
   },
   {
    "date": "2026-12-17",
@@ -22775,8 +22447,10 @@
    "topic": "政策",
    "summary": "嘉義市舉辦表揚活動，肯定54位幼教人員在教學與服務上的貢獻。此舉展現市府對幼兒教育的重視，致力於營造更友善的育兒環境。",
    "takeaway": "家長可多關注在地幼教資源，並給予辛勤付出的教保人員支持與肯定。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "Yahoo新聞"
+   ]
   },
   {
    "date": "2026-12-17",
@@ -22806,49 +22480,223 @@
    "takeaway": "家長可留意學校是否參與跨校資源整合，以獲取更多元的數位學習機會。",
    "mentions": 1,
    "also_from": []
+  },
+  {
+   "date": "2026-12-18",
+   "title": "慈大附中獲教育部生命教育特色學校 從課堂走向世界 - TCnews慈善新聞網",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDbGtFQUY4dm1ScUpIcDdMVTdjUnVaQmRRZ2RNNVQ2czhZdVdlRVBHSmFXRkpEVWZrazgydWl2LUVJa2E1S1J0M0FFVllOVWhwbjQ3aUNZVDJFd2FXUlBuaA?oc=5",
+   "source": "TCnews慈善新聞網",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "慈大附中因推動生命教育成效顯著，獲得教育部肯定為特色學校。該校透過多元課程設計，引導學生將生命教育的價值實踐於國際視野中。",
+   "takeaway": "家長可關注學校如何透過特色課程，培養孩子對生命的尊重與國際關懷。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-18",
+   "title": "從小規模實驗到自主發聲倡議，看見跨世代特教生的融合軌跡 - 報導者The Reporter",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcmFaR1Q1SGVWZFFGMVlwQ1lEbG1samZlbER6LUlxZGM2cHRqVjJ1dGppZ1dVWi02NjNlcHpodEU1MUdaTERKTkx5U3NFaGU0enVuZzhheUEyRHpydkhwMkEtYTFDQkxIc1NXdXhsQzljRkZmclNqUkJKd0hKOXRDU0V6d2VJTG5yeWtoazRB?oc=5",
+   "source": "報導者The Reporter",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "本文探討特教生從早期實驗教育到爭取自主權的發展歷程。透過跨世代的觀察，呈現融合教育在台灣的演變與挑戰。",
+   "takeaway": "家長與老師應持續關注融合教育政策，並支持特教生表達自我需求。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-18",
+   "title": "民眾向AI求助卻不信任！ 心理師揭「情緒價值」背後隱憂 - 自由健康網",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qMXVSTFV6VXZubGp2Q2p5Tkd0TnJqMkZHMFh6dk5iczg4RG9yX2gtaWVWLU9lUi1tUjNJMDVsY0pVdDRXVnFaUDZtdk5NamEtLXlfcm1heE1VX2tfSlNBWlF5UUw?oc=5",
+   "source": "自由健康網",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "現代民眾傾向尋求AI協助解決心理困擾，但同時對其產生的情緒價值存有不信任感。心理師提醒，過度依賴AI可能隱藏潛在的心理健康風險。",
+   "takeaway": "家長應留意青少年使用AI諮詢心理問題的習慣，並鼓勵面對面的人際互動。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-18",
+   "title": "學齡前幼兒適合玩什麼樣的積木？ - 親子天下Shopping",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LWEtXSktEanRhVkwxTG5nUDJBb3NFOExDaFk2ekhGcEhJcWpkRl9mVTZkNHJSejhvR3lxRFRkbWFqLUkyOGhzeksxaFpnTEpYbmJ0V05uVmhfVmNPTlFhUmRRYUNLWmNJeHZvWQ?oc=5",
+   "source": "親子天下Shopping",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "topic": "學習方法",
+   "summary": "本文探討適合學齡前幼兒發展需求的積木類型與挑選建議。",
+   "takeaway": "家長可根據幼兒的年齡與發展階段，挑選合適的積木來啟發創造力。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-18",
+   "title": "國泰世華銀行董事線上親授金融教育 助偏鄉學童扎根理財與防詐觀念 - 經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JeGVXczUwVUotMEwxSFdJYmo1SzVHNUxTSVpiWU5TOHVQekpfRlE0bi1vVkJSYU9laUZKWUJDZl9JUEsyYXpGcnRZTUFmdDlXcFprUnlVT2U0YXV3Uk1R0gFfQVVfeXFMTkl4ZVdzNTBVSi0wTDFIV0liajVLNUc1TFNJWmJZTlM4dVB6Sl9GUTRuLW9WQlJhT2VpRkpZQkNmX0lQSzJhekZydFlNQWZ0OVdwWmtSeVVPZTRhdXdSTVE?oc=5",
+   "source": "經濟日報",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "國泰世華銀行透過線上課程，由董事親自為偏鄉學童傳授理財知識與防詐騙觀念。此舉旨在提升學童的金融素養，協助他們建立正確的財務管理基礎。",
+   "takeaway": "家長可引導孩子關注金融教育資源，從小培養正確的理財與防詐意識。",
+   "mentions": 2,
+   "also_from": [
+    "udn"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "砸錢讓兒子拚上頂大！59歲阿北一看存款 後悔自己太虛榮 - 自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZemVQQlJab3FBQXlLVGViU3dXMzBLV1NpMEFiVUVXY29uT282UTNKS1B2SWl5S3VuOWRuYmJWWHNqYW4wM3BrRjdNck5oTFlDYnJIQTdndS0?oc=5",
+   "source": "自由時報",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "一名父親為了讓孩子考上頂尖大學而投入大量金錢，事後卻因存款見底而對過往的虛榮心感到後悔。",
+   "takeaway": "教育投資應量力而為，避免過度追求名校而忽略家庭財務穩定與親子關係。",
+   "mentions": 2,
+   "also_from": [
+    "自由財經"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "幼教團體反對調薪成本轉嫁 籲私幼補助提高至1.5萬 - 自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VdlRfVHhtNUYydHhtVVFhbGczY0FsTUdIY3RheFlrMDQ4YVc5bXZjZS1Zb0hTTHdTOGdxaU13NTJ0anNsUjdUVWtMOFlxVlZZNGt2elJ6ejlDS2QwbUJ1OWlRcmTSAWpBVV95cUxQMXdxazJ6TGdNYV92TW1qY2RFUVZCZ0t3RVdHRl9POUk3Y21wZTJpalBlU21aYmJmZ0RzdkYyLUMwUmFkTUhSdWl2SkF1UUpOY1RxRzd2NVNSdkxuR21XbnUzaE01eUNLaFlB?oc=5",
+   "source": "自由時報",
+   "ages": [
+    "3-6"
+   ],
+   "topic": "政策",
+   "summary": "幼教團體針對調薪成本問題表達立場，呼籲政府應提升私立幼兒園的補助金額至每月1.5萬元。此舉旨在避免營運成本轉嫁至家長身上，以減輕家庭負擔。",
+   "takeaway": "家長可持續關注幼教補助政策變動，以掌握學費負擔相關資訊。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-18",
+   "title": "11歲男童「落地窗當宣紙」懸腕臨摹《赤壁賦》7小時磨破雙膝 媽媽一句話反擊「炫富」質疑 - Oh!爸媽",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRlYyMTQ5cE1TOTAwbExaTG5sQUhNWDdDSWdaNWFMMGZxc2ZOY0N4Y2xVc19ab2FZamg3dzhJTUVmZHgzZHl0aXlaOE1NbUJFZDVSdVdMWk5VYWdBZVE4Q3JpbHdObHFnRWV2dDYtSkViM05QOHZVTjUyYWhVQkZmM3R4N3E2ZnVDajBENHJJb28yMUVMV1BZRjRTNUlsUzZnOHVlSDlHODE1Q2taYlltVTd0N25ITnFybHdtN2RBajNKbDlwNUJvaV9QSThua2hCc3p2YzNJVUYzUHJSNHJlY3NKS1dFdkFVUENhb2hKc2VmVXRFZHAxSjRYZlpWWXBLZG1XUHJJSVpPZzJmVEVrVExyd0V0Rkd6?oc=5",
+   "source": "Oh!爸媽",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "教養",
+   "summary": "一名11歲男童展現驚人毅力，在落地窗上臨摹書法長達7小時，即便雙膝磨破也不中斷。面對外界對其家庭背景的質疑，母親以堅定的態度回應，展現對孩子專注投入興趣的支持。",
+   "takeaway": "家長應尊重並支持孩子的興趣發展，並在面對外界輿論時，堅定守護孩子的熱情。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-18",
+   "title": "斥資2.2億元金沙國小附設幼兒園及廚房新建工程動土實踐幼有所長陳福海：長期投資下一代教育 - 金門日報",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01Sk4tUzZnVGJtQVlJMS0tQjVrZVhJVnRIa09IVjB4azhxeEF4ZHZBTXh6QVBxNm1jcFVNUElJeHF1eEtZZG0wOEVET2ZMQ2FhbnNoN25DbUg?oc=5",
+   "source": "金門日報",
+   "ages": [
+    "3-6"
+   ],
+   "topic": "政策",
+   "summary": "金門縣金沙國小啟動附設幼兒園與廚房的新建工程，投入超過兩億元經費。此舉旨在優化幼兒教育環境，落實對下一代教育的長期投資。",
+   "takeaway": "家長可持續關注當地幼教硬體設施的更新與教育資源投入情形。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-18",
+   "title": "破解青少年社媒成癮 難靠一刀切禁令治本｜論壇 - 香港01",
+   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQYXlEeFZYWlM0RzlhR2piT29hVzJ0cm1FSUpmRV8xczlqbnlOY0N3cWM4a0ZkUDdtejBjc2xIY18wWkEyaHc5R3l4cEdEdllNX2otcEYyYjlISHJGaE1ES3psZDRNX19vVEpCaDhKZ3JBakxOdEQ4NWRvSGtDUEZOZ2IyVHN4a0d1NlEwTVhiMHBkelNiakhoNzItd2hLcnJZUXVMSWJ0MU1XaEZiWFE1Um1DaF9qZkNjZlItWEZQWi1jamRIZWk0TlNMUHo2UVNIdGVtbExUZWdVdVlzMmJVdjJZMUhJdVYtbDg5dEFJbU10Z0JvM2ZfTDd1dy1oY0d3NjU5YkJYVnZSbFA5OVlPUVJHLTdqaU8ySnM1Mm5Jcm9yc0pGaVB2WHd0ZVpUVnFmSDdCeUhJM0hGT2Y1Z3BRQjhNc2M4aDhDeWR2anhfN0p4azQ?oc=5",
+   "source": "香港01",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "文章探討青少年對社群媒體成癮的現象，指出單純採取禁止手段並非治本之道。建議應深入了解成癮背後的心理需求，並尋求更有效的引導策略。",
+   "takeaway": "家長應與青少年溝通社群使用習慣，而非僅以禁令限制。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-18",
+   "title": "教育部拍板校事會議退場 3大共識先推動、1個月內完成 - udn",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80ZnUxcVh1VzU2REtRZUZ0dEIzRjJTelFnT29lWWQ2QjRfVmVHZmoxeThuYnRic3hJT2xJOU5Zc0dSUkdJTE9XRzI3MjVsRUJS0gFWQVVfeXFMUDFDaG90NHhKcVRQbTZVODlZWUpmOFZ5aXQ3T0dhMV9KWXpzZWJYQWo1OVBNRUVEdGVFWHlqb2lqRURUcmM1dkNOSER5YWJwX0pGd2FxR2c?oc=5",
+   "source": "udn",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "教育部針對校事會議制度進行改革，已達成三大共識並將於一個月內推動落實。",
+   "takeaway": "家長與老師應持續關注校事會議改革進度，以了解校園事件處理流程的變動。",
+   "mentions": 2,
+   "also_from": [
+    "UDN"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "新北自主學習專書 親師攜手陪孩子當學習的主人 - 翻轉教育",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52R0F6SzBiRDRIUHVUckdiN0s1UTBHbk1ORWt4T0VRWm1yRl9Wa29tbVV0SC1CbXBaMVhlTU04SGtMQ1NXbGVCLUJfWVN5U3FTSTBoMkE3b3FUTGc?oc=5",
+   "source": "翻轉教育",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "新北市政府推出自主學習專書，旨在協助家長與教師共同引導孩子成為學習的主導者。",
+   "takeaway": "家長與老師可參考專書內容，學習如何引導孩子培養自主學習的能力。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-18",
+   "title": "「嘉中事件」如何不讓反霸凌成為另一種霸凌？ ｜ 曲智鑛／ 特點 - 獨立評論",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xYlJFN3M4R1E3SU1NcURIaE9ySVpfZTRmMTEtWFUyNUlSQjhoWm5xZGhfZXRuVWtFN0RLbC1kMUpvX3E3TlRuMGhSQWtyMXJyM0xxVzFKdWx5VGVxaUd1RW1XcmF5Tk0?oc=5",
+   "source": "獨立評論",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "本文探討校園反霸凌機制在執行過程中，可能產生的負面效應與反思。作者針對嘉中事件，分析如何避免反霸凌手段演變成另一種形式的霸凌。",
+   "takeaway": "家長與老師應關注反霸凌措施的執行方式，避免過度標籤化而造成二次傷害。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-18",
+   "title": "普特融合30年──在理想與現實間擺盪 - 報導者The Reporter",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sbkxwZXl5VWtzMDJ5VU42dDMtVXFSd3Z3Tk5OdGp1Tm1nLWY2eGRLendnT21GTjgxQTdLR3p3aWRfXzlva1U1bDBQR2VSemNmbldsRnFJMV9jV1I4cTNYcnBlT21ndmZNaE1EaWVuemc?oc=5",
+   "source": "報導者The Reporter",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "本文探討台灣實施特殊教育與普通教育融合政策三十年來的發展歷程。文中分析了理想教育願景與實際執行層面所面臨的挑戰與落差。",
+   "takeaway": "家長與老師應持續關注融合教育的執行現況，並積極參與校園支持系統的建立。",
+   "mentions": 1,
+   "also_from": []
   }
  ],
  "rejected": [
-  {
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb0RLVTFEb0ZxM05MOERLV1hDVkRNWkVHUGZtaDFwTTFiUk12MjdZbGp1TFlRY2hINUItZ2dlbzNjeE5NaElYdHpLZVJpMDRXaEY0MDI0SnVicDhoOWpNM293cGpmelgyYi1oYVZoVTJHRThKckxveFlqemdnS0xaUGJfeDhDbUM3Z2M2Qw?oc=5",
-   "title": "爆蔣萬安4年沒出席園長會議！蘇傳臣今澄清- 政治新聞",
-   "date": "2026-10-18"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00X0o5NWl3dXRvLWg4aXNkXzZZMDZKYWRGb0Q0V3lyQWM1RHJraEt3RWJNUElMOVhkZ0U5ZGl5SUZVTDZoTHhtX0NOcw?oc=5",
-   "title": "黃富源發表行醫自傳 各界齊聚見證兒科泰斗",
-   "date": "2026-10-18"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43UERwYklDSXNsaWljZkx0NFhKalo3amFBU3UtVzVXRXo4bzlBRDNzR0NnQlJYaGZva1VVcVpQaGFLTlRhTVE5ZktBenlqWEpLZG9vUXhaQkhTUFU?oc=5",
-   "title": "(影)才爆蔣萬安4年沒出席園長會議！爆料人蘇傳臣急拍影片改口| 政治",
-   "date": "2026-10-18"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkd3pMNVZwVzE3OGdDejR6WmhfSkp2Ymd6NEJQN2xwQWZKeUtacktEWWlKR0p4dXpiMnFFX05UbHQ5S3RqWElvOVRFYUJ2U01jTTE2SFhR?oc=5",
-   "title": "4年沒出席園長會議挨批！蔣萬安：「不用等連任」已請團隊盡速安排 | 自由電子報",
-   "date": "2026-10-18"
-  },
-  {
-   "url": "https://www.twreporter.org/a/opinion-senior-citizens-welfare-act-amendment-worsening-inequality",
-   "title": "韓幸紋、滕西華／從稅負到健保費，長者健保費補助政策為何會加深世代分配不公平",
-   "date": "2026-10-18"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jN3hLdmctbVVqU2MtY1NuWDZ5cU9tZzdFa3p1R1ItOFhvTERFb2RRZU5rck40aDVqZVp4UGd2eGR0VWFVR3lTb2xfeHp3bUxHQ3c?oc=5",
-   "title": "幼教界批蘇巧慧造謠餵藥案死不認錯 李競辦：巧慧永遠是對的",
-   "date": "2026-10-18"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVMHRHQ3RpM2U1NGFPYm9DMG1hbTdzQ0JYRkhsNmczNjgwMTI3dEZKaDlxYUgzNU42cVdDODc5OFNnbGdlOFBiV0JxTVB1NHliQzRJ?oc=5",
-   "title": "昨稱蔣萬安未出席園長會議 蘇傳臣今澄清：雙北慣例不同",
-   "date": "2026-10-18"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1waDk5SFUxZF85ZFZyWTBYajROcjRoSVB6RmJPeGxRUkNHVHUyd0NFMzBsLURGeGtGVi15eEtSRU8xbDBnbG1HQVRB?oc=5",
-   "title": "持光者攜手請問芳名打造跨界新作",
-   "date": "2026-10-18"
-  },
   {
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmN5aEJ1ZXVuRFhnalpGRmdFR3BENU9HWGRsYW5aUG5CcTNiNXl5R2tWRk9VbEdGSWdjX1JhdlpzcFZiN24xYmZSMzZzRVB5R0FTaG5teEM3YXoyc2FuMk1McUY0cE1LamdZZGxGNHdQLXhHTElDMmRUd1o1dHRfTjhtazF1UU9m?oc=5",
    "title": "如何穿越這片水域？德國作家施益堅在海牙談台灣認同的層次與書寫",
@@ -24463,6 +24311,11 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR01NelU1ZEdvLVlmcm5JS1ZReWxYYlVTTG1WSnlqcDVlRXRYdWZ2VjUtZUZmLXVkbERodUQxc2JCaWlZU1BOdG1wSUhUQWxSVDdTVW5NZE9qTTZvdzcwaDR0d3I0MXdFemxtMFhPYmpaazlmaC1SaWFpZzNnZ3lqRTc2enBCeXcySElxRE11a2FUVV9ZQXNxTld1UGRySFJldFpBdHlWTmt1bHRrLTdONlVsb2FhMHpGUlkwcnRFTk9zWklzUGFpNE8zbGZ6dnEy?oc=5",
    "title": "聲音點點名 音樂推薦",
    "date": "2026-12-17"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5pUFlpWXI2LVh4SWExLVEzdUo3bkJBdXpHQWtKaE9HbUlpVFFteDBON3AyOHRORVpyUnpXRnh4a0xPN2RSMFZSMHFR?oc=5",
+   "title": "東大黃愫芬、劉錦浲獲教育部教學實踐研究績優",
+   "date": "2026-12-18"
   }
  ]
 }
