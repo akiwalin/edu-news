@@ -22541,9 +22541,10 @@
    "topic": "其他",
    "summary": "圓崇國小舉辦校慶活動，慶祝校長獲得永續教育人物獎，並邀請校友舞團返校表演。",
    "takeaway": "可關注學校校慶活動與在地連結，增進親師生對校園發展的認同感。",
-   "mentions": 2,
+   "mentions": 3,
    "also_from": [
-    "CMoney"
+    "CMoney",
+    "udn"
    ]
   },
   {
@@ -22619,8 +22620,10 @@
    "topic": "其他",
    "summary": "衛武營透過《永動城市》展演，探索以身體感官取代視覺的障礙藝術實驗。此計畫旨在打破傳統觀演模式，讓參與者透過肢體互動感受藝術。",
    "takeaway": "鼓勵家長帶領孩子參與多元藝術體驗，培養對不同身體狀態的同理心與感知力。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "報導者"
+   ]
   },
   {
    "date": "2026-12-21",
@@ -22663,6 +22666,182 @@
    "topic": "政策",
    "summary": "宜蘭縣政府公告116學年度特殊需求幼兒優先入園的鑑定與安置申請時程。家長需於116年1月11日至1月22日期間完成報名作業。",
    "takeaway": "家中有特殊需求幼兒的家長，請務必留意報名期限並備妥相關申請文件。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-21",
+   "title": "日本小學、幼兒園、中學特教怎麼教？師資生走進愛媛看見溫柔力量 - 翻轉教育",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oWmctT3lNVUo2ZHZTTWNXc09SLTFJWFF5aE1YbDZlX21vQ0ZCQW02VWdrMGpKeXRURXo0RmJoQnphZmFjRWpPakZlZlU5RGdDX21nNXZuQUZ5NEk?oc=5",
+   "source": "翻轉教育",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "台灣師資生前往日本愛媛縣，實際深入當地的幼兒園、小學與中學，觀察並學習日本特殊教育的實施方式與溫柔力量。",
+   "takeaway": "家長與老師可參考日本特教的溫柔包容精神，關注孩子的個別需求。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-21",
+   "title": "宜蘭雨天親子景點＋1！全新縣立圖書館啟用，3大閱讀空間、黃春明特展一次看 - Mombaby 媽媽寶寶懷孕生活網",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tV0RaSThGUjRkU3JKNEJhZ0lnbmdKbHBhTE5sM0JGV0pzQTZpQV9lU08xZlV2SUU2cnBaVF9RSmtIT2t1VDVDN3kxZWsyX1hfdHdjUEFB?oc=5",
+   "source": "Mombaby 媽媽寶寶懷孕生活網",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "宜蘭縣立圖書館全新啟用，提供多元的閱讀空間與黃春明特展，是適合親子共遊的室內好去處。",
+   "takeaway": "家長可利用週末帶孩子前往圖書館，培養閱讀習慣並體驗藝文展覽。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-21",
+   "title": "想養出成功的孩子？兒童發展專家：小心AI玩具 - 天下雜誌",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13QU9rY0I1eTczdllBVkIwQ1k1dUtLT0JyckxhZVRLTUV0VTktRmdMUV9tbktXWW5YRUlPak9qUEZTN2t1OFFXaEttS0JEdw?oc=5",
+   "source": "天下雜誌",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12"
+   ],
+   "topic": "教養",
+   "summary": "兒童發展專家提醒，家長在挑選玩具時應留意人工智慧玩具對孩子成長的潛在影響。過度依賴AI玩具可能不利於兒童的發展需求。",
+   "takeaway": "為孩子挑選玩具時，應優先考量是否能促進互動與發展，而非僅追求科技功能。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-21",
+   "title": "村上國小校慶融合文化與公益，百年校園展現教育活力再創教育新風貌! - PeoPo 公民新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05Y3VTdWJKWnFtWGI5UmJRdHlzbGFlRDZvbFBRYzJhQTJqWFJqN0pabHRWenpMbHY4eFpaYkJsVkhOZHZnUnRHcQ?oc=5",
+   "source": "PeoPo 公民新聞",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "其他",
+   "summary": "村上國小舉辦融合文化與公益的校慶活動。",
+   "takeaway": "家長與老師可關注學校如何透過校慶活動結合公益與多元文化教育。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-21",
+   "title": "【觀點】什麼叫課綱？從「綱舉目張」談教育的靈魂與邊界 - 獨家報導",
+   "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNRGFtLXNBNU1wVUo2ZXhRa1NObWJ3dWxZNlRBUjM3ZnpsNVYzSVdHQkczbG5zaTlwem1CWXhidEZJd25FOXd5bnNRenhOOWYxOF9zalFBdHBaTlBiVWxTdm16bVZsdHFPV1hFQTd2Z01sR1VMc0pmN1hkY2lUVmluRUVBNnJwVlNMNVF2N3FGTjl6ZDh5UlJZWE5jNURTZXh2WUxLTFB4SndvQ2tKd2czS3k5Y2pHZnJDRHVsLUxtWDdmRGtTSW50YnlOVE13Vkl4WG5BeGtMdjlha0N2WkRPdGlHdkcxT0dESzZIZ1FXZHFNUnZ6VVJLNHUyTzFxTDBWWGRTekJHdGdhaDgyOXd5OVhURVNEYVVScWRtOWNUZmZla194ZUp5Y3ZnMndkQi1iNm9aWVAtVnBPRFVmR1ZwcnZ3MVU2ZlY4b3hvSURLZ3pzMWRneGJz?oc=5",
+   "source": "獨家報導",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "本文探討課綱在教育體系中扮演的核心角色，並分析其作為教育靈魂與邊界的意義。",
+   "takeaway": "家長與老師應關注課綱變動，理解其對教學方向與學習目標的影響。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-21",
+   "title": "突破視覺限制，開啟學習無限可能 國教署視障服務中心深化視障教育支持服務 - 教育部全球資訊網",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LVFhCTWFSOXJCWFNJSEtSa2I0Qy1fSHJWZTQ0eFFpOXVHOEFhbTdkVnZFdVNiZXpnOExzTFJSNnhRelZfb0tjM0RKc3VzM21FM040Ti00LXBvaWNIVWxScERMTlZmYURkbW1LUGJsRnpGR0RsNzJwY2FEeDd3cEU?oc=5",
+   "source": "教育部全球資訊網",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "國教署視障服務中心持續深化視障教育支持服務，旨在突破學生的視覺限制並開啟無限學習可能。",
+   "takeaway": "家長與老師可善用視障教育支持服務，協助孩子突破視覺限制進行學習。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-21",
+   "title": "生活壓力一千分 三寶媽許芯瑋：孩子的一句話，讓我瞬間被接住 - 親子天下",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzLVJLWm1GQ2R5TEtvMmQ3VDdGak5WdXlyUlNHOEp6U0xOdkE0V2pfUWhfbi1La2JYY3FnaWNQVzZBSDlFZmU4NjlDazBRLWRQckd3Mml2WQ?oc=5",
+   "source": "親子天下",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "身為三寶媽的許芯瑋分享了自己在面對龐大生活壓力時，因為孩子的一句話而被溫暖撫慰的經歷。",
+   "takeaway": "面對育兒壓力時，不妨傾聽孩子的話語，從親子互動中獲得重新出發的力量。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-21",
+   "title": "讓一堂課成為改變世界的起點——「2026永續台灣創意教案」見證教育現場的溫度與使命 - CSR@天下",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UUUdZeEt6akNEenNYelEwN0JnV0VJeHF5cVJTd0xQSlBIMnpZWkZNLW9VUGRYcWhDSlVWRnRMTVRVMVYxVTlzZjVvVQ?oc=5",
+   "source": "CSR@天下",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "這項計畫鼓勵教師設計結合永續發展議題的創意教案，透過課堂實踐引導學生關注社會與環境議題。教育現場的創新教學能激發學生的使命感，讓學習過程更具影響力。",
+   "takeaway": "教師可參考永續教案設計，引導學生將課堂知識與社會責任連結。",
+   "mentions": 2,
+   "also_from": [
+    "天下雜誌"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "title": "聯電點亮孩子的未來：一雙手牽起兩個孩子 一群人能托起整個世代 - 倡議家",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hdE85WjR6aHFVbU5oeFM3NEFUVnppdi11ZkNkdjFkbGpsclZRRUNycmRoaHRkZ2FKdVZTUGFENjFyV051MGtsRzJuUWYxQ0h2YU9tcWhiMkxuQy0ycVZZ0gFkQVVfeXFMTndhWUliMl9ndWFTeU12Y3VXdTM2WFh1TGwxZmN5X1RCNng5Y01JTlV1RlVqNk9BMDhNRjVhWFV0RkU2ZHp1VzRtbGFZX2JlZl83VFFOR2lYYUg1a3FuMVhTUnBrOQ?oc=5",
+   "source": "倡議家",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "聯電發起相關公益倡議，期盼透過社會力量與支持來陪伴並照顧孩童的成長。",
+   "takeaway": "家長與老師可關注企業與社會各界提供的兒童照顧與教育資源。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-21",
+   "title": "越南幼兒園午餐補助調升 每童每月36萬盾 - 索引新聞",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RalNlTURvS2pKU0JzWHQxZXE1S1NvRDItUXJMTmpCc3RxaHFBMUY3T0dHdjc2Tk5FNzhWTkxXWWZNYjg0anFHU2pkWXNYV0I4bFNZ?oc=5",
+   "source": "索引新聞",
+   "ages": [
+    "3-6"
+   ],
+   "topic": "政策",
+   "summary": "越南政府宣布調升幼兒園的午餐補助金額，每位幼童每月可獲得36萬越南盾的補助。",
+   "takeaway": "關注國際幼教政策趨勢，了解各國對於幼兒營養與福利的投入情形。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-21",
+   "title": "科技教育不分城鄉 中興國小攜手北教大點亮孩子AI夢想 - 墨新聞-MORE News",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1OVGh5bGdtODcwdV9GTnBSbWpscW1xZEZ3RnUyUUlzbmJyVDlWWGR6Tk1sQVJ5WjZNUjNOVWtCSWVIdw?oc=5",
+   "source": "墨新聞-MORE News",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "學習方法",
+   "summary": "中興國小與北教大合作，透過科技教育資源的導入，致力於縮短城鄉差距並啟發學童對人工智慧的興趣。",
+   "takeaway": "家長可多留意學校與大學合作的科技教育資源，鼓勵孩子參與AI相關學習活動。",
    "mentions": 1,
    "also_from": []
   }
@@ -24286,6 +24465,26 @@
   {
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80MThBWjNaN01WOHppc1dDU1pUbDQycS1kZFZiZHFpdVFydmJhV0hHZl9zNWlVNTctcUs2X3NaZE5TTkpMU05PMS1ERXYyTjEzRUlmRjUtX3RvR3RvY21RNVZDT1VmQWs?oc=5",
    "title": "台灣新聞報Taiwan-News Post - taiwan",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81QUpsdUhQOTh3bGNSX1VETEYwLU1pM3ZxWDVCSUhkbGZXSzFSVXFGV3hHTnVTOF9pd19vTXZFTmQ5TEEtZk05Q0lmTll2WHV0akE?oc=5",
+   "title": "天冷吃湯圓最暖心！田尾歲末活動表揚優秀學子",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ReHpSWFRTSGFfZXlFSUFzam9BX25LQXJFTEtwalBERkFTTHpTaFlySGlTMTY5Y2cwZ1ptOWtuZ0VQRlhTbThFUk1uWXgtMWlxTFE?oc=5",
+   "title": "逾6成民眾曾用AI查心理困擾 信任度卻僅3成！調查揭3大隱憂",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xODVJSnA5cF9ISUhfLWJJNXJwMG9BbGRZMlJmS2JqZ0J2LW5kemZ0ZFRKMEppVl9RZmItV0dla0RuNkpxZHNzR3JaRDgwS2JFa1E?oc=5",
+   "title": "EMJM 自費生有福了！教育部放寬「歐盟獎學金」資格，過來人加碼解析 GLOCAL 學程為何熱門",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://www.twreporter.org/a/migrant-caregivers-and-employer-groups-rally",
+   "title": "外籍看護、雇主團體北車隔街抗議，政府該如何改善雙方矛盾困境？",
    "date": "2026-12-21"
   }
  ]
