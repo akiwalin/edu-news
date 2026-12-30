@@ -22228,8 +22228,10 @@
    "topic": "政策",
    "summary": "樹德科大兒家系積極培育幼教專業人才，以因應目前教保人員待遇改善後的產業需求。",
    "takeaway": "家長可關注幼教環境改善對師資穩定度與教學品質的正面影響。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "環球日報社"
+   ]
   },
   {
    "date": "2026-12-29",
@@ -22496,8 +22498,10 @@
    "topic": "學習方法",
    "summary": "這是一系列對應國小自然課綱的教學影片，透過怪奇小姐的引導，協助學生將零散的科學知識進行系統性整合。",
    "takeaway": "家長可利用此系列影片，輔助孩子將課堂所學的自然科學知識串聯起來。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "vocus"
+   ]
   },
   {
    "date": "2026-12-29",
@@ -22572,9 +22576,10 @@
    "topic": "政策",
    "summary": "全教總指出公立幼兒園教保員薪資結構出現反超教師的現象，並揭露學術研究加給在十二年後即達上限的制度缺失。",
    "takeaway": "家長與教育工作者應關注幼教薪資制度對教學品質與人才留任的潛在影響。",
-   "mentions": 2,
+   "mentions": 3,
    "also_from": [
-    "udn"
+    "udn",
+    "UDN"
    ]
   },
   {
@@ -22633,9 +22638,10 @@
    "topic": "政策",
    "summary": "教育部因發現幼兒園教保服務人員薪資表內容有誤，預計於12月31日重新發布修正後的版本。",
    "takeaway": "若您是幼教從業人員或相關家長，請留意年底更新的薪資資訊。",
-   "mentions": 2,
+   "mentions": 3,
    "also_from": [
-    "教育廣播電台"
+    "教育廣播電台",
+    "Yahoo新聞"
    ]
   },
   {
@@ -22771,8 +22777,10 @@
    "topic": "學習方法",
    "summary": "本文探討在人工智慧時代下，如何透過「雙十模型」來優化學習策略。此模型旨在協助學生適應科技變遷，提升核心競爭力。",
    "takeaway": "家長與老師可關注AI時代的學習架構，引導孩子培養具備適應力的學習模式。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "vocus"
+   ]
   },
   {
    "date": "2026-12-30",
@@ -22801,8 +22809,10 @@
    "topic": "學習方法",
    "summary": "基隆二信高中學生透過特殊選才管道錄取台大數學系，其對數學的熱愛源於安親班老師的啟發。該生分享了四個學習數學的秘訣，展現出對學科的深度投入與優異表現。",
    "takeaway": "家長與老師應鼓勵孩子發掘學習興趣，並引導其建立適合個人的學習策略。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "UDN"
+   ]
   },
   {
    "date": "2026-12-30",
@@ -22846,6 +22856,191 @@
    "topic": "學習方法",
    "summary": "荷蘭透過金融週活動，強調讓孩子在成長過程中擁有專屬的金錢教練。此舉旨在提升兒童與青少年的理財素養，協助他們建立正確的財務觀念。",
    "takeaway": "家長可主動引導孩子認識金錢價值，並在日常生活中擔任孩子的理財啟蒙教練。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-30",
+   "title": "啟蒙計劃撤薪資規定 南灣幼教業受到衝擊 - Singtaousa",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbTZ0RUtNUFJVbVcwZ0hEaFVrNGpJSGJucE9Ld1pQU1J5SXBQVmNrUmdnMDlGa0h0QUFnNGZvdTduRzBPU19OLWxkaXZvbnBBbkZoamM3UGVWTE1kMGFUcEN6bW9HeXNQN3ZLRlh3NTRnNlBnaGZVT3BZNzg2bXk4RnFIa3k5OE0?oc=5",
+   "source": "Singtaousa",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "topic": "政策",
+   "summary": "南灣地區的幼教產業因啟蒙計劃取消薪資規定而面臨營運衝擊。",
+   "takeaway": "家長應留意幼兒園師資流動與教學品質是否受政策變動影響。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-30",
+   "title": "認識2-15歲發作的妥瑞氏症 - 天才領袖",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15QVJhRkl0TlV0bVdRWXRDMW0wS1RfRVNsaWVyaTVmS1U4bXhpMDFDZzRJVWZvQk5YcmI0RTdULVRIR1RWczlwOVNINDJtRllldE11dVpWSkt6QQ?oc=5",
+   "source": "天才領袖",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "本文旨在協助家長與教師認識妥瑞氏症，了解該症狀通常在2至15歲之間發作。",
+   "takeaway": "若發現孩子有不自主抽動情形，應及早尋求專業醫療評估與協助。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-30",
+   "title": "臺北市115年度交通安全創意教學教材徵選近500件作品競逐 - 蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rY3FTajdNeU5Yb3R5UUFLanJWZVRqdUlJbWxuTmt5WnQ4bzNRWjM2WmVSZjM5YUJxZVBJLWdYbEMzYlNDbG1pQ1R1MXNPOGgtWFE?oc=5",
+   "source": "蕃新聞",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "臺北市舉辦115年度交通安全創意教學教材徵選，吸引近500件作品參與競爭。",
+   "takeaway": "家長與老師可關注獲獎教材，作為引導孩子學習交通安全知識的參考資源。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-30",
+   "title": "國三寒假自然科會考衝刺指南：21天讀書計畫與複習清單 - vocus.cc",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjT1BqU1gxdXFVMHQwRXB5NmRMZVhqUUI0V0FHenVhVVktdjRLWlBoV3VVWVFkTzFSR0h1SDFZVEo2TDZzbm1FUXhnT2hkUjNmSWRycV9FSWp4cThwa0HSAWNBVV95cUxPOUdHZ1NueWV1R3U4VWpzVGlWYWgtWnpLamxjN1B4Z1RQVVNsemFZWGdTWVBrWjNZX2JYTUtSR1AzdW1TT293aDVMVmdkdXhKaFRSc3BRTVVjLVR3R1JaeFNmNDQ?oc=5",
+   "source": "vocus.cc",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "本文提供國三學生寒假期間的自然科會考複習策略，包含為期21天的讀書計畫與重點清單。協助考生在短時間內有效率地整理學科知識，提升會考準備成效。",
+   "takeaway": "家長可協助孩子規劃寒假作息，並依據清單檢視學習進度。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-30",
+   "title": "2027心理諮商補助下修至12歲！當孩子說「我想去心理諮商」，爸媽準備好聽他說了嗎？ - Mombaby 媽媽寶寶懷孕生活網",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wdFVKSnhGcGxkV0tyUHNCVV94X25pbUxfUS1IM3pwQ3QtMllDUUZfX3BvenZjNTdoMlQ5dGlCOEtlejFVTUVtWGxNTml3YWRiYU0tNEtB?oc=5",
+   "source": "Mombaby 媽媽寶寶懷孕生活網",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "政府預計於2027年將心理諮商補助對象向下延伸至12歲青少年。此舉旨在提升青少年心理健康支持，家長應預先準備好面對孩子提出諮商需求時的應對態度。",
+   "takeaway": "家長應保持開放心態，當孩子表達心理諮商需求時，給予正向支持與傾聽。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-30",
+   "title": "成長津貼明年上路 不限新生兒、國高中生都能領 - 親子天下",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55M0N6QlBWUjczZFRmZ2RCQ2pUbTdobWtURVV2LW1JaTRJQlJOQUNFV2FXenhENE11QXMzRW9pM21zSzh2emkzellxMlZ1Z1BRV2pHdU9FWQ?oc=5",
+   "source": "親子天下",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "政府預計於明年推動成長津貼政策，補助對象涵蓋從新生兒到國高中階段的學生。",
+   "takeaway": "請家長密切關注後續政策細節與申請資格，以確保權益。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-30",
+   "title": "花蓮食農教育向下扎根 鼓鼓 呂思緯陪孩子認識有機營養午餐 | 熱門亮點 | 商情 - 經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tV2prREkzLXBWRURxRlFOU1lCQU1ENk1WSGZ5RDNlS2ZjSG50UWZLV1I5MXd5VGpGTm12Q1ZrNVdiV0lhcF9ZMVd6UGVxNTJvMy1ZSENXM001UQ?oc=5",
+   "source": "經濟日報",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "花蓮推動食農教育，透過藝人鼓鼓呂思緯的參與，帶領學童認識有機營養午餐。此活動旨在讓孩子深入了解在地食材與飲食文化。",
+   "takeaway": "家長可鼓勵孩子參與食農教育，培養對在地食材的認識與健康飲食觀念。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-30",
+   "title": "大自然中的探索教室 南市中信國際小學培育主動探究能力的未來人才 - 中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42bWR1Qm5HRS1OV0JtTXg0MzYwaEliaGZaeVVqM0lkRzY2NEtWTF80VE8zVUpMOUNUdE8tZjVNb0k1bGlkcXBfY2dteEdZTW5BbkhrRE9n?oc=5",
+   "source": "中央社 CNA",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "學習方法",
+   "summary": "台南市中信國際小學透過大自然環境，引導學生進行主動式的探究學習。學校致力於培養具備自主探索能力的未來人才。",
+   "takeaway": "家長可觀察孩子在自然環境中的學習動機，鼓勵其主動探索與提問。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-30",
+   "title": "台新青少年基金會「未來影響力實驗室」成果亮相 - 自立晚報-",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOakh6MjNzWTlDN1JMVWdoeDUweFJNRlltT1N0enBJNVFNVHFNMVNrVmxlWTNkZEVOZElxVXh1Tm5QYWNvbUxmUU9sUEgxbEFKM0tDT2FnQ1RKUG9oVGRwLVEwZkV0XzRZcEtRR3F3bmQzV3RRRDZxcnVCQWxwNlBCOG5mM2dLR095WTZVajhNODZTSTBtdk1RVWFrbElZQQ?oc=5",
+   "source": "自立晚報-",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "台新青少年基金會舉辦「未來影響力實驗室」活動，並對外展示青少年參與計畫後的學習成果。",
+   "takeaway": "家長可鼓勵青少年參與各類實驗性計畫，培養解決問題與實踐影響力的能力。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-30",
+   "title": "工會指公幼薪資計算出錯教育部：年底前將修正| 生活 - 中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzSVBNeFdmOTY2eEZMbHUwYkpxTFk4WWp0aWFEeUhJcWg3eFV3OGVTMnVhRWlGNVgzbGlMdDdVZFpjNy11bWpod3BIY2p6MWYwNG9FOW04YmhLX0dnUFZr?oc=5",
+   "source": "中央社 CNA",
+   "ages": [
+    "3-6"
+   ],
+   "topic": "政策",
+   "summary": "教育部針對公立幼兒園薪資計算錯誤的問題，承諾將於年底前完成修正。",
+   "takeaway": "家長與教職人員可持續關注後續薪資調整與補發的相關公告。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-30",
+   "title": "去年1.7萬名14歲以下兒童交通事故傷亡 遠通電收推「公益性PPP」 - 自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fSXhFdVpkYmhEYk1Qbk9kQWROTFJuU3VhQVRlN3RDbnlUYXYwVE56R2p4ZnpwNjlzbjV0dEZUdUVoNE15ZFVkNE95OVVjenpVeXJDNGZtak0?oc=5",
+   "source": "自由時報",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "去年有超過一萬七千名十四歲以下兒童在交通事故中傷亡，遠通電收為此推動公益性質的公私協力計畫以改善交通安全。",
+   "takeaway": "家長與老師應持續關注兒童交通安全議題，並加強孩子在道路上的自我保護意識。",
+   "mentions": 2,
+   "also_from": [
+    "自由財經"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "title": "藍依勤/在輸贏之外，看見每個孩子的模樣──讀李憶婷《美好運動會》-一起看圖文-好書指南 - OKAPI 閱讀生活誌",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iS1BmeFB6X0xJRjFabE5wUFY5ZFBEUDcyMWwwMmp3cFo3T3NKdTFlSDJCRVpyRzJsd0h4SHlFVDVkSk1raUE5LXp3YkV6TVNjdll3Sm12Q3E5b2xYaHlBZ1Bn?oc=5",
+   "source": "OKAPI 閱讀生活誌",
+   "ages": [
+    "3-6",
+    "6-12"
+   ],
+   "topic": "教養",
+   "summary": "本文透過導讀繪本《美好運動會》，探討在競爭激烈的環境中，如何引導孩子超越輸贏的框架。書中強調應關注每個孩子獨特的特質與表現，而非僅以成敗論英雄。",
+   "takeaway": "引導孩子在活動中看見自我價值，學習欣賞他人並建立健康的競爭心態。",
    "mentions": 1,
    "also_from": []
   }
@@ -24419,6 +24614,21 @@
   {
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVHZKcEdRbFJ6Qzh5WEtnVGtmaWJReVZhck90RFYtSklia3dObnE2bnZ6S1NnczNwZUUtVlNMNVNDQUdRa3ZNQkxFTVc3WXY1eC1OWkNLd3M0SnpWdjRTRGhNamE5aHE2a3kzUHVmaWhnaUFjdDFBUTlZT2Q4OThfNWVvT1F3eXY3RDdULQ?oc=5",
    "title": "沉默的選民、失準的數字：2026九合一選舉揭開的台灣民調危機",
+   "date": "2026-12-30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIVFZkTVRpbTRWSTV5d1JSaXE4aFZlZUR1RzduUHhneXB3YllEdzNaUHA3MWFkZ1ZfSXAwNXpPN0xrNzQzSjNYYTU4WEhQYTVENk44Mk5FRFNPRHlMM1HSAWNBVV95cUxQdFRfRHBfTmoycVM2QmlUMVZ0SEo3bGxTNnFpWDB5Y2RVcnRjZ29Kc3djSjRuczJ6LU81cmdBanA1M3dUOU92VkxOcnpJT0RXWlJVMjZ4Qzl2V0lwdEJYTzRDNDA?oc=5",
+   "title": "迎接2027，倒數二天，從一年四百萬到三億的業務旅程，51歲我決定成為自己最重要的客戶",
+   "date": "2026-12-30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtTWc4dy1rek9nc0NSY2ZxLXRhbzZvUnlwYVU2bGFfSUFocGRHZXlqTnZVVTl6aWpPdmZDMUJvdDA3cWVtd0JNeGNabDRrZVQ0dzJpUUlKQndnQUkzeXNpQ1pVNkFPV0RnNlE?oc=5",
+   "title": "台灣教牧心理研究院 - 2027年上半年重要活動訊息暨春季班招生公告",
+   "date": "2026-12-30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sSXlvRVFOQnNnVFB5Qk0zQmN0R2VOQmwteHFlSThxWUJ3VU5jblV6U05za254LXNLdHRiZkNEbEEycE0xMlVhRmw3dl85M2Z1SlY2WXJ2RWhOc1dTRzFQNXZaX1FPWk1SNUJYbmc1UzVpQQ?oc=5",
+   "title": "國衛院成立心腎肝代謝症候群跨域合作聯盟、推全生命歷程精準健康",
    "date": "2026-12-30"
   }
  ]
