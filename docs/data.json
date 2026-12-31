@@ -22502,8 +22502,10 @@
    "topic": "學習方法",
    "summary": "本文提供國三學生寒假期間的自然科會考複習策略，包含為期21天的讀書計畫與重點清單。協助考生在短時間內有效率地整理學科知識，提升會考準備成效。",
    "takeaway": "家長可協助孩子規劃寒假作息，並依據清單檢視學習進度。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "vocus"
+   ]
   },
   {
    "date": "2026-12-30",
@@ -22577,8 +22579,10 @@
    "topic": "其他",
    "summary": "台新青少年基金會舉辦「未來影響力實驗室」活動，並對外展示青少年參與計畫後的學習成果。",
    "takeaway": "家長可鼓勵青少年參與各類實驗性計畫，培養解決問題與實踐影響力的能力。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "PChome Online 新聞"
+   ]
   },
   {
    "date": "2026-12-30",
@@ -22591,8 +22595,10 @@
    "topic": "政策",
    "summary": "教育部針對公立幼兒園薪資計算錯誤的問題，承諾將於年底前完成修正。",
    "takeaway": "家長與教職人員可持續關注後續薪資調整與補發的相關公告。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "東森新聞"
+   ]
   },
   {
    "date": "2026-12-30",
@@ -22625,6 +22631,202 @@
    "topic": "教養",
    "summary": "本文透過導讀繪本《美好運動會》，探討在競爭激烈的環境中，如何引導孩子超越輸贏的框架。書中強調應關注每個孩子獨特的特質與表現，而非僅以成敗論英雄。",
    "takeaway": "引導孩子在活動中看見自我價值，學習欣賞他人並建立健康的競爭心態。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-31",
+   "title": "誰說女生打壘球就好？揪同學、找教練、說服校長：台南女中自組棒球隊，如何串起跨世代的棒球夢？",
+   "url": "https://www.twreporter.org/a/podcast-2026-12-31",
+   "source": "報導者",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "台南女中學生突破性別刻板印象，主動籌組棒球隊並爭取校方支持。這群學生在繁重的升學壓力下，透過自律規劃兼顧課業與訓練，展現了自主學習與解決問題的能力。此案例反映了普通高中生在體育發展上的熱情與潛力。",
+   "takeaway": "鼓勵孩子主動爭取資源並培養自律能力，在學業與興趣間尋求平衡。",
+   "mentions": 2,
+   "also_from": [
+    "報導者The Reporter"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "竹北幼兒補助申請最後一天！家長擠爆公所4年…最高領2萬4000元 - udn",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FcWpOMXdWTFF5N2JFblpGb0NiZ1hsNFVESUd1Q1hsWEI2RGdfdmFrcjZpNkkwdTllMVVsWjBycHNkYW12bmg0ZWhNYmlNakpq0gFWQVVfeXFMUHNSbnRaZmsySEZYRzZMTzh1MllNRHM4YW43VmxoNzdNYUpNMks3eG9FU1Q4UGhjYzhHZmdOWUs1dXdrNGZSQ3I1elRZenk5T1o0aXltVFE?oc=5",
+   "source": "udn",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "topic": "政策",
+   "summary": "竹北市針對幼兒提供育兒補助，最高可領取新台幣2萬4000元。提醒家長留意申請期限，以免錯失相關福利。",
+   "takeaway": "請家長務必留意地方政府的育兒補助申請期限，確保權益不受損。",
+   "mentions": 2,
+   "also_from": [
+    "UDN"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "環境教育怎麼做？一場參訪，讓校園長出新的可能 - 翻轉教育",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ST3BLQ0IyakxjbWFrWGlwT3g0UzNSS3NHV0NsZGZPRkdhTThSTDY3N1p0OHgxR2dUM3k5a0VrVUIwY0sxbHNqOEZPZHJHZWpLM3hGMVJrVVk1cTg?oc=5",
+   "source": "翻轉教育",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "透過實地參訪活動，能為校園環境教育帶來創新的實踐契機。",
+   "takeaway": "老師可規劃校外參訪，將環境教育融入校園生活。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-31",
+   "title": "期末考後補強！TutorABC Teens推「國高中英文寒假班」助下學期翻轉成績 - 台灣民眾電子報",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjczhCMFg2WExSYlJWUXdZZWRXeldpTU5ZMzM5bm9lWjBxTzluR003LWRoSndpR3VLX296WHBJOUFIMmh1cVdDQg?oc=5",
+   "source": "台灣民眾電子報",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "TutorABC Teens 針對國高中生推出寒假英文課程，協助學生在期末考後進行學習補強，為下學期的學業表現打好基礎。",
+   "takeaway": "家長可評估孩子的學習需求，利用寒假期間透過補強課程提升英文實力。",
+   "mentions": 3,
+   "also_from": [
+    "中央社 CNA",
+    "蕃新聞"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "兒少精神科治療與成人不同！臺大醫首設專屬心智病房 住院更貼近需求 - 健康醫療網",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GLV9WWmdoSHMtcmFPanhXSjJIQ2FoQnJCOVRzamxSU256c0xySG5lcnVnSnNGdHVHLXJWMWl4amczUE9fQngweUVZcFZKTktoeWZ6UkpB?oc=5",
+   "source": "健康醫療網",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "臺大醫院針對兒童與青少年族群，設立了專屬的心智科病房。此舉旨在提供更符合兒少身心發展需求的住院治療環境，與成人醫療服務做出區隔。",
+   "takeaway": "家長若遇孩子有精神醫療需求，可優先諮詢具備兒少專屬病房與專業團隊的醫療機構。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-31",
+   "title": "《社會》國中代理教師 2年暴增近4成 - 富聯網",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRl83SURxY0Z1UHkzb19WaEtob0cyQ2k0WmRXWUlwSXFUaFI2OXhoazhyWEQ4aUh1cUpac19ybm5oY3RXR3piRkpCSGJWaTNnTDFJNU45cHRVeDZVY3RIQV9oMVNqSTVuZUlNdnhBNHYxMHdkWWh6N21VWUtJb3RsRUx1YjEzZ3Rf?oc=5",
+   "source": "富聯網",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "近年來國中代理教師的人數呈現顯著成長，兩年內增幅接近四成。此現象反映出校園師資結構的變化，值得教育界關注。",
+   "takeaway": "家長應留意師資穩定度對教學品質的潛在影響，並持續關注教育政策調整。",
+   "mentions": 2,
+   "also_from": [
+    "中時新聞網"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "AI 時代，全球仍有近 7.4 億人是「文盲」：我們該如何縮減數位鴻溝？ - 換日線 Crossing",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3ejBvUmpmR19BbGdqVDk2c3VPd19lcVFoN05Ial9fRHlTeHhmQktQemo2aE9QOVJvdHBzVk9fc1JCVGVhYjJ5cHVacjhWbm1DOEE?oc=5",
+   "source": "換日線 Crossing",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "全球仍有大量人口面臨識字能力不足的問題，在人工智慧快速發展的時代，這加劇了數位落差的挑戰。我們需要思考如何透過教育資源的分配，縮減不同群體間的數位鴻溝。",
+   "takeaway": "家長與老師應關注數位素養教育，協助孩子在AI時代具備平等的學習機會。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-31",
+   "title": "點亮澎湖孩子未來 陳毓仁、吳政杰捐選舉補助款挹注教育 - 自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83THBEQjdXbTF5cm5BTVNVVVlYb3FjQ3RlOWZVMVNCaF91V0lYV1R5cXJqX0FPN0V4dGE0N3hrX0dfcUlYallqVHRTb1lkbEM0R1hlNnNhSVprNVpSdGFZeWFxVDA3bFJBakHSAW9BVV95cUxOQXN2LVRwTW16QTB6QWJMYW5YZndqU2duZkJzM09POVpVUnE2ZEgyOF9PdUI1bjdnYklYMmczTktGaEpEZnl5RDdmNzExMkxtMm9OakJkTGYtbFZpWEs5TUpRb2hWMjNjZTNiRUJyNU0?oc=5",
+   "source": "自由時報",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "澎湖縣議員陳毓仁與吳政杰將選舉補助款全數捐出，用於支持在地教育發展。此舉旨在透過資源挹注，為澎湖地區的學子創造更好的學習環境與未來機會。",
+   "takeaway": "關注地方教育資源投入，鼓勵社會各界共同支持在地學子的學習發展。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-31",
+   "title": "孩子的幼教老師明年還在嗎？調查：近 6 成教保人員去留未定 - 翻轉教育",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZNXVuNDV3dnBTY3JHc203SnAwbUQ5Q2ZzeGxFSnl2M1A5WUlyOTg2VHF0WGlFd1RtTWNZLXFDSHhLWWlpMXFRSTk4WllhSmRPY0JPYzZzdWQ0N2c?oc=5",
+   "source": "翻轉教育",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "topic": "政策",
+   "summary": "調查顯示，有近六成的教保人員對於明年是否繼續留任尚未決定。這反映出幼教現場的人力穩定性面臨挑戰，可能影響幼兒的學習環境。",
+   "takeaway": "家長應多關注幼兒園師資流動狀況，並與園方保持良好溝通以掌握教學穩定度。",
+   "mentions": 2,
+   "also_from": [
+    "親子天下"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "龍崎教養院「親子共融冬日暖心之旅」 前往埔里鯉魚潭快樂出遊 - 台灣好新聞",
+   "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxNLVpQREhhdlRySFQwMzFlWkk1b254NlFjSkZ3dGtKQ3FYX3JpSExmamRjd2c4QzJsZXMwY3dmNEJDMWFNYU1IWmNUcjBMQmZJNWdTdXFwc1pBYzJscThDVTdOYnB1QWVzaWtTZ1dJOWNZVk5ablZ4NnNNQ0s3QWE0LWo3eWZnUGNQRXdLNi03QlpDTkpaRHE4OVJjQm1aZ1QyVWhyQXd0WWU0bDlwMjBMSDlKWmc0UjNOTnpzeHhsODBRWkZjbVdfbmxMZjcxaExjd1h0SlZmX2pOT2hLdEJKZVJ6a1FfYzZtbTZJZXl6Y3FXSHhCZWp4bEc2WlQyZGZiMnBRd3RqX1NtWmNkeGFvZ3hDNGMtUk9KSVlaSThiRVVUQ1lJSW9vR1NJR2s4aEhRU2tXRURtbmpkNG8xMUU1VlhVT1NGcmIyU1pCYzdQTHJRUFB1RXlGaFUtZ1FRZEF0MkQ1c2wxaHhUZEwzR1ZocEwxRHphQkNLNEpCYVc4Q0xHTHpiaFNfQnJjOTl0b2UxLUFrMVhnTjZRZzhscDktNHFDYVZQRzl0RFQybXBlOTUxdHY3RGlyQ1BlQkZIeVRMLU9Yb21fQkZ5Zw?oc=5",
+   "source": "台灣好新聞",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "教養",
+   "summary": "龍崎教養院舉辦親子共融活動，帶領院生與家屬前往埔里鯉魚潭出遊。透過戶外行程促進親子互動與情感交流。",
+   "takeaway": "鼓勵家長透過戶外共融活動，增進與孩子的互動品質與情感連結。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-31",
+   "title": "基市府推動兒少事故傷害防制計畫 跨局處合作打造安全環境 - 基隆市政府",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CRk4zcnlVbjNNM3Uta2p3clFNZlZUaE1hQ2NSYjl1YTVYLUZmdUtoX0dpcnJYT3RNR3d5ZFI3cDJXUTVfQTA4Um1UZUdjYmZYZWZxRUZEWUgwcGJkeThKQS1R?oc=5",
+   "source": "基隆市政府",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "其他",
+   "summary": "基隆市政府啟動兒少事故傷害防制計畫，透過跨局處資源整合，致力於為兒童與青少年建構更安全的成長環境。",
+   "takeaway": "家長可留意政府發布的相關安全指引，共同落實居家與生活環境的防護措施。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2026-12-31",
+   "title": "高雄市小四男學生墜樓送醫 教育局發聲：生命徵象穩定 - udn",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyVEFZYmluZURHcm9fYUVRRmJCajFEaVp6T2Y1b2k3eUdCQjEzZVlLQVdhTU9QY2hHdmpRNmItTU1GQmw0OEs2dGhkZ2pLQkhF0gFWQVVfeXFMUEZIWjIxUzQwdXp0NWNnZUxyVDBCeUF0bmFRSjNzekFWVS1DaHlpVUxyV216eVZUajN1UjJJOTJocUgwTGJjazN6NzFSTWg0M01kTVNBZmc?oc=5",
+   "source": "udn",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "心理健康",
+   "summary": "高雄市一名國小四年級男學生發生墜樓意外，目前已送醫治療且生命徵象穩定。教育局已針對此事件進行回應與關注。",
+   "takeaway": "家長與老師應多留意孩子的校園適應狀況，並給予適時的心理支持與關懷。",
    "mentions": 1,
    "also_from": []
   }
@@ -24194,6 +24396,21 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sSXlvRVFOQnNnVFB5Qk0zQmN0R2VOQmwteHFlSThxWUJ3VU5jblV6U05za254LXNLdHRiZkNEbEEycE0xMlVhRmw3dl85M2Z1SlY2WXJ2RWhOc1dTRzFQNXZaX1FPWk1SNUJYbmc1UzVpQQ?oc=5",
    "title": "國衛院成立心腎肝代謝症候群跨域合作聯盟、推全生命歷程精準健康",
    "date": "2026-12-30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2YnRzRFJ1SDFCaVFkUFkzVlBMRmx3cF9kTmxGWFVRcTRraHZidDRuVTJpaFdfcjZxUy1NX2xzRlo4MmpVM2EzUU45cFNHWnZwdDQtaUZBYmMzUlU0MWfSAWNBVV95cUxQX0NWd09XR3JBZ1l4YWFXbTJkaEpjUkt0T0ZmenlKNkItY3dfYVpWLTAyYkNKb0FmWEMyeVI2M3E3MmRDcndpejZPRmtPZ3ZfNmhkSFdhY01wVFZQQ3dkc3lxNDA?oc=5",
+   "title": "一本沒寫完的教育哲思科幻小說：後續我書寫所有議題與哲思的基礎開端",
+   "date": "2026-12-31"
+  },
+  {
+   "url": "https://www.twreporter.org/a/opinion-ntuh-pgy-resident-physician-tragedy",
+   "title": "【投書】當年輕醫師需要被接住，誰有時間伸出手？",
+   "date": "2026-12-31"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzdVZwSjNxYm1SMnI4bU9mQkxmYXptb3JNWjVtZXFPRjRJaFlvYUpsb19rS3M3NG9XRXhtVHppRFZtNWhDRUd4ZTEtQk9DUThhNV9FWnBzcjhCN2FfUFHSAWNBVV95cUxOQ0JDRnZ1QnZFWEs5UUZWWF9UbjFfWjZRcno1cGVteUlsejBkVDRXYUM3OVczMm9KSUJDZUNVQXQwR1lsVHdURzhLU0tncDAyWTI0ajZ0dGxTaHh5eGp5anhWdEk?oc=5",
+   "title": "【會考閱讀素養】鯤島群英盡風雲 第0076回：牛犁翻浪萬頃綠，石礅流蜜百萬金(歐沃特瓦特篇)",
+   "date": "2026-12-31"
   }
  ]
 }
