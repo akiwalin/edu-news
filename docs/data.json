@@ -1,451 +1,6 @@
 {
  "articles": [
   {
-   "date": "2026-11-01",
-   "title": "新竹縣育兒專題解析幼兒發展 夫妻分工與居家安全成焦點 - 新住民全球新聞網",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTVQ1TkgtV19YVllic2JxWVVtbFFjc2RGRVJYeEt6RU5mUVdCOUxiNnI2Q1hvRXlUS2xxOHFKVFVDUWRvcmtWb2czaUt6ekwwY2JiUjJxR2haT2ZPTG1FUlV4QzZReDh0bHJ4a1hsMnZ0QXVTemFTQlJSQmdhT0NnWWc1eFNIeV9PdWVHN2VUMG5UYzRhakVtMjZLNA?oc=5",
-   "source": "新住民全球新聞網",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "topic": "教養",
-   "summary": "新竹縣針對幼兒發展議題進行專題解析，強調夫妻間的育兒分工與居家環境安全的重要性。",
-   "takeaway": "家長應重視育兒分工與居家安全，為幼兒打造健康的成長環境。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "優化校園通行環境 國教署持續完善安全學習空間 - 教育部全球資訊網",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JQ0VkWkF4NGV0YXF5Nm54cS1EX3g1LV94Q3lXUHA5T003WkVKQXJOSkc2eWFCeGJ4b0FqdF85b2dHZVNBazRvcEJ0YVgzdFNYY3NFMDA1eTJtT3pxZ3hkdEdZaDdBcjVPX3lQSEpubGUxVGRjb2VwUldtZHNub00?oc=5",
-   "source": "教育部全球資訊網",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12-16"
-   ],
-   "topic": "政策",
-   "summary": "國教署致力於改善校園周邊的通行環境，以確保學生擁有更安全的學習空間。",
-   "takeaway": "家長與老師可持續關注校園周邊交通改善措施，共同維護學生通學安全。",
-   "mentions": 3,
-   "also_from": [
-    "蕃新聞",
-    "CNMA新聞聯合網"
-   ]
-  },
-  {
-   "date": "2026-11-01",
-   "title": "雲林高中免試入學比序項目將新增作文 今作文大賽報名人數創高 - UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PZW5wUjhFbHVYYXZYQnMwSzFFTVQ2b1F3dmVSMlU2SXVpVFRiQ1duajhCV0t0VUNFYzl0Rk9uLUdJLUJWNGoxcFVDRkVZUWRX0gFWQVVfeXFMT1VzRWpZdVhTWGFaRXh1U2g3UTA0d0Vjc0NZOTFyVDNpM3RkSnFzalRWVXQtdkg4bjJyb0txZ3JNcG1XRUV4enpXN1NiZjZvZzlWeFg2S3c?oc=5",
-   "source": "UDN",
-   "ages": [
-    "12-16"
-   ],
-   "topic": "政策",
-   "summary": "雲林縣高中免試入學的比序項目將納入作文成績，此政策調整帶動了當地作文比賽的報名熱潮。",
-   "takeaway": "家長與老師應留意升學制度變動，協助孩子提早準備寫作能力。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "知名私立男校出新規 8年級以下學生禁用智能手機 - 大紀元",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UME9WTl9KS1RiX1dqM0cyZzQ3V3hkSTV1ek0tbVltVnc3eWY3a0laYzZMOXRweGpOanM1SFNtQm5YSWRuWEVVdTZTS2MwRTV3YkNQdUtQNDc4ZkF3ZnlBdNIBZkFVX3lxTE1Fc1kzcjR6NW9xblZqYmZvMXRZTmI5Y19fVmlOcEo3Sk9nTGhLNnJnZ1REZkc2UUtfNHQzZGl3aHFXaDJDb0lhY2pwVkprdlBDNGtQRlRjTUFtMU5ScjZwYk5hbmdIUQ?oc=5",
-   "source": "大紀元",
-   "ages": [
-    "6-12",
-    "12-16"
-   ],
-   "topic": "教養",
-   "summary": "某知名私立男校宣布實施新規定，禁止八年級以下的學生在校使用智慧型手機。",
-   "takeaway": "家長可參考此規範，評估並討論家中孩子使用手機的必要性與管理方式。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "教師也有下班離線權！教育部列親師衝突風險行為，狂傳訊息、逼改成績都入列 - 翻轉教育",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wZHA4dHBBeGdoYnd1X1hDeHp0cGRSRzAtRGhLU0JmX0Q1cFJfd282a2Q5RkhOZVVhRDFRbzdlZVF3M0NCdzhHLXJTVXdOOW12bWVpM0pVcmdNWHc?oc=5",
-   "source": "翻轉教育",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12-16"
-   ],
-   "topic": "政策",
-   "summary": "教育部針對親師溝通訂定規範，明確列出如過度傳送訊息或強迫更改成績等干擾教學的風險行為。此舉旨在保障教師的離線權，並建立更健康的親師互動界線。",
-   "takeaway": "家長應尊重教師的休息時間，透過正式管道進行理性溝通，避免過度干擾教學。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "從追著女兒上山，到放手讓她選大學：6年實驗教育陪伴會養出怎樣的孩子？｜吳淑鈴／教育新亮點 - 獨立評論@天下",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVblFTZl8xY2lxZ3QzWHhhM0dsTUtPY1dMV0ZDZmI0QV9Pa0ZnWkx6eHctLWFiMDREZ2V3NmFnNVE5dmdYc3U1Rm9aUkh1eGlrV3B0SlRxd2lNZGlRdmM3bEpOOTRRUUE?oc=5",
-   "source": "獨立評論@天下",
-   "ages": [
-    "6-12",
-    "12-16"
-   ],
-   "topic": "教養",
-   "summary": "本文探討家長在實驗教育體制下，如何從緊密陪伴轉變為尊重孩子自主選擇的過程。透過六年的實踐，分享家長在教育參與中的心境轉折與孩子成長的樣貌。",
-   "takeaway": "家長應學習在適當時機放手，培養孩子獨立思考與自主決策的能力。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "林運鴻／共同的白色記憶裡，其實存在兩重暴力──導讀《歷史的快門：回望白色恐怖下的靈魂殘影》 - 報導者The Reporter",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oWndaajQzWG5ZWFFBOWRZelNZLUxzX2V3SmJ1djY1eTFiUmtqclktMkFUcFE5ZXRuTTNLc0lsRXBSSFVLS01YZU5RZWd0NnlqcFQ3VVBZR1AweEFFNjJSU1FSTDZZRERPR0MxWTBlVQ?oc=5",
-   "source": "報導者The Reporter",
-   "ages": [
-    "12-16"
-   ],
-   "topic": "其他",
-   "summary": "本文透過導讀《歷史的快門》一書，探討白色恐怖時期對個人與社會造成的深層創傷與暴力記憶。文章引導讀者反思歷史事件對當代社會的影響。",
-   "takeaway": "家長與老師可引導青少年透過歷史書籍，培養對轉型正義與人權議題的思辨能力。",
-   "mentions": 2,
-   "also_from": [
-    "報導者"
-   ]
-  },
-  {
-   "date": "2026-11-01",
-   "title": "教育跨界觀光 深度學旅讓地方成為孩子的教室 - UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DLWl1WW1zd2JnVHFocWU5M3VaLVFwaHRpWWI0aWlMc25RYUUtc0tTT1BzTi15dnlLQ215U2RpWkxLT0ZBQzM4Y2FfWWFKSExN0gFWQVVfeXFMTmdCclhlYmFMWm5HaERyNDdFcVd0akV3YWhYdW1ITFdOcjFRZTRNUjZmMUZ4NHk5VUtscEhWcktOX2FIXzV4cmM4bGxqQjR6TXhVWFFNSmc?oc=5",
-   "source": "UDN",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12-16"
-   ],
-   "topic": "學習方法",
-   "summary": "教育與觀光產業結合，將在地特色轉化為豐富的學習場域。透過深度學旅，讓孩子能走出教室，在真實環境中探索與體驗。",
-   "takeaway": "家長可規劃結合在地文化的深度旅遊，讓孩子在實地體驗中學習。",
-   "mentions": 2,
-   "also_from": [
-    "udn"
-   ]
-  },
-  {
-   "date": "2026-11-01",
-   "title": "第18屆文馨獎揭曉 從偏鄉藝術教育到公益書庫5單位實踐文化平權 - 自由藝文網",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5acHJULWVuZV9PNFZhVlBlaDY1TkhUZGpqOTFuZm43dFJOcnNzYlNqcHBmSHN0YnFKUC1lOXh0X3BlRWlEUGNKRkYyQ2p6N2tZS1RMYWIxUHAtRDFqeVV6atIBZkFVX3lxTE9BMlpheDktSU5XN01lNFJSWXZCejN2MHBiT0tvRXBqSzZHM3FmN3haQnJTcFV0OG1RVFg4a1FTeUZPRWdKWWxnRnhaeTJaT1lQMEJBWUNWTEF2Z2JnU0d3S2RaTDVyZw?oc=5",
-   "source": "自由藝文網",
-   "ages": [
-    "6-12",
-    "12-16"
-   ],
-   "topic": "其他",
-   "summary": "第18屆文馨獎表揚了致力於推動文化平權的單位，其中包含投入偏鄉藝術教育與公益書庫的實踐者。這些獲獎單位透過多元方式，縮短了資源差距並豐富了學童的文化生活。",
-   "takeaway": "家長可多留意在地藝文資源，鼓勵孩子參與各類文化活動以拓展視野。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "放學後，孩子去哪裡｜少子化下五年增 370 家，安親班為何愈開愈多？ - 嬰兒與母親",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IUFJkNHdnOWdKajAtZ1BPWGdJVGRhdnpDS0VPN2ZGR2lXWUhZTklGWUhTMW9fcUJ6QWhfRGhfUy1qQXlDLUdyUnBIcUZmaEtJZ3ZkQUtRU1ZkVzNy?oc=5",
-   "source": "嬰兒與母親",
-   "ages": [
-    "6-12"
-   ],
-   "topic": "政策",
-   "summary": "在少子化趨勢下，台灣的安親班數量卻在五年內顯著增加。此現象反映出家長對於課後照顧服務的持續需求與依賴。",
-   "takeaway": "家長在選擇安親班時，應多方評估機構的合法性與服務品質。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "基隆推學齡前兒童發展篩檢講座 21組親子參與掌握成長關鍵 - ETtoday新聞雲",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82cTkxYV9Xb1RFNmlLeG9CdzRzc0pWUUsyemxORU42OG5RU1hSZDNLOFMxX3UzRHBHZkl3dmJPYXl5U2ZBZUQzWWpiREhWYks5OUlER1AtUmNnUDh4VmfSAUtBVV95cUxNcWhZWUIyN01udDFFZjdJQk9XeTYzZ2dvbEo3OUwzRUlDQVhrWVBKcHMyLWxrTlptMUp3bUhXajl0SnJjY2pHdFg2aVE?oc=5",
-   "source": "ETtoday新聞雲",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "topic": "心理健康",
-   "summary": "基隆市舉辦學齡前兒童發展篩檢講座，協助家長掌握孩子成長關鍵。透過專業指導，讓親子共同參與篩檢活動。",
-   "takeaway": "家長應主動參與篩檢講座，及早掌握孩子的發展狀況。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "自由開講》鬆綁少年看身心科 莫讓自主變放生 - 自由評論網",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4M0hCREVlQXY5d2x6NnFFUURQWjMwWDJFaHVoa3Z1ZDVwSS1ubG5lYnUzSUpLdjJkb0dVTzkzRmlDVzdjVURuTW43al9LU1JBSkJ6R3NBYWpXWXJwNjJELWFVNTdPMWPSAWdBVV95cUxQeDNIQkRFZUF2OXdsejZxRVFEUFozMFgyRWh1aGt2dWQ1cEktbmxuZWJ1M0lKS3YyZG9HVU85M0ZpQ1c3Y1VEbk1uN2pfS1NSQUpCekdzQWFqV1lycDYyRC1hVTU3TzFj?oc=5",
-   "source": "自由評論網",
-   "ages": [
-    "12-16"
-   ],
-   "topic": "心理健康",
-   "summary": "本文探討關於放寬青少年就診身心科的相關政策議題。強調在推動自主權的同時，應避免造成對青少年的忽視或放任。",
-   "takeaway": "家長應在尊重青少年自主權的同時，持續給予適當的關懷與支持。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "國教署近三年挹注六億六千萬 打造晴雨安心校園 - Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNd2o1ZDZmVEVJSjlLbWNlNi1WaWlwcURKM21KQWlTSzMzSHdaWXp2YXA5QW1hWWdYNU9mVlV2QTYwQ3U1bFBZdWx2SkdXbzFKX2dUQnlqUTJlRGZPLUNsdW9IVUJ3MjFoSTJiMHFucnB0S21MR3VyU181WnQ2RTYtZDgxZGVRRmtCdG1ZREp1UERoUUQtWDNGY3FiNFBrSFVuOEUxa0oxcVY1RGlaZ1AtZWxOUXpFUHNRODdsdC1ITFlJQWs2VV80OU55c2dKZVVZRmk5cGRFWmh5TGtDeUpMUHhfb2dfakIzXzlsTm9seWRkQVVCLVFJQTd6eHZPelc1QXozZHVSSk1CM2pIUFBJQk5zTUNvRndGR2c3YnFjaEhDTjRtUEFXbE9HTzBEbmVhX2drbWRKdFVuRTNkUXBweEZRRUNfRlF4RjUyZU9ZdU0?oc=5",
-   "source": "Yahoo新聞",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12-16"
-   ],
-   "topic": "政策",
-   "summary": "國教署在過去三年內投入六億六千萬經費，致力於改善校園環境以提供學生更安全的學習空間。",
-   "takeaway": "家長可留意學校校園設施的改善進度，確保孩子在校學習環境的安全。",
-   "mentions": 2,
-   "also_from": [
-    "國立教育廣播電台"
-   ]
-  },
-  {
-   "date": "2026-11-01",
-   "title": "把「兒童發展評估」變好玩！ 心路基金會寶寶運動會結合趣味競賽陪伴家長安心育兒 - 報新聞 Mega News",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLcWJSVDVzU0tBQUZwRzdJSU9ZeVM1NC15Sm1DV0c3OEJJNUFmYTFRblR3dU5QNUZ0VFFWcExqQThvYXVhWGJvQURnQXlmeGFHTU9oeUwyV2NtTlJpM1dNRXBSZWFIbFE?oc=5",
-   "source": "報新聞 Mega News",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "topic": "教養",
-   "summary": "心路基金會透過舉辦趣味寶寶運動會，將兒童發展評估融入遊戲競賽中。此舉旨在協助家長以輕鬆的方式觀察孩子發展，並提供育兒支持。",
-   "takeaway": "家長可透過參與趣味活動，在互動中觀察孩子的發展狀況並減輕育兒焦慮。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "臺東四親子館十一月推出三十五場免費活動 - 更生新聞網",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5obmZqNmZHaHpGcHpGTy14TmY1UnhGdzk3TjdtYnd1RHoyNkdjaHZTTTNWZUFNRkxpSUctVzhYT1VCcDJ6cmFxcXRn?oc=5",
-   "source": "更生新聞網",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "topic": "其他",
-   "summary": "臺東縣境內的四間親子館，將於十一月份舉辦共三十五場免費的親子活動。",
-   "takeaway": "家長可留意臺東親子館的活動資訊，帶領幼兒參與免費課程。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "學習歷程變升學負擔？ 學生團體籲簡化制度 - 大紀元",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2a29DXzludkJ6aXpFeUpEZ043ZkVXVXlnTklZc3AwdVJnNEU4QjRjbE5xZWRwRnlEZDc4RFJtVTRGMEhUZWlBMzVVejVkWTRjRE5Mc2gxd29lYkZLSDVhQ3dn0gFnQVVfeXFMTUk5TEktYkNzM2hFNmhlalBxQW80YmEwY2k4MzAyLVNyNEh5TVRKM1pEQ3JZVXllaWs0STIxQWRmd3pBVjg1SWxSbTMzTmFVS2tfNGN3NkZFNmYxVHZ1SE1uWHoxV3JQQQ?oc=5",
-   "source": "大紀元",
-   "ages": [
-    "12-16"
-   ],
-   "topic": "政策",
-   "summary": "學生團體針對現行學習歷程檔案制度提出質疑，認為其已成為升學過程中的沉重負擔。相關團體呼籲主管機關應簡化現行制度，以減輕學生的壓力。",
-   "takeaway": "家長與老師應持續關注升學制度變革，並協助學生適度調適學習歷程的準備壓力。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "有聲故事書APP｜ 雙11故事狂歡節・故事陪伴不打烊！ - 親子天下",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1idUJyRU5GZGdpYk5YQ09VVV8yaXhzck1PS1NvRGNLN0FjanlySWI5alpWR05wVUg4NFVkSkRCa3JzWjlVTzg2dDIwMTdGdl9lenhUal9yZkU4QWQ1TDF6NlhaekZGQVU?oc=5",
-   "source": "親子天下",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12"
-   ],
-   "topic": "其他",
-   "summary": "此資訊為親子天下有聲故事書APP的雙11促銷活動宣傳。",
-   "takeaway": "家長可把握促銷期間，為孩子選購適合的有聲故事資源。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "2026台灣同志大遊行：西門町同志酒吧搜索爭議下，蔣萬安現身再致歉、沈伯洋提性別審計制度",
-   "url": "https://www.twreporter.org/a/photo-2026-taiwan-lgbtq-pride-parade",
-   "source": "報導者",
-   "ages": [
-    "12-16"
-   ],
-   "topic": "心理健康",
-   "summary": "本文報導2026年台灣同志遊行，探討性別多元與社會包容議題。活動中針對同志酒吧搜索事件引發的執法與人權討論，候選人提出性別審計制度與執法指引等政策方向。遊行強調尊重不同世代與背景的觀點，鼓勵社會從看見邁向傾聽。",
-   "takeaway": "家長與老師可藉此機會，引導青少年討論多元尊重、人權保障及理性溝通的重要性。",
-   "mentions": 2,
-   "also_from": [
-    "報導者The Reporter"
-   ]
-  },
-  {
-   "date": "2026-11-01",
-   "title": "自由開講》台北市長，請聽我們說：本土語教育不能只靠熱情 - 自由評論網",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GbnZNYjhPS2NPSE1DNU14VkRWZEFCMGFqRlNuVC1LZXk3UnNlbFJfMGhZTnpobHFhVURYdFhhaUZhdDN6a1RyazU1ZmVhREJNczlNRm1xVkc4dTBQdmVMa2llSFVvTmfSAWdBVV95cUxORm52TWI4T0tjT0hNQzVNeFZEVmRBQjBhakZTblQtS2V5N1JzZWxSXzBoWU56aGxxYVVEWHRYYWlGYXQzemtUcms1NWZlYURCTXM5TUZtcVZHOHUwUHZlTGtpZUhVb05n?oc=5",
-   "source": "自由評論網",
-   "ages": [
-    "6-12",
-    "12-16"
-   ],
-   "topic": "政策",
-   "summary": "本文呼籲台北市政府應重視本土語言教育的推動，不能僅依賴教師的熱情。政府需提供更完善的資源與政策支持，以落實本土語教學。",
-   "takeaway": "家長與老師應持續關注本土語教育政策，並適時向政府反映教學現場的資源需求。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "期中考前怎麼複習？4 階段數位工具包：從複習遊戲到監考白板 - 翻轉教育",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rU0hoWGhydVdYc3hhTTJyNWNlUzBxWnZKRlZSOWdjRmszaTJ1ZmpOTllBYUNCMUFReFlvSlNBYkZDcEpWODF4Sjd2WUpnWGh3MDJLY0RuZkRwbWc?oc=5",
-   "source": "翻轉教育",
-   "ages": [
-    "6-12",
-    "12-16"
-   ],
-   "topic": "學習方法",
-   "summary": "本文提供一套四階段的數位工具包，協助學生在期中考前進行有效率的複習。內容涵蓋從互動式複習遊戲到課堂監考管理等多元應用。",
-   "takeaway": "家長與老師可運用數位工具輔助教學，提升學生的複習效率與參與感。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "賴清德：台灣維新實現教育平權 - 自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82OTlrOGVrbFlhRzdwOGt3b2t2bm9OYkI5cGY2N1U0S05ZQTg4aHMtdzhFM2JuSXJ1UlJZOUx5SmZuejJza1dhUHBXTGJGejVFdWJ0SlZQaFV6dW_SAWBBVV95cUxPWmVrSjcyV2lhbDZHczJITU9VcG5DX0lvd1Y2YmVCbkVEaWpoMjlyTDI2M2o5ZG9EYm9ULXVjVDEtZzAzRGNIWHZ5WUxfRzEwMTRWeUtMTXFGT2liNWstY3c?oc=5",
-   "source": "自由時報",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12-16"
-   ],
-   "topic": "政策",
-   "summary": "賴清德總統強調將透過台灣維新政策，致力於落實教育平權的目標。",
-   "takeaway": "家長與老師可持續關注後續相關教育資源分配與政策推動情形。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "從繪本創作看見孩子的世界 唐唐赴光復分享《短耳兔》閱讀引導與陪伴之道 - 更生新聞網",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aS0QxbW4zcmhhRlFsWUIwTmU2OENoRDZ5V3RwRDZnUGlyV21wMDN5dFdCZF9YbWROYWxKSi0wMXV2Ni1hSUlpRTN3?oc=5",
-   "source": "更生新聞網",
-   "ages": [
-    "3-6",
-    "6-12"
-   ],
-   "topic": "教養",
-   "summary": "繪本作家唐唐透過分享《短耳兔》的創作歷程，探討如何運用繪本引導孩子閱讀。同時也強調家長在陪伴過程中，應如何透過故事理解孩子的內心世界。",
-   "takeaway": "家長可透過共讀繪本，學習傾聽並理解孩子在成長過程中的想法與感受。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "萬聖節「奇異博士」現身 吳旭智提全齡教育支持網 - 中華新聞雲／中華日報",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6RHlJaDBhSlk0aUNFYlFrV2VUbWhlUU5XNjhqdmNweDFTejJXbmVMMFdsUXRxOGI3VUYzS3ZJVWZibnhsQTBGYndRWlZGV1VwVFE?oc=5",
-   "source": "中華新聞雲／中華日報",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12-16"
-   ],
-   "topic": "政策",
-   "summary": "議員吳旭智於萬聖節活動中，提出建立全齡教育支持網的構想。",
-   "takeaway": "家長可持續關注地方政府針對各年齡層教育資源的整合與政策規劃。",
-   "mentions": 2,
-   "also_from": [
-    "LINE TODAY"
-   ]
-  },
-  {
-   "date": "2026-11-01",
-   "title": "改善充實國中小學校設施 教育部近3年投入6.6億經費 - 自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00T3BVQUVtczY1aXkxQ3VDRnF0eHpwdWRVWVFHVVhRN0NFVHRPQi1vQXJONHBNZERMUjF6eUUwdm02eC00QXVCeUpHMmQ4ZlJKeFBib3RaQWxDWXZuSDRrTURrN0TSAWpBVV95cUxOZzBVazM1T1BCd185eUlQMUt2d1lwRDJVRlN2bGVsRTBRaGtMMUw0RjFVa3ROYy1rdXcxdGZDYWlpUDVUaEV6YWc5alk0bVM4UndpVzF1dGhxWHBOdHdXejNIcnJSSjUxRVVn?oc=5",
-   "source": "自由時報",
-   "ages": [
-    "6-12",
-    "12-16"
-   ],
-   "topic": "政策",
-   "summary": "教育部於近三年內編列了6.6億元預算，旨在優化國中小學的校園硬體設施與教學環境。",
-   "takeaway": "家長與老師可留意學校近期是否有相關設施更新，以提升孩子的學習環境品質。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "戰鬥陀螺轉出反毒新力量！東縣衛生局以賽事交流打造健康青春 - 天晴報媒體",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9qUTlRYmJhWEczY1FVWEE5dDEtQlVlSGNsVGx5SFZ2YWpNVUZlSE1vOWRqRU1qaVJVY0lUNS0xX09uWkRS?oc=5",
-   "source": "天晴報媒體",
-   "ages": [
-    "6-12",
-    "12-16"
-   ],
-   "topic": "其他",
-   "summary": "台東縣衛生局透過舉辦戰鬥陀螺賽事，藉由趣味競賽活動向青少年宣導反毒觀念。此舉旨在透過正向的休閒交流，引導孩子建立健康的青春生活。",
-   "takeaway": "鼓勵孩子參與正當休閒活動，是預防藥物濫用的有效途徑。",
-   "mentions": 2,
-   "also_from": [
-    "崛起新傳媒"
-   ]
-  },
-  {
-   "date": "2026-11-01",
-   "title": "從「聽話」到「會思考」！LFT攜手4國專家推動台灣思辨教育新日常 - UDN",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZTmtyYVdEcndpMFdYODBjbXJVeUVObmJvNDEySzJRZDBGZkt5MWdtR0MzLUR0M0p3LUZySXNpaDMwSHI2bzhzSExlNHZpYmYteDBMdC1n0gFWQVVfeXFMTllOa3JhV0Ryd2kwV1g4MGNtclV5RU5uYm80MTJLMlFkMEZmS3kxZ21HQzMtRHQzSnctRnJJc2loMzBIcjZvOHNITGU0dmliZi14MEx0LWc?oc=5",
-   "source": "UDN",
-   "ages": [
-    "6-12",
-    "12-16"
-   ],
-   "topic": "學習方法",
-   "summary": "LFT 組織與多國專家合作，致力於將思辨教育融入台灣的日常教學中。此計畫旨在引導孩子從單純的聽從指令，轉變為具備獨立思考能力的學習者。",
-   "takeaway": "家長與老師應鼓勵孩子多提問，培養其獨立思考與邏輯判斷的能力。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "一人認養115名孩子！他20年扶助306童 每月捐款破11萬 - 自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPci1ybkw1OS1KMTNhQjZDZnAxUGdVV2szcUUxcVpqUC16OE1VazhCTUpjeTNLQUZtNFdNdnlGSHNVZ2JuTlhWajV0bFVWd29oRTJhR0lTOGtvUjlMaW1qMy1MeFPSAWpBVV95cUxOMTNHQnctcWkxaHh3Z3pjY3FSQVFkNy1DU1BJaXQwVlVyaW45eThmMW1NcGkxT0YtX19FS0phVXN0dTdhUDlmZDBpcTRoOElMUGhETUV2UVU4S1BCQmFsTy11S09YazhzaTRR?oc=5",
-   "source": "自由時報",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12-16"
-   ],
-   "topic": "其他",
-   "summary": "一位善心人士長期投入公益，二十年來持續資助超過三百名弱勢兒童。",
-   "takeaway": "可藉此新聞引導孩子認識社會公益，培養同理心與回饋社會的觀念。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
-   "date": "2026-11-01",
-   "title": "2026台北市長候選人電視辯論：蔣萬安、沈伯洋互批雙重標準、迴避問題，學者評蔣表現穩健、沈打正面選戰",
-   "url": "https://www.twreporter.org/a/2026-local-elections-taipei-mayoral-televised-debate",
-   "source": "報導者",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12-16"
-   ],
-   "topic": "政策",
-   "summary": "台北市長候選人電視辯論會中，雙方針對兒虐防治、營養午餐改善及托育政策等議題進行攻防。候選人分別提出增加托育補助、改善校園午餐品質及強化兒虐處理機制等政見。家長可透過此辯論了解各陣營對兒童福利與教育環境的具體規劃。",
-   "takeaway": "家長可關注候選人提出的兒虐防治與營養午餐政策，評估其對孩子生活品質的影響。",
-   "mentions": 1,
-   "also_from": []
-  },
-  {
    "date": "2026-11-02",
    "title": "屏東客青基地暨托嬰中心2028年完工 古秀妃：語言傳承從幼教做起 - 客新聞",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9razBMcThLUzI0elJWQlhueG16amZ6ek11SWE5MFlTdWhuekZobUVMZEhGeWxPMVNWZ0pVVFJXTzJRbG9IUW5LbVplNmVxdFli?oc=5",
@@ -22796,8 +22351,10 @@
    "topic": "教養",
    "summary": "龍崎教養院舉辦親子共融活動，帶領院生與家屬前往埔里鯉魚潭出遊。透過戶外行程促進親子互動與情感交流。",
    "takeaway": "鼓勵家長透過戶外共融活動，增進與孩子的互動品質與情感連結。",
-   "mentions": 1,
-   "also_from": []
+   "mentions": 2,
+   "also_from": [
+    "Yahoo新聞"
+   ]
   },
   {
    "date": "2026-12-31",
@@ -22827,21 +22384,184 @@
    "topic": "心理健康",
    "summary": "高雄市一名國小四年級男學生發生墜樓意外，目前已送醫治療且生命徵象穩定。教育局已針對此事件進行回應與關注。",
    "takeaway": "家長與老師應多留意孩子的校園適應狀況，並給予適時的心理支持與關懷。",
+   "mentions": 2,
+   "also_from": [
+    "UDN"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "title": "孩子英文寫作不知道怎麼開始？2027 新年英文寫作大禮包（國小、國中、高中免費學習單） - vocus.cc",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DMldMYjVqdkhFeEoteXd2emJxR1d1NmxvODU2LXhSRHI5YnZKRFhQRU16d0R3QlV5OUFIWnJKRzFFRHlZX28tc0NGQ1EwZGFKUXg1S2M3cm83OEVWSkHSAWNBVV95cUxNMDVreXlERklsdE90UG9Gcm05N3owWVlMS0ZXUzV4b0k3YmhRVFBvSzlwUW9tSnFxNVk5LTRHcmlPRG9lOTlDT2x0RDA2Mi01dmFkZEhteUhHZE5qQ0tfdnEzTWc?oc=5",
+   "source": "vocus.cc",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "這份資源提供國小至高中階段的英文寫作學習單，協助學生克服不知如何下筆的寫作困難。",
+   "takeaway": "家長與老師可下載此學習單，引導孩子練習英文寫作的起步技巧。",
    "mentions": 1,
    "also_from": []
+  },
+  {
+   "date": "2027-01-01",
+   "title": "國教署改善偏鄉宿舍環境 提升教師住宿品質 - 教育廣播電台",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzb0NlR2VPVHBtMjJpaWUtdVFMbV9HMEhqU3M0c2FJb0liWUNoYk1Tc0RNcmZWTS11bXdOT3NYUlFaLWVwZHd2Y3RiVzBocEE4ZUdSbkpwWVQ3MENzcWZaRjBQOThNY1dPUlpKNGx3?oc=5",
+   "source": "教育廣播電台",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "國教署致力於改善偏鄉地區教師的住宿環境，藉此提升教學人員的居住品質。",
+   "takeaway": "關注偏鄉教育資源分配，了解政策如何間接影響孩子的學習穩定度。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2027-01-01",
+   "title": "【讀新聞學寫作】看美食評選:寫家鄉風味故事 - vocus.cc",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zZTE1V0RielRZQmVNMnY4dXhIWVJhZDh6Qmt3T290VzRkWTVLRG9EeVZaVmVvMm45dDlIc1QwNmFOeEJCZWpkN0JTRUV1NVMtWFhXbFQxUi1oSlMycHfSAWNBVV95cUxQTWRBWlRJanB0RV9oSzJsVjdZblU2eW5DR1dVT1ZFVHRPdV9DaWo1dTZRZUl1LUJTNnVFOVhyYlZwWGdTcDRtbDJCQUxyaDFUeTVXdTlnSUppX1c2dkM4cXZ3Ums?oc=5",
+   "source": "vocus.cc",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "本文建議透過閱讀美食評選報導，引導學生練習撰寫關於家鄉風味的敘事文章。",
+   "takeaway": "家長可引導孩子觀察美食報導的寫作手法，並鼓勵他們記錄家鄉的飲食記憶。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2027-01-01",
+   "title": "改善偏鄉宿舍環境為偏鄉留才 國教署挹注經費提升教師住宿品質 - 教育部全球資訊網",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43cTZZanA3ZTVKUDE4X2VOTUhDX3IyWDVSVzUtQjd3bGtTT2V1M04yQkdJajAzWHVLQ2EwcHdjc2dKTm1NaEdMa0U1clNZM2h6Q0VtR1FXanF3c3dvWXpacHBFNnFtdVVwVTM0S2NoS2hPSTJGbS14c2N5WlBNWXM?oc=5",
+   "source": "教育部全球資訊網",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "國教署透過挹注經費，致力於改善偏鄉學校的教師宿舍環境。此舉旨在提升偏鄉教師的住宿品質，進而達到留住優秀教育人才的目標。",
+   "takeaway": "家長可關注偏鄉教育資源的投入，了解政策如何穩定師資以保障學生受教權。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2027-01-01",
+   "title": "孩子的故事，如何從一句句提問中慢慢長出來？ - 天下雜誌教育基金會",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtTWZaNVBPc3ZoOHpxdUgzRU1TSEg5VWtvZVUzLUhObGFKeUM4THhPSG4wckdxZmM1bEpucnJGMnBDTnBtWXg0a2h1VWNXSVl2ZXZMVA?oc=5",
+   "source": "天下雜誌教育基金會",
+   "ages": [
+    "3-6",
+    "6-12"
+   ],
+   "topic": "教養",
+   "summary": "透過引導式的提問，能協助孩子整理思緒並建構屬於自己的故事。這種互動方式有助於啟發孩子的表達能力與思考深度。",
+   "takeaway": "家長可透過開放式提問，引導孩子主動敘述生活經驗，培養邏輯與表達力。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2027-01-01",
+   "title": "從小培養好奇心與創造力 教師STEAM增能開啟孩子無限可能 - 蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LWHI4cG5JcDlydGpFQTUwbFNVeG9ra1NEcmUtVE9JMW00aXJoSV9GNVRIOXRyeHpXZWMtNk1uSC01R0FLLXIwbDZ1eFlHaWZGRmc?oc=5",
+   "source": "蕃新聞",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "透過提升教師的STEAM教學能力，能有效協助孩子在學習過程中培養好奇心與創造力。此舉旨在透過跨領域教育，激發學生探索未知的潛能。",
+   "takeaway": "家長與老師應重視STEAM教育，鼓勵孩子動手實作以啟發創造力。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2027-01-01",
+   "title": "新北金山國小迎創校130週年 百年老校開啟幸福教育新篇 - ETtoday新聞雲",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tdmhNc0VUMWU2Q0dxVTNDcUVoVjF1RjJyeFlxRWVxVU5pUGZKaTNOdjNfelhVUy0zeklZamJQOGJDNW1xdWlPNjZjQ2NGUEdJOXplVjNqRlZQQU1MdmfSAUtBVV95cUxOelJ3MFM4TkdKUzNZcG83eGF2cTc2eW9handlbnBhQWdvdk85Ri1hQV9qMllxbVdDRHV2UWJGNEpfc2hhb1BUQ3YzQzg?oc=5",
+   "source": "ETtoday新聞雲",
+   "ages": [
+    "6-12"
+   ],
+   "topic": "其他",
+   "summary": "新北市金山國小即將迎接創校130週年，校方藉此里程碑推動幸福教育新願景。",
+   "takeaway": "家長可關注學校週年慶活動，了解學校教育理念與未來發展方向。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2027-01-01",
+   "title": "青少年成癮訴訟 Snap最高賠5億元和解 - Singtaousa",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWtJRW4xN1dpa1RzUWJJNjVyelJnM0oyYkZZd2JzanoyVlNpclF4Qm9ZQjZMcFJqYkYxQ0NpU1ZQQ1RXeVlkNmxjRUdEcjZlWkx5ekhXQXBjNXNBelUtRlVKNVYyclJOWFZRcHFIcUltZVJ5SmsyOVpPTk0xWi1ZLVRranBNNmJMMmtF?oc=5",
+   "source": "Singtaousa",
+   "ages": [
+    "12-16"
+   ],
+   "topic": "心理健康",
+   "summary": "Snap 公司因面臨青少年成癮相關訴訟，最終同意支付最高 5 億美元達成和解。",
+   "takeaway": "家長應留意社群媒體對青少年的成癮影響，並適度引導使用習慣。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2027-01-01",
+   "title": "偏鄉2000校次教師住宿獲改善！教育部10年投入逾18億 - 自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TeWh6Q3pxakNnNXh1NXlydG5rNFNRTWN3b0tjRUtiT2dPaHg4R1ZUYlRXb1hqTy1sRWQ3QTVWMkRjZUhYZXB0MnIxbVo4Q2ZoQzZham1OTUYxWG9OclpyVWRVYm7SAWpBVV95cUxORDUwR1ZjNnNrTnZZQW83NGtfUGt2bkFYdXRzVjBzY3pPYmU4R2RFNy1CTWdzeUdFZlJnOEdLMmJFeWNnTUgwMFVpQU5mTkVvNmZvaDZwd1JlOGZRcE9mV3pvQ3VtVHJtUnVB?oc=5",
+   "source": "自由時報",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12-16"
+   ],
+   "topic": "政策",
+   "summary": "教育部推動偏鄉教師住宿改善計畫，十年內投入超過18億元經費，已協助改善約2000校次的教師住宿環境。",
+   "takeaway": "穩定的師資環境有助於偏鄉教育品質，家長可持續關注在地學校的教學資源與師資穩定度。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2027-01-01",
+   "title": "聲軌 0-3歲推薦 - 親子天下Shopping",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVWJ3aVBUeVZiejg1WWVLcjhSYlNOZFVlLUlGakp4bnB2bHpZb2NPV0hmMDl4ZE5CMXptQ0NwY0kwUHNlSlBSZE02a2RLR0MzbVZJclhwSGZHaUY1Z1paa0tsbllYNUZCUDZXVXdxcFo3WmdMN0JDTGZYc1lIeG1ZakJDYU5SMEo5V1lSc3FHTEVZOUZnMGItbl9xeTlkUmJhcDBONQ?oc=5",
+   "source": "親子天下Shopping",
+   "ages": [
+    "0-3"
+   ],
+   "topic": "其他",
+   "summary": "此內容為親子天下購物平台針對 0 至 3 歲幼兒所推薦的聲軌相關商品資訊。",
+   "takeaway": "家長可參考平台推薦，挑選適合幼兒聽覺發展的聲軌產品。",
+   "mentions": 1,
+   "also_from": []
+  },
+  {
+   "date": "2027-01-01",
+   "title": "基隆希望學苑手作烘焙AI助陣展現特教多元學習成果| 綜合 - 聯合影音",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZaHk3OTN5MUhmVnQzOVRpcTRhdFpiZ0Z6WF9ja2pWRGpLS3FSSGIzSnozN3NzWllSb0Jrc0sydlcyYVNuTlh6R3Bn?oc=5",
+   "source": "聯合影音",
+   "ages": [
+    "6-12",
+    "12-16"
+   ],
+   "topic": "學習方法",
+   "summary": "基隆希望學苑透過手作烘焙課程，結合AI科技輔助，展現特殊教育學生的多元學習成果。",
+   "takeaway": "可參考運用科技輔助工具，協助特殊需求學生提升學習成效與自信。",
+   "mentions": 2,
+   "also_from": [
+    "udn"
+   ]
   }
  ],
  "rejected": [
-  {
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02UlQ1TUdFM0s1MjJoeXNBYnF1N0U0WEFDMTJsdDNzLXFXMEF0ZWZVTkgtRVFmSmlUc2VuOG5UdjFQN2FabERLeGNTS2JQQQ?oc=5",
-   "title": "21歲女幼兒教育畢業轉行做清潔工 凌晨4點半掃7個鐘街月薪3千多",
-   "date": "2026-11-01"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kY3o5LUNwYlFPUFExMm56SE9zMXhfaENDbE5oRTdOQWRfWEhfWkhOakdLX3hqUmFVX05EVDRyejVkdEJtMDMxSkdvMDFlSEUzd0s2ajY1X1R5bkNkX2ZYSEpWX2ZwODA?oc=5",
-   "title": "年輕拚命升職加薪，老了卻不知自己是誰？哈佛、史丹佛都在教「退休後怎麼活」，你現在應該想清楚這3件事",
-   "date": "2026-11-01"
-  },
   {
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtYWpEOEg5dTZRMHAzRlI3S050cWpMNkxwcm5WQVVfNkEzS0hCREVwWXNjNHMtVV8yQVJVREhVTkhlbVBnVlhhazJ4bW00Nk1Td29xMEp1TU03dlFCM09jWEdVcGZKd3c?oc=5",
    "title": "日本介護現場的異文化研修：除了外籍員工，本國工作者也該好好上課！｜何蕙君／日本的閃閃銀光",
@@ -24411,6 +24131,26 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzdVZwSjNxYm1SMnI4bU9mQkxmYXptb3JNWjVtZXFPRjRJaFlvYUpsb19rS3M3NG9XRXhtVHppRFZtNWhDRUd4ZTEtQk9DUThhNV9FWnBzcjhCN2FfUFHSAWNBVV95cUxOQ0JDRnZ1QnZFWEs5UUZWWF9UbjFfWjZRcno1cGVteUlsejBkVDRXYUM3OVczMm9KSUJDZUNVQXQwR1lsVHdURzhLU0tncDAyWTI0ajZ0dGxTaHh5eGp5anhWdEk?oc=5",
    "title": "【會考閱讀素養】鯤島群英盡風雲 第0076回：牛犁翻浪萬頃綠，石礅流蜜百萬金(歐沃特瓦特篇)",
    "date": "2026-12-31"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbE5sczk5TVpHV1JjLVA2YUdXaE5XNUJaaEZ3cFA3NTQ5YjNnbHZVVWNWTl9iUjhGbHpHeUtVOFlqQ2NNcVZ6UFl5QmFvSUR3RmMybGNGdml5MFBwLUEwbnFMeGdGeUhMY0lXdTNTc2xaU3ppUy1vZ09oWDdObWFUSnM5UGNLcG1QRmxUUHVBNGlmZzBVOHVwZkJjN3YzZllvd21QQ3ZRMWo2MkktYkY2LTRMcTlBa1dvTFlxUXgwaHNXSThaUXhXcy1vMU9mMEFNZ0pDWnJKamxqaXho?oc=5",
+   "title": "孫明儀 家庭小劇場推薦",
+   "date": "2027-01-01"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSaHlrMnFTR0hlNG02RTlQOHJQR0hZeUxGZ1FGdHdXYkpPT0hMQ1NMY3RpcEx6eGxRYjloYVBEaVBMU2NwTHU3cWUtcERFYmdB?oc=5",
+   "title": "清亮哭聲迎新年 竹市截至中午6元旦寶寶誕生 另有5準媽待產中",
+   "date": "2027-01-01"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBNGgybktobEx2X01FTXJWMmhZYWdib19ZMEV0cndEUWw2Mm9wWmN6Z2dJd0l1cGRJWXIwYm9ScEhmRndDLUxNS21KbjVidDZhczczd29IdUg?oc=5",
+   "title": "解讀大陸「年度十大教育新聞」：面向「大國崛起」新需求",
+   "date": "2027-01-01"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42SFJNNWFzbVZLVVZVZzBkSFFhZHFGVG9DclNIWDlRZTVZb2VtZHoxU2lTSnplS21Ga3JMQXgzQzN5YXFkNjlvclUxS21IaFE?oc=5",
+   "title": "李冠廷／讀者投書",
+   "date": "2027-01-01"
   }
  ]
 }
